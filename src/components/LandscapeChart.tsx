@@ -93,8 +93,8 @@ export function LandscapeChart({ scored, inputWeight, highlighted, highlightLabe
       10 ** Math.ceil(Math.log10(dataMax * 1.2));
     const xTicks = PRICE_TICKS.filter((tick) => tick >= xMin - 1e-9 && tick <= xMax + 1e-9);
 
-    const maxIntelligence = Math.max(...scored.map((model) => model.intelligence));
-    const yMax = Math.max(70, Math.ceil(maxIntelligence / 10) * 10);
+    const maxComposite = Math.max(...scored.map((model) => model.composite ?? 0));
+    const yMax = Math.max(60, Math.ceil(maxComposite / 10) * 10);
     const yTicks: number[] = [];
     for (let value = 0; value <= yMax; value += 10) yTicks.push(value);
 
@@ -134,7 +134,7 @@ export function LandscapeChart({ scored, inputWeight, highlighted, highlightLabe
       return {
         model,
         px: xScale(model.blendedPrice),
-        py: yScale(model.intelligence),
+        py: yScale(model.composite ?? 0),
         highlighted: isHighlighted,
         radius,
         fill,
@@ -170,7 +170,7 @@ export function LandscapeChart({ scored, inputWeight, highlighted, highlightLabe
 
     for (const model of highlightedModels) {
       const px = xScale(model.blendedPrice);
-      const py = yScale(model.intelligence);
+      const py = yScale(model.composite ?? 0);
       const textW = Math.min(158, Math.max(42, model.name.length * 6.05 + 8));
 
       // 系统化搜索候选位置：先扫同一水平线，再逐层上下偏移，取离圆点最近且不重叠的一处。
@@ -212,7 +212,7 @@ export function LandscapeChart({ scored, inputWeight, highlighted, highlightLabe
   let tooltipStyle: CSSProperties | undefined;
   if (chart && hoveredModel) {
     const px = chart.xScale(hoveredModel.blendedPrice);
-    const py = chart.yScale(hoveredModel.intelligence);
+    const py = chart.yScale(hoveredModel.composite ?? 0);
     const flipLeft = px > width - TOOLTIP_WIDTH - 34;
     tooltipStyle = {
       left: clamp(flipLeft ? px - TOOLTIP_WIDTH - 16 : px + 16, 8, Math.max(8, width - TOOLTIP_WIDTH - 8)),
@@ -244,7 +244,7 @@ export function LandscapeChart({ scored, inputWeight, highlighted, highlightLabe
                 把全部模型，画在<em>同一张图</em>上
               </>
             }
-            description="横轴是混合价格（对数刻度），纵轴是 AA 智能指数。越靠左上，越聪明也越便宜；虚线是等性价比线，点越高、越靠左，性价比越极致。"
+            description="横轴是混合价格（对数刻度），纵轴是综合能力分（0–100，AA 40% + Agent 20% + WebDev 20% + 调用量 20%）。越靠左上，越全能也越便宜；虚线是等性价比线，点越高、越靠左，性价比越极致。"
           />
         </Reveal>
 
@@ -353,7 +353,7 @@ export function LandscapeChart({ scored, inputWeight, highlighted, highlightLabe
 
                       {/* 坐标轴标题 */}
                       <text x={chart.pad.left} y={chart.pad.top - 16} className="chart-axis-title" textAnchor="start">
-                        AA 智能指数 ↑
+                        综合能力分 ↑
                       </text>
                       <text
                         x={chart.plot.right}
@@ -374,7 +374,7 @@ export function LandscapeChart({ scored, inputWeight, highlighted, highlightLabe
                             className={`chart-point ${point.highlighted ? 'is-highlighted' : ''}`}
                             tabIndex={0}
                             role="button"
-                            aria-label={`${model.name}，${model.region === 'cn' ? '国模' : '海外'}，智能指数 ${model.intelligence}，混合价 ${formatPrice(model.blendedPrice)}，性价比 ${formatValue(model.value)} 分/美元${point.highlighted ? '，当前十强' : ''}${model.qualified ? '' : '，未达主力线'}`}
+                            aria-label={`${model.name}，${model.region === 'cn' ? '国模' : '海外'}，综合能力分 ${model.composite ?? '—'}，AA 智能指数 ${model.intelligence}，混合价 ${formatPrice(model.blendedPrice)}，性价比 ${formatValue(model.value)} 分/美元${point.highlighted ? '，当前十强' : ''}${model.qualified ? '' : '，未达主力线'}`}
                             onMouseEnter={() => setHoveredId(model.id)}
                             onMouseLeave={() => setHoveredId((current) => (current === model.id ? null : current))}
                             onFocus={() => setHoveredId(model.id)}
@@ -447,17 +447,20 @@ export function LandscapeChart({ scored, inputWeight, highlighted, highlightLabe
                         <div className="tooltip-name">{hoveredModel.name}</div>
                         <div className="tooltip-grid">
                           <div>
-                            <span>智能指数</span>
+                            <span>综合能力</span>
+                            <b>{hoveredModel.composite == null ? '—' : hoveredModel.composite}</b>
+                          </div>
+                          <div>
+                            <span>AA 智能指数</span>
                             <b>{hoveredModel.intelligence}</b>
                           </div>
                           <div>
                             <span>混合价</span>
                             <b>{formatPrice(hoveredModel.blendedPrice)}</b>
                           </div>
-                          <div>
-                            <span>性价比</span>
-                            <b className="lime">{formatValue(hoveredModel.value)}</b>
-                          </div>
+                        </div>
+                        <div className="tooltip-foot tooltip-value">
+                          性价比 {formatValue(hoveredModel.value)} 分/美元 · 点击查看完整档案 →
                         </div>
                         <div className="tooltip-foot">点击查看完整档案 →</div>
                       </div>

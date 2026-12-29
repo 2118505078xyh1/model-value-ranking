@@ -1,4 +1,4 @@
-import { formatContext, formatMultiplier, formatPrice, formatValue } from './format';
+import { formatCnCompact, formatContext, formatMultiplier, formatPrice, formatScore, formatValue } from './format';
 import type { RankedModel, Scope, ScoredModel } from '../types';
 
 export interface Insight {
@@ -8,7 +8,7 @@ export interface Insight {
 
 export interface Pick {
   label: string;
-  tone: 'lime' | 'blue' | 'amber' | 'rose';
+  tone: 'lime' | 'blue' | 'violet' | 'amber' | 'rose';
   model: RankedModel;
   note: string;
 }
@@ -18,6 +18,8 @@ const shortDeveloper = (model: RankedModel): string =>
     .replace(/\s*(Kimi|GLM)$/u, '')
     .replace(/\s*InclusionAI$/u, '')
     .trim();
+
+const compositeOf = (model: RankedModel): number => (typeof model.composite === 'number' ? model.composite : 0);
 
 /** 「榜单速读」：随榜单范围与用量配比实时生成三条结论 */
 export function buildInsights(
@@ -36,7 +38,7 @@ export function buildInsights(
     if (gap >= 1.08) {
       insights.push({
         title: gap >= 2 ? '断层领跑' : '领跑全场',
-        text: `${leader.name} 以 ${formatValue(leader.value)} 分/美元 居首，是第 2 名 ${second.name} 的 ${formatMultiplier(gap)}。`,
+        text: `${leader.name} 以 ${formatValue(leader.value)} 分/美元 居首（综合能力 ${formatScore(leader.composite)} 分），是第 2 名 ${second.name} 的 ${formatMultiplier(gap)}。`,
       });
     } else {
       insights.push({
@@ -52,8 +54,8 @@ export function buildInsights(
       title: qualifiedCount === ranking.length ? '全员达标' : '达标情况',
       text:
         qualifiedCount === ranking.length
-          ? `${ranking.length} 款上榜国模全部达到「主力线」（智能指数 ≥ ${capabilityFloor}），没有凑数选手。`
-          : `${qualifiedCount} 款达到「主力线」，其余 ${ranking.length - qualifiedCount} 款按性价比指数递补入榜。`,
+          ? `${ranking.length} 款上榜国模全部达到「主力线」（AA 智能指数 ≥ ${capabilityFloor} 且至少 2 路信号），没有凑数选手。`
+          : `${qualifiedCount} 款达到「主力线」（AA 智能指数 ≥ ${capabilityFloor} 且至少 2 路信号），其余 ${ranking.length - qualifiedCount} 款按性价比指数递补入榜。`,
     });
   } else if (scope === 'global') {
     const cnModels = ranking.filter((model) => model.region === 'cn');
@@ -85,22 +87,25 @@ export function buildInsights(
   }
 
   const bestValueCapability = ranking.reduce((best, model) => {
-    if (model.intelligence > best.intelligence) return model;
-    if (model.intelligence === best.intelligence && model.value > best.value) return model;
+    const current = compositeOf(model);
+    const bestScore = compositeOf(best);
+    if (current > bestScore) return model;
+    if (current === bestScore && model.value > best.value) return model;
     return best;
   }, ranking[0]);
 
-  if (capabilityLeader) {
+  if (capabilityLeader && typeof capabilityLeader.composite === 'number') {
+    const leaderScore = capabilityLeader.composite;
     if (capabilityLeader.id === bestValueCapability.id) {
       insights.push({
         title: '能力担当',
-        text: `榜内最强大脑 ${bestValueCapability.name}（智能指数 ${bestValueCapability.intelligence}）同时也是全市场能力天花板，性价比 ${formatValue(bestValueCapability.value)} 分/美元。`,
+        text: `榜内综合能力最强的是 ${bestValueCapability.name}（${formatScore(bestValueCapability.composite)} 分），同时也是全市场能力天花板，性价比 ${formatValue(bestValueCapability.value)} 分/美元。`,
       });
     } else {
       const ratio = capabilityLeader.blendedPrice / bestValueCapability.blendedPrice;
       insights.push({
         title: '能力担当',
-        text: `榜内最强大脑是 ${bestValueCapability.name}（智能指数 ${bestValueCapability.intelligence}）；全市场能力天花板 ${capabilityLeader.name}（${capabilityLeader.intelligence} 分）价格是它的 ${formatMultiplier(ratio)}。`,
+        text: `榜内综合能力最强的是 ${bestValueCapability.name}（${formatScore(bestValueCapability.composite)} 分）；全市场能力天花板 ${capabilityLeader.name}（${formatScore(leaderScore)} 分）价格是它的 ${formatMultiplier(ratio)}。`,
       });
     }
   }
@@ -108,7 +113,7 @@ export function buildInsights(
   return insights;
 }
 
-/** 「按需选型」：四个不同维度的速查推荐，尽量不重复同一模型 */
+/** 「按需选型」：不同维度的速查推荐，尽量不重复同一模型 */
 export function buildPicks(ranking: RankedModel[]): Pick[] {
   if (ranking.length === 0) return [];
   const used = new Set<string>();
@@ -134,15 +139,30 @@ export function buildPicks(ranking: RankedModel[]): Pick[] {
     take(
       '最强',
       'blue',
-      [...ranking].sort((a, b) => b.intelligence - a.intelligence || b.value - a.value),
-      (model) => `智能指数 ${model.intelligence} · 混合价 ${formatPrice(model.blendedPrice)}`,
+      [...ranking].sort((a, b) => compositeOf(b) - compositeOf(a) || b.value - a.value),
+      (model) => `综合能力 ${formatScore(model.composite)} 分 · 混合价 ${formatPrice(model.blendedPrice)}`,
     ),
   );
+
+  const usagePool = ranking.filter((model) => model.usage != null);
+  if (usagePool.length > 0) {
+    picks.push(
+      take(
+        '最热',
+        'violet',
+        [...usagePool].sort((a, b) => (a.usage?.rank ?? 9999) - (b.usage?.rank ?? 9999)),
+        (model) =>
+          model.usage
+            ? `当日调用第 ${model.usage.rank} 名 · ${formatCnCompact(model.usage.tokens)} tokens`
+            : '',
+      ),
+    );
+  }
 
   const openPool = ranking.filter((model) => model.openWeights);
   if (openPool.length > 0) {
     picks.push(
-      take('开源', 'amber', openPool, (model) => `开放权重 · 智能指数 ${model.intelligence}`),
+      take('开源', 'amber', openPool, (model) => `开放权重 · 综合能力 ${formatScore(model.composite)} 分`),
     );
   } else {
     picks.push(
@@ -150,7 +170,7 @@ export function buildPicks(ranking: RankedModel[]): Pick[] {
         '低价',
         'amber',
         [...ranking].sort((a, b) => a.blendedPrice - b.blendedPrice),
-        (model) => `混合价 ${formatPrice(model.blendedPrice)} · 智能指数 ${model.intelligence}`,
+        (model) => `混合价 ${formatPrice(model.blendedPrice)} · 综合能力 ${formatScore(model.composite)} 分`,
       ),
     );
   }

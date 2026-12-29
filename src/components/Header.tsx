@@ -4,6 +4,7 @@ import { formatShortCnTime } from '../lib/format';
 
 const NAV_ITEMS = [
   { href: '#board', label: '十强榜单' },
+  { href: '#signals', label: '热度与 Harness' },
   { href: '#landscape', label: '能力全景' },
   { href: '#method', label: '计算方法' },
 ];

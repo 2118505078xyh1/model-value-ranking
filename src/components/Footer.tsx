@@ -13,7 +13,7 @@ export function Footer({ generatedAt }: FooterProps) {
         <div className="footer-main">
           <div className="footer-brand">
             <Logo />
-            <p>把「智能」和「价格」放在同一把尺子上，找到真正值得调用的大模型。</p>
+            <p>把「综合能力」和「价格」放在同一把尺子上，找到真正值得调用的大模型。</p>
             <div className="footer-update">
               <span className="live-dot" aria-hidden="true" />
               最新快照 {formatCnTime(generatedAt)}（北京时间）
@@ -23,14 +23,22 @@ export function Footer({ generatedAt }: FooterProps) {
           <div className="footer-col">
             <h4>数据来源</h4>
             <a href="https://openrouter.ai/models" target="_blank" rel="noreferrer">
-              OpenRouter 模型与价格
+              OpenRouter 价格 · 当日调用量
               <ArrowUpRight size={13} aria-hidden="true" />
             </a>
             <a href="https://artificialanalysis.ai/" target="_blank" rel="noreferrer">
               Artificial Analysis 智能指数
               <ArrowUpRight size={13} aria-hidden="true" />
             </a>
-            <span className="footer-muted">指数经 OpenRouter benchmarks 字段读取</span>
+            <a href="https://benchlm.ai/benchmarks/arena-agent" target="_blank" rel="noreferrer">
+              Arena Agent 榜 · AA Coding Agents
+              <ArrowUpRight size={13} aria-hidden="true" />
+            </a>
+            <a href="https://benchmarklist.com/benchmarks/arena_ai_code/" target="_blank" rel="noreferrer">
+              Arena WebDev 榜
+              <ArrowUpRight size={13} aria-hidden="true" />
+            </a>
+            <span className="footer-muted">Arena 榜经公开镜像读取（arena.ai 有访问保护）</span>
           </div>
 
           <div className="footer-col">

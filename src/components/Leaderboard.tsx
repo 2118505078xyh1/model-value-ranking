@@ -16,12 +16,13 @@ import {
   INPUT_WEIGHT_MIN,
   INPUT_WEIGHT_STEP,
   RATIO_PRESETS,
+  SIGNALS,
 } from '../lib/metrics';
 import {
-  formatContext,
   formatMultiplier,
   formatPrice,
   formatRatio,
+  formatScore,
   formatValue,
 } from '../lib/format';
 import { buildInsights, buildPicks } from '../lib/insights';
@@ -107,17 +108,29 @@ function PodiumCard({ item, next, maxValue, scopeLabel, onSelect }: PodiumCardPr
 
       <span className="podium-metrics">
         <span>
-          <small>智能指数</small>
+          <small>综合能力</small>
+          <b>{formatScore(item.composite)}</b>
+        </span>
+        <span>
+          <small>AA 智能指数</small>
           <b>{item.intelligence}</b>
         </span>
         <span>
           <small>混合价 /1M</small>
           <b>{formatPrice(item.blendedPrice)}</b>
         </span>
-        <span>
-          <small>上下文</small>
-          <b>{formatContext(item.contextLength)}</b>
-        </span>
+      </span>
+
+      <span className="podium-mix" aria-label="四路信号百分位">
+        {SIGNALS.map((signal) => {
+          const score = item.components[signal.key];
+          return (
+            <span key={signal.key} className={`mix-cell mix-${signal.key}`} title={`${signal.label}：榜内百分位`}>
+              <small>{signal.short}</small>
+              <b>{score == null ? '—' : formatScore(score)}</b>
+            </span>
+          );
+        })}
       </span>
 
       <span className="podium-foot">
@@ -169,7 +182,7 @@ export function Leaderboard({
                 谁最值？<em>十强</em>见分晓
               </>
             }
-            description="同一把尺子，量两类选手：一边只看中国厂商，一边面向全球全部模型。拖动用量配比，价格、排名与结论会跟着一起变。"
+            description="同一把尺子，量两类选手：一边只看中国厂商，一边面向全球全部模型。综合能力分 = AA 智能指数 40% + Arena Agent 20% + Arena WebDev 20% + 当日调用量 20%，再除以你的混合价。拖动用量配比，价格、排名与结论会跟着一起变。"
           />
         </Reveal>
 
@@ -293,7 +306,7 @@ export function Leaderboard({
                 <div className="rank-head" aria-hidden="true">
                   <span>排名</span>
                   <span>模型</span>
-                  <span className="align-right">智能指数</span>
+                  <span className="align-right">综合能力</span>
                   <span className="align-right">混合价 /1M</span>
                   <span className="align-right">性价比指数</span>
                   <span />
@@ -324,8 +337,11 @@ export function Leaderboard({
                     </span>
 
                     <span className="row-metric">
-                      <span className="m-label">智能指数</span>
-                      <span className="m-val">{item.intelligence}</span>
+                      <span className="m-label">综合能力</span>
+                      <span className="m-val">
+                        {formatScore(item.composite)}
+                        <small className="m-cov"> {item.coverage}/4</small>
+                      </span>
                     </span>
 
                     <span className="row-metric">
@@ -357,7 +373,7 @@ export function Leaderboard({
 
               <p className="board-footnote">
                 <Info size={14} aria-hidden="true" />
-                入榜门槛：智能指数 ≥ {capabilityFloor} 的付费文本基础模型；同分时智能指数更高、发布更新者优先。条形长度为视觉辅助，按平方根压缩。
+                入榜门槛：AA 智能指数 ≥ {capabilityFloor} 且至少拿到 2 路信号的付费文本基础模型；综合能力分为四路榜内百分位按 AA 40% / Agent 20% / WebDev 20% / 调用量 20% 加权（缺失信号按剩余权重归一化），名称旁小字为覆盖路数。同分时综合能力更高、发布更新者优先。
               </p>
             </Reveal>
           </div>

@@ -12,13 +12,22 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import {
+  SOURCES,
+  fetchText,
+  parseArenaAgent,
+  parseArenaWebdev,
+  parseAaCoding,
+  parseUsage,
+} from './sources.mjs';
+import { WEIGHTS, MIN_COVERAGE, enrichModels, buildHarnessBoard } from './enrich.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const API_URL = process.env.OPENROUTER_MODELS_URL || 'https://openrouter.ai/api/v1/models';
 const OUTPUT_FILE = path.join(ROOT, 'public', 'data', 'latest.json');
 const HISTORY_DIR = path.join(ROOT, 'data', 'history');
 
-export const METHODOLOGY_VERSION = '1.0';
+export const METHODOLOGY_VERSION = '2.0';
 export const CAPABILITY_FLOOR = 30;
 export const DEFAULT_INPUT_WEIGHT = 0.75;
 export const TOP_N = 10;
@@ -202,6 +211,7 @@ export function buildDataset(payload, now = new Date()) {
 
     models.push({
       id,
+      canonicalSlug: raw.canonical_slug ?? null,
       name: cleanModelName(raw.name, provider) || id,
       provider,
       developer: developer.name,
@@ -259,6 +269,11 @@ export function buildDataset(payload, now = new Date()) {
       capabilityFloor: CAPABILITY_FLOOR,
       defaultInputWeight: DEFAULT_INPUT_WEIGHT,
       topN: TOP_N,
+      weights: WEIGHTS,
+      minCoverage: MIN_COVERAGE,
+      sources: {},
+      coverage: 0,
+      compositeModels: 0,
     },
     models,
   };
@@ -299,22 +314,61 @@ async function fetchModels() {
 const blended = (model, inputWeight) =>
   model.inputPrice * inputWeight + model.outputPrice * (1 - inputWeight);
 
+/** 综合性价比：综合能力分（0–100）÷ 混合价 */
+const capabilityOf = (model) => (typeof model.composite === 'number' ? model.composite : model.intelligence);
+
 function previewBoard(models, scope, inputWeight, topN = TOP_N) {
   const pool = models
     .filter((m) => m.qualified)
     .filter((m) => (scope === 'cn' ? m.region === 'cn' : scope === 'global' ? true : m.region !== 'cn'))
-    .map((m) => ({ ...m, value: m.intelligence / blended(m, inputWeight) }))
+    .map((m) => ({ ...m, capability: capabilityOf(m), value: capabilityOf(m) / blended(m, inputWeight) }))
     .sort(
       (a, b) =>
         b.value - a.value ||
-        b.intelligence - a.intelligence ||
+        b.capability - a.capability ||
         String(b.releaseDate).localeCompare(String(a.releaseDate)) ||
         a.id.localeCompare(b.id),
     )
     .slice(0, topN);
   return pool.map(
-    (m, index) => `  ${String(index + 1).padStart(2)}. ${m.name} — ${m.value.toFixed(1)} 分/美元`,
+    (m, index) =>
+      `  ${String(index + 1).padStart(2)}. ${m.name} — ${m.value.toFixed(1)} 分/美元（综合 ${m.capability} 分，覆盖 ${m.coverage}/4）`,
   );
+}
+
+/** 抓取四路外部信号，任一失败不影响主流程（记录到 meta.sources） */
+async function fetchExternal(log) {
+  const tasks = {
+    arenaAgent: async () => parseArenaAgent(await fetchText(SOURCES.arenaAgent)),
+    // benchmarklist.com 偶发超时，单独放宽超时与重试次数
+    arenaWebdev: async () =>
+      parseArenaWebdev(await fetchText(SOURCES.arenaWebdev, { timeoutMs: 45_000, maxAttempts: 5 })),
+    aaCoding: async () => parseAaCoding(await fetchText(SOURCES.aaCoding)),
+    usage: async () =>
+      parseUsage(JSON.parse(await fetchText(SOURCES.usage, { accept: 'application/json' }))),
+  };
+  const results = await Promise.allSettled(Object.values(tasks).map((fn) => fn()));
+  const keys = Object.keys(tasks);
+  const data = {};
+  const status = {};
+  results.forEach((result, index) => {
+    const key = keys[index];
+    if (result.status === 'fulfilled') {
+      const value = result.value;
+      if (key === 'usage') {
+        data.usage = value.entries;
+        data.usageDate = value.date;
+      } else {
+        data[key] = value;
+      }
+      status[key] = { ok: true };
+    } else {
+      data[key] = [];
+      status[key] = { ok: false, error: String(result.reason?.message ?? result.reason) };
+      log(`[update] ⚠ 外部源 ${key} 抓取失败：${status[key].error}`);
+    }
+  });
+  return { data, status };
 }
 
 /**
@@ -323,8 +377,65 @@ function previewBoard(models, scope, inputWeight, topN = TOP_N) {
 export async function updateData({ log = console.log, writeHistory = true } = {}) {
   log(`[update] 正在拉取 ${API_URL}`);
   const payload = await fetchModels();
-  const dataset = buildDataset(payload);
-  const { meta, models } = dataset;
+  const baseDataset = buildDataset(payload);
+  const { meta, models: baseModels } = baseDataset;
+
+  log('[update] 正在拉取 Arena Agent / Arena WebDev / AA Coding / OpenRouter 用量…');
+  const { data: external, status: sourceStatus } = await fetchExternal(log);
+  log(
+    `[update] 外部源：Agent ${external.arenaAgent.length} 条 · WebDev ${external.arenaWebdev.length} 条 · Coding ${external.aaCoding.length} 条 · 用量 ${external.usage.length} 条`,
+  );
+
+  const enriched = enrichModels(baseModels, {
+    agent: external.arenaAgent,
+    webdev: external.arenaWebdev,
+    usage: external.usage,
+    usageDate: external.usageDate ?? null,
+  });
+  const harness = buildHarnessBoard(external.aaCoding);
+  const usageDate = external.usageDate ?? null;
+
+  const models = enriched.models;
+  const qualified = models.filter((m) => m.qualified);
+  const qualifiedWithComposite = qualified.filter((m) => typeof m.composite === 'number');
+  const compositeModels = models.filter((m) => typeof m.composite === 'number');
+
+  // 用量榜里未进入基础模型池的条目，补上开发商档案（便于前端统一展示）
+  const usageBoard = enriched.boards.usage.map((entry) => {
+    const dev = resolveDeveloper(entry.provider);
+    return {
+      ...entry,
+      developer: entry.developer ?? dev.name,
+      developerZh: entry.developerZh ?? dev.zh,
+      developerGlyph: entry.developerGlyph ?? dev.glyph,
+      developerColor: entry.developerColor ?? dev.color,
+      region: entry.region ?? dev.region,
+    };
+  });
+
+  const finalMeta = {
+    ...meta,
+    weights: WEIGHTS,
+    minCoverage: MIN_COVERAGE,
+    sources: sourceStatus,
+    coverage: qualifiedWithComposite.length,
+    compositeModels: compositeModels.length,
+    usageDate,
+    harnessCount: harness.length,
+    arenaAgentUpdated: sourceStatus.arenaAgent?.ok ? 'live' : 'unavailable',
+    arenaWebdevUpdated: sourceStatus.arenaWebdev?.ok ? 'live' : 'unavailable',
+  };
+
+  const dataset = {
+    meta: finalMeta,
+    models,
+    boards: {
+      arenaAgent: enriched.boards.arenaAgent,
+      arenaWebdev: enriched.boards.arenaWebdev,
+      usage: usageBoard,
+      harness,
+    },
+  };
 
   const json = `${JSON.stringify(dataset, null, 2)}\n`;
   await mkdir(path.dirname(OUTPUT_FILE), { recursive: true });
@@ -338,12 +449,15 @@ export async function updateData({ log = console.log, writeHistory = true } = {}
   }
 
   log(
-    `[update] 原始模型 ${meta.totalModels} → 有效评测 ${meta.benchmarkedModels} → 达标主力 ${meta.qualifiedModels}（国模 ${meta.domesticQualified} / 海外 ${meta.overseasQualified}）`,
+    `[update] 原始模型 ${meta.totalModels} → 有效评测 ${meta.benchmarkedModels} → 达标 ${qualified.length}（国模 ${meta.domesticQualified} / 海外 ${meta.overseasQualified}）`,
   );
-  log(`[update] 快照时间 ${meta.generatedAt}`);
-  log('[update] 国模 TOP 10（按默认 3:1 配比）：');
+  log(
+    `[update] 综合分覆盖：${qualifiedWithComposite.length}/${qualified.length} 个达标模型（全量 ${compositeModels.length}/${models.length}，最低 ${MIN_COVERAGE} 路信号）`,
+  );
+  log(`[update] 快照时间 ${meta.generatedAt} · 用量日期 ${usageDate ?? '—'}`);
+  log('[update] 国模 TOP 10（综合能力 ÷ 混合价）：');
   for (const line of previewBoard(models, 'cn', DEFAULT_INPUT_WEIGHT)) log(line);
-  log('[update] 全球 TOP 10（按默认 3:1 配比）：');
+  log('[update] 全球 TOP 10（综合能力 ÷ 混合价）：');
   for (const line of previewBoard(models, 'global', DEFAULT_INPUT_WEIGHT)) log(line);
   log(
     `[update] 已写入 ${path.relative(ROOT, OUTPUT_FILE)}${historyFile ? ` 与 ${path.relative(ROOT, historyFile)}` : ''}`,

@@ -8,7 +8,7 @@ import {
   Trophy,
 } from 'lucide-react';
 import { DeveloperAvatar } from './DeveloperAvatar';
-import { formatMultiplier, formatPrice, formatRatio, formatValue } from '../lib/format';
+import { formatMultiplier, formatPrice, formatRatio, formatScore, formatValue } from '../lib/format';
 import type { ModelRecord, RankedModel } from '../types';
 
 const BARCODE = [2, 1, 1, 3, 1, 2, 1, 1, 4, 1, 2, 1, 3, 1, 1, 2, 4, 1, 1, 2, 1, 3, 1, 2, 1, 4, 1, 1, 2, 3, 1, 2, 1, 2];
@@ -49,7 +49,7 @@ export function Hero({ champion, runnerUp, inputWeight, onSelect }: HeroProps) {
           </h1>
 
           <p className="hero-lead">
-            把 OpenRouter 的实时价格与 Artificial Analysis 的智能指数放进同一个公式，算出每款大模型的真实性价比。谁在领跑，谁在溢价，一榜看清。
+            把 OpenRouter 的实时价格与四路能力信号放进同一个公式：AA 智能指数 40%、Arena Agent 20%、Arena WebDev 前端 20%、当日调用量 20%，算出每款大模型的真实性价比。谁在领跑，谁在溢价，一榜看清。
           </p>
 
           <div className="hero-actions">
@@ -70,7 +70,7 @@ export function Hero({ champion, runnerUp, inputWeight, onSelect }: HeroProps) {
             </span>
             <span>
               <Gauge size={14} aria-hidden="true" />
-              AA 智能指数
+              AA 40% · Agent 20% · WebDev 20% · 调用量 20%
             </span>
             <span>
               <CircleDollarSign size={14} aria-hidden="true" />
@@ -129,7 +129,7 @@ export function Hero({ champion, runnerUp, inputWeight, onSelect }: HeroProps) {
             </span>
 
             <span className="champ-formula">
-              {champion.intelligence} 分 ÷ 混合价 {formatPrice(champion.blendedPrice)} ≈{' '}
+              综合 {formatScore(champion.composite)} 分 ÷ 混合价 {formatPrice(champion.blendedPrice)} ≈{' '}
               <strong>{formatValue(champion.value)}</strong> 分/美元
             </span>
 

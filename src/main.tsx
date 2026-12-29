@@ -7,6 +7,7 @@ import './styles/base.css';
 import './styles/header-hero.css';
 import './styles/board.css';
 import './styles/rank-rail.css';
+import './styles/signals.css';
 import './styles/landscape.css';
 import './styles/method-footer.css';
 import './styles/drawer.css';

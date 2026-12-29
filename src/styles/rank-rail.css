@@ -16,7 +16,7 @@
 .rank-head,
 .rank-row {
   display: grid;
-  grid-template-columns: 42px minmax(0, 1fr) 78px 96px 136px 20px;
+  grid-template-columns: 42px minmax(0, 1fr) 96px 96px 136px 20px;
   align-items: center;
   column-gap: 10px;
 }
@@ -141,6 +141,13 @@
   font-weight: 550;
   letter-spacing: -0.02em;
   white-space: nowrap;
+}
+
+.row-metric .m-cov {
+  color: var(--dim);
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0;
 }
 
 .row-value {
@@ -370,6 +377,11 @@
 .tone-rose {
   background: rgba(255, 139, 156, 0.13);
   color: var(--rose);
+}
+
+.tone-violet {
+  background: rgba(182, 156, 255, 0.14);
+  color: var(--violet);
 }
 
 .pick-text {

@@ -32,6 +32,31 @@ export function formatTokens(tokens: number): string {
   return new Intl.NumberFormat('en-US').format(tokens);
 }
 
+/** 0–100 分制分数：76.8 → "76.8"，80 → "80" */
+export function formatScore(value: number | null | undefined, digits = 1): string {
+  if (value == null || !Number.isFinite(value)) return '—';
+  return trimZeros(value.toFixed(digits));
+}
+
+/** 中文大数：125016300000000 → "125 万亿"；1686112132178 → "1.7 万亿" */
+export function formatCnCompact(value: number | null | undefined, digits = 1): string {
+  if (value == null || !Number.isFinite(value)) return '—';
+  const abs = Math.abs(value);
+  const units: Array<[number, string]> = [
+    [1e12, '万亿'],
+    [1e8, '亿'],
+    [1e4, '万'],
+  ];
+  for (const [base, unit] of units) {
+    if (abs >= base) {
+      const scaled = value / base;
+      const text = Math.abs(scaled) >= 100 ? scaled.toFixed(0) : trimZeros(scaled.toFixed(digits));
+      return `${text} ${unit}`;
+    }
+  }
+  return new Intl.NumberFormat('en-US').format(Math.round(value));
+}
+
 /** 输入占比 → 最简整数比，例如 0.75 → "3 : 1" */
 export function formatRatio(inputWeight: number): string {
   const inPercent = Math.round(inputWeight * 100);

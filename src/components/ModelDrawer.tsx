@@ -2,15 +2,18 @@ import { useEffect } from 'react';
 import { ArrowUpRight, X } from 'lucide-react';
 import { DeveloperAvatar } from './DeveloperAvatar';
 import {
+  formatCnCompact,
   formatContext,
   formatModalities,
   formatPercent,
   formatPrice,
   formatRatio,
+  formatScore,
   formatTokens,
   formatValue,
 } from '../lib/format';
-import type { Rankings, Scope, ScoredModel } from '../types';
+import { SIGNALS } from '../lib/metrics';
+import type { Rankings, Scope, ScoredModel, SignalWeights } from '../types';
 
 const INDEX_LABELS: Record<string, string> = {
   codingAgent: '编程 Agent',
@@ -53,12 +56,13 @@ const RANK_SCOPES: Array<{ scope: Scope; label: string; tone: string }> = [
 interface ModelDrawerProps {
   model: ScoredModel | null;
   inputWeight: number;
+  weights: SignalWeights;
   rankings: Rankings;
   capabilityRank: number | null;
   onClose: () => void;
 }
 
-export function ModelDrawer({ model, inputWeight, rankings, capabilityRank, onClose }: ModelDrawerProps) {
+export function ModelDrawer({ model, inputWeight, weights, rankings, capabilityRank, onClose }: ModelDrawerProps) {
   useEffect(() => {
     if (!model) return undefined;
     const onKeyDown = (event: globalThis.KeyboardEvent) => {
@@ -100,6 +104,27 @@ export function ModelDrawer({ model, inputWeight, rankings, capabilityRank, onCl
   const outputCost = model.outputPrice * (1 - inputWeight);
   const inputCostShare = inputCost + outputCost > 0 ? inputCost / (inputCost + outputCost) : 0.5;
 
+  const activeWeightSum = SIGNALS.reduce(
+    (sum, signal) => sum + (model.components[signal.key] != null ? weights[signal.key] : 0),
+    0,
+  );
+  const signalRows = SIGNALS.map((signal) => {
+    let raw = '未上榜';
+    if (signal.key === 'aa') raw = `AA 智能 ${model.intelligence}`;
+    else if (signal.key === 'agent' && model.arenaAgent) raw = `指数 ${model.arenaAgent.index} · 第 ${model.arenaAgent.rank} 名`;
+    else if (signal.key === 'webdev' && model.arenaWebdev) raw = `ELO ${model.arenaWebdev.elo} · 第 ${model.arenaWebdev.rank} 名`;
+    else if (signal.key === 'usage' && model.usage) raw = `${formatCnCompact(model.usage.tokens)} tokens · 第 ${model.usage.rank} 名`;
+    const percentile = model.components[signal.key];
+    return {
+      key: signal.key,
+      label: signal.label,
+      hint: signal.hint,
+      raw,
+      percentile,
+      effectiveWeight: activeWeightSum > 0 && percentile != null ? weights[signal.key] / activeWeightSum : 0,
+    };
+  });
+
   return (
     <div className="drawer-root">
       <div className="drawer-backdrop" onClick={onClose} aria-hidden="true" />
@@ -140,8 +165,10 @@ export function ModelDrawer({ model, inputWeight, rankings, capabilityRank, onCl
           </div>
 
           <div className="drawer-tags">
-            <span className="tag tag-lime">AA 智能指数 {model.intelligence}</span>
-            {model.qualified ? <span className="tag">达标主力</span> : <span className="tag tag-warn">低于门槛</span>}
+            <span className="tag tag-lime">综合能力 {formatScore(model.composite)} 分</span>
+            <span className="tag">AA 智能指数 {model.intelligence}</span>
+            <span className="tag">信号 {model.coverage}/4</span>
+            {model.qualified ? <span className="tag">达标主力</span> : <span className="tag tag-warn">未达主力线</span>}
             {model.openWeights ? <span className="tag">开放权重</span> : null}
             <span className="tag">{formatContext(model.contextLength)} 上下文</span>
           </div>
@@ -156,9 +183,37 @@ export function ModelDrawer({ model, inputWeight, rankings, capabilityRank, onCl
               <small>分 / 美元</small>
             </div>
             <div className="drawer-hero-eq">
-              {model.intelligence} 分 ÷ 混合价 {formatPrice(model.blendedPrice)} ≈ {formatValue(model.value)} 分/美元
+              综合 {formatScore(model.composite)} 分 ÷ 混合价 {formatPrice(model.blendedPrice)} ≈ {formatValue(model.value)} 分/美元
             </div>
           </div>
+
+          <section className="drawer-section">
+            <h3>
+              综合能力构成 <span>四路榜内百分位 × 权重 · 0–100</span>
+            </h3>
+            <div className="mix-list">
+              {signalRows.map((row) => (
+                <div className={`mix-row ${row.percentile == null ? 'is-missing' : ''}`} key={row.key}>
+                  <div className="mix-row-head">
+                    <span className="mix-name">{row.label}</span>
+                    <span className="mix-raw" title={row.hint}>
+                      {row.raw}
+                    </span>
+                    <span className="mix-weight">
+                      {row.percentile == null ? '未计入' : `×${Math.round(row.effectiveWeight * 100)}%`}
+                    </span>
+                  </div>
+                  <div className="mix-bar" aria-hidden="true">
+                    <i style={{ width: `${Math.max(2, row.percentile ?? 0)}%` }} />
+                  </div>
+                  <b className="mix-val">{row.percentile == null ? '—' : formatScore(row.percentile)}</b>
+                </div>
+              ))}
+            </div>
+            <p className="domain-note">
+              综合能力分 {formatScore(model.composite)} = 四路百分位按 AA {Math.round(weights.aa * 100)}% / Agent {Math.round(weights.agent * 100)}% / WebDev {Math.round(weights.webdev * 100)}% / 调用量 {Math.round(weights.usage * 100)}% 加权；缺失信号按剩余权重归一化。当前覆盖 {model.coverage}/4 路。
+            </p>
+          </section>
 
           <section className="drawer-section">
             <h3>
@@ -205,11 +260,11 @@ export function ModelDrawer({ model, inputWeight, rankings, capabilityRank, onCl
 
           <section className="drawer-section">
             <h3>
-              能力画像 <span>AA 细分指数 · 0–100 标度</span>
+              AA 智能画像 <span>Artificial Analysis 细分指数 · 0–100 标度</span>
             </h3>
             <div className="domain-list">
               <div className="domain-row is-primary">
-                <span className="domain-label">综合智能</span>
+                <span className="domain-label">AA 综合智能</span>
                 <div className="domain-bar">
                   <i className="domain-fill" style={{ width: `${Math.min(100, Math.max(2, model.intelligence))}%` }} />
                 </div>
@@ -228,7 +283,7 @@ export function ModelDrawer({ model, inputWeight, rankings, capabilityRank, onCl
                 </div>
               ))}
             </div>
-            <p className="domain-note">综合智能为 Artificial Analysis Intelligence Index；细分指数仅展示公开给出的维度。</p>
+            <p className="domain-note">AA 综合智能为 Artificial Analysis Intelligence Index（综合能力分中占 40%）；细分指数仅展示公开给出的维度。</p>
           </section>
 
           <section className="drawer-section">

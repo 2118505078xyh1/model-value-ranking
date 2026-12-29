@@ -4,6 +4,7 @@ import { Hero } from './components/Hero';
 import { StatsStrip, type StatItem } from './components/StatsStrip';
 import { Leaderboard } from './components/Leaderboard';
 import { LandscapeChart } from './components/LandscapeChart';
+import { SignalBoards } from './components/SignalBoards';
 import { Methodology } from './components/Methodology';
 import { Footer } from './components/Footer';
 import { ModelDrawer } from './components/ModelDrawer';
@@ -124,7 +125,7 @@ export default function App() {
     {
       value: meta.qualifiedModels,
       label: '达标主力',
-      note: `智能指数 ≥ ${meta.capabilityFloor} · 国模 ${meta.domesticQualified} / 海外 ${meta.overseasQualified}`,
+      note: `AA ≥ ${meta.capabilityFloor} 且 ≥ ${meta.minCoverage} 路信号 · 国模 ${meta.domesticQualified} / 海外 ${meta.overseasQualified}`,
     },
     {
       value: (
@@ -134,7 +135,7 @@ export default function App() {
         </>
       ),
       label: '全球十强中的国模',
-      note: `按当前 ${formatRatio(inputWeight)} 配比计算`,
+      note: `按当前 ${formatRatio(inputWeight)} 配比与综合能力分计算`,
     },
   ];
 
@@ -166,6 +167,14 @@ export default function App() {
           onSelect={handleSelect}
         />
 
+        <SignalBoards
+          usage={dataset.boards.usage}
+          harness={dataset.boards.harness}
+          usageDate={meta.usageDate}
+          models={scored}
+          onSelect={handleSelect}
+        />
+
         <LandscapeChart
           scored={scored}
           inputWeight={inputWeight}
@@ -182,6 +191,7 @@ export default function App() {
       <ModelDrawer
         model={selectedModel}
         inputWeight={inputWeight}
+        weights={meta.weights}
         rankings={rankings}
         capabilityRank={selectedCapabilityRank}
         onClose={handleCloseDrawer}
