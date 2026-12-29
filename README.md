@@ -28,6 +28,7 @@ npm run dev        # 本地开发，默认 http://localhost:5173
 | `npm run preview` | 本地预览生产构建 |
 | `npm run update` | 抓取一次最新数据快照 |
 | `npm run auto` | 常驻本地自动更新器（默认每 6 小时，`UPDATE_INTERVAL_MINUTES` 可调） |
+| `npm run schedule install` | 注册 Windows 计划任务（每 6 小时自动抓取，`uninstall` 卸载，`status` 查看） |
 | `npm run check` | 仅做 TypeScript 类型检查 |
 
 ---
@@ -52,6 +53,7 @@ npm run dev        # 本地开发，默认 http://localhost:5173
 | 场景 | 方案 |
 | --- | --- |
 | 本地开发 | `npm run auto` 常驻，每 6 小时抓取一次 |
+| Windows 长期运行 | `npm run schedule install` 注册计划任务，系统空闲时也会自动更新 |
 | 服务器部署 | `npm run build` 后用任意静态服务器托管 `dist/`；仓库内置 GitHub Actions |
 | GitHub Actions | `.github/workflows/update-data.yml` 每 6 小时运行 `scripts/update-data.mjs`，有变化就提交新快照 |
 
