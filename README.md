@@ -65,7 +65,7 @@ npm run dev        # 本地开发，默认 http://localhost:5173
 | 服务器部署 | `npm run build` 后用任意静态服务器托管 `dist/`；仓库内置 GitHub Actions |
 | GitHub Actions | `.github/workflows/update-data.yml` 每 6 小时运行 `scripts/update-data.mjs`，有变化就提交新快照 |
 
-抓取失败时会**保留上一份可用快照**，不会用空数据覆盖榜单。
+抓取失败时会**保留上一份可用快照**，不会用空数据覆盖榜单。四个外部信号源若单独抓取失败（例如镜像站对机房 IP 返回 403），会沿用 `data/sources-cache.json` 中上一次成功的数据，并在快照的 `meta.sources` 里标注 `fallback: "cache"` 与缓存时间。
 
 ### 新增厂商 / 调整口径
 
@@ -90,6 +90,7 @@ model-value-ranking/
 │   └── auto-update.mjs      # 本地常驻自动更新
 ├── public/data/latest.json  # 前端读取的数据快照（自动生成）
 ├── data/history/            # 每日历史快照（自动生成）
+├── data/sources-cache.json  # 外部信号上一次成功抓取的缓存（自动生成）
 ├── src/
 │   ├── App.tsx              # 页面编排与状态
 │   ├── components/          # Hero / 榜单 / 图表 / 方法论 / 详情抽屉

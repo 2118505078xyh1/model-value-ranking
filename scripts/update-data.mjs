@@ -9,7 +9,7 @@
  *   node scripts/update-data.mjs
  *   npm run update
  */
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
@@ -26,6 +26,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const API_URL = process.env.OPENROUTER_MODELS_URL || 'https://openrouter.ai/api/v1/models';
 const OUTPUT_FILE = path.join(ROOT, 'public', 'data', 'latest.json');
 const HISTORY_DIR = path.join(ROOT, 'data', 'history');
+const CACHE_FILE = path.join(ROOT, 'data', 'sources-cache.json');
 
 export const METHODOLOGY_VERSION = '2.0';
 export const CAPABILITY_FLOOR = 30;
@@ -336,11 +337,31 @@ function previewBoard(models, scope, inputWeight, topN = TOP_N) {
   );
 }
 
-/** 抓取四路外部信号，任一失败不影响主流程（记录到 meta.sources） */
+/** 上一次成功抓取的外部数据缓存（GitHub Actions 等机房 IP 偶尔会被镜像站拦截） */
+async function readSourceCache() {
+  try {
+    const raw = await readFile(CACHE_FILE, 'utf8');
+    const parsed = JSON.parse(raw);
+    return parsed && typeof parsed === 'object' ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+
+function hasCached(key, cache) {
+  const value = cache?.[key];
+  if (key === 'usage') return Array.isArray(value?.entries) && value.entries.length > 0;
+  return Array.isArray(value) && value.length > 0;
+}
+
+/**
+ * 抓取四路外部信号，任一失败不影响主流程（记录到 meta.sources）。
+ * 失败时若本地有上一次成功的缓存，则沿用缓存并在 meta.sources 里标注 fallback。
+ */
 async function fetchExternal(log) {
   const tasks = {
     arenaAgent: async () => parseArenaAgent(await fetchText(SOURCES.arenaAgent)),
-    // benchmarklist.com 偶发超时，单独放宽超时与重试次数
+    // benchmarklist.com 偶发超时或被机房 IP 拦截，单独放宽超时与重试次数
     arenaWebdev: async () =>
       parseArenaWebdev(await fetchText(SOURCES.arenaWebdev, { timeoutMs: 45_000, maxAttempts: 5 })),
     aaCoding: async () => parseAaCoding(await fetchText(SOURCES.aaCoding)),
@@ -349,8 +370,12 @@ async function fetchExternal(log) {
   };
   const results = await Promise.allSettled(Object.values(tasks).map((fn) => fn()));
   const keys = Object.keys(tasks);
+  const cache = await readSourceCache();
+  const updatedAt = { ...(cache.updatedAt ?? {}) };
+  const nextCache = { arenaAgent: cache.arenaAgent ?? [], arenaWebdev: cache.arenaWebdev ?? [], aaCoding: cache.aaCoding ?? [], usage: cache.usage ?? null };
   const data = {};
   const status = {};
+  const now = new Date().toISOString();
   results.forEach((result, index) => {
     const key = keys[index];
     if (result.status === 'fulfilled') {
@@ -358,16 +383,36 @@ async function fetchExternal(log) {
       if (key === 'usage') {
         data.usage = value.entries;
         data.usageDate = value.date;
+        nextCache.usage = { date: value.date, entries: value.entries };
       } else {
         data[key] = value;
+        nextCache[key] = value;
       }
+      updatedAt[key] = now;
       status[key] = { ok: true };
     } else {
-      data[key] = [];
-      status[key] = { ok: false, error: String(result.reason?.message ?? result.reason) };
-      log(`[update] ⚠ 外部源 ${key} 抓取失败：${status[key].error}`);
+      const error = String(result.reason?.message ?? result.reason);
+      if (hasCached(key, cache)) {
+        const cachedAt = updatedAt[key] ?? null;
+        if (key === 'usage') {
+          data.usage = cache.usage.entries;
+          data.usageDate = cache.usage.date;
+          data.usageStale = true;
+        } else {
+          data[key] = cache[key];
+        }
+        status[key] = { ok: false, error, fallback: 'cache', cachedAt };
+        log(`[update] ⚠ 外部源 ${key} 抓取失败（${error}），沿用 ${cachedAt ?? '上一次'} 的缓存数据`);
+      } else {
+        data[key] = [];
+        status[key] = { ok: false, error };
+        log(`[update] ⚠ 外部源 ${key} 抓取失败且无缓存：${error}`);
+      }
     }
   });
+  nextCache.updatedAt = updatedAt;
+  await mkdir(path.dirname(CACHE_FILE), { recursive: true });
+  await writeFile(CACHE_FILE, `${JSON.stringify(nextCache, null, 2)}\n`, 'utf8');
   return { data, status };
 }
 
@@ -422,8 +467,10 @@ export async function updateData({ log = console.log, writeHistory = true } = {}
     compositeModels: compositeModels.length,
     usageDate,
     harnessCount: harness.length,
-    arenaAgentUpdated: sourceStatus.arenaAgent?.ok ? 'live' : 'unavailable',
-    arenaWebdevUpdated: sourceStatus.arenaWebdev?.ok ? 'live' : 'unavailable',
+    arenaAgentUpdated: sourceStatus.arenaAgent?.ok ? 'live' : sourceStatus.arenaAgent?.fallback === 'cache' ? 'cache' : 'unavailable',
+    arenaWebdevUpdated: sourceStatus.arenaWebdev?.ok ? 'live' : sourceStatus.arenaWebdev?.fallback === 'cache' ? 'cache' : 'unavailable',
+    aaCodingUpdated: sourceStatus.aaCoding?.ok ? 'live' : sourceStatus.aaCoding?.fallback === 'cache' ? 'cache' : 'unavailable',
+    usageUpdated: sourceStatus.usage?.ok ? 'live' : sourceStatus.usage?.fallback === 'cache' ? 'cache' : 'unavailable',
   };
 
   const dataset = {

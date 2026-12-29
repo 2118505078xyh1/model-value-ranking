@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-29T12:17:49.782Z",
+    "generatedAt": "2026-12-29T12:20:11.975Z",
     "methodologyVersion": "2.0",
     "source": "OpenRouter Models API",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
@@ -26,8 +26,7 @@
         "ok": true
       },
       "arenaWebdev": {
-        "ok": false,
-        "error": "HTTP 403 Forbidden"
+        "ok": true
       },
       "aaCoding": {
         "ok": true
@@ -41,7 +40,9 @@
     "usageDate": "2026-12-28",
     "harnessCount": 15,
     "arenaAgentUpdated": "live",
-    "arenaWebdevUpdated": "unavailable"
+    "arenaWebdevUpdated": "live",
+    "aaCodingUpdated": "live",
+    "usageUpdated": "live"
   },
   "models": [
     {
@@ -150,7 +151,11 @@
         "costPerTask": 11.09,
         "confidence": "1,416 – 1,466"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 4,
+        "elo": 1815.9,
+        "votes": 4026
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 591700755572,
@@ -160,11 +165,11 @@
       "components": {
         "aa": 96.7,
         "agent": 99.3,
-        "webdev": null,
+        "webdev": 97.8,
         "usage": 93.2
       },
-      "composite": 96.5,
-      "coverage": 3
+      "composite": 96.7,
+      "coverage": 4
     },
     {
       "id": "anthropic/claude-haiku-5.5",
@@ -213,7 +218,11 @@
         "costPerTask": 0.11,
         "confidence": "1,099 – 1,124"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 56,
+        "elo": 1593.3,
+        "votes": 15478
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 2862260284000,
@@ -223,11 +232,11 @@
       "components": {
         "aa": 44.6,
         "agent": 59.3,
-        "webdev": null,
+        "webdev": 67,
         "usage": 98.2
       },
-      "composite": 61.7,
-      "coverage": 3
+      "composite": 62.7,
+      "coverage": 4
     },
     {
       "id": "anthropic/claude-opus-5.5",
@@ -276,7 +285,11 @@
         "costPerTask": 6.93,
         "confidence": "1,354 – 1,412"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 3,
+        "elo": 1820.5,
+        "votes": 7073
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 4596480685310,
@@ -286,11 +299,11 @@
       "components": {
         "aa": 85.9,
         "agent": 96.7,
-        "webdev": null,
+        "webdev": 98.4,
         "usage": 98.7
       },
-      "composite": 91.8,
-      "coverage": 3
+      "composite": 93.1,
+      "coverage": 4
     },
     {
       "id": "anthropic/claude-opus-5.6",
@@ -338,7 +351,11 @@
         "costPerTask": 2.45,
         "confidence": "1,362 – 1,397"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 2,
+        "elo": 1861.2,
+        "votes": 2070
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 1730613975499,
@@ -348,11 +365,11 @@
       "components": {
         "aa": 98.9,
         "agent": 95.3,
-        "webdev": null,
+        "webdev": 99,
         "usage": 96.3
       },
-      "composite": 97.4,
-      "coverage": 3
+      "composite": 97.7,
+      "coverage": 4
     },
     {
       "id": "anthropic/claude-sonnet-5.5",
@@ -400,7 +417,11 @@
         "costPerTask": 4.33,
         "confidence": "1,265 – 1,351"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 7,
+        "elo": 1769.6,
+        "votes": 9210
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 1718011800506,
@@ -410,11 +431,11 @@
       "components": {
         "aa": 79.3,
         "agent": 90,
-        "webdev": null,
+        "webdev": 95.8,
         "usage": 96.2
       },
-      "composite": 86.2,
-      "coverage": 3
+      "composite": 88.1,
+      "coverage": 4
     },
     {
       "id": "anthropic/claude-sonnet-5.6",
@@ -517,7 +538,11 @@
       "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview",
       "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
       "arenaAgent": null,
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 49,
+        "elo": 1617.6,
+        "votes": 1341
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 6478621724,
@@ -527,11 +552,11 @@
       "components": {
         "aa": 31.5,
         "agent": null,
-        "webdev": null,
+        "webdev": 71.5,
         "usage": 66.9
       },
-      "composite": 43.3,
-      "coverage": 2
+      "composite": 50.4,
+      "coverage": 3
     },
     {
       "id": "cohere/command-a-plus",
@@ -690,7 +715,11 @@
         "costPerTask": 0.15,
         "confidence": "1,097 – 1,107"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 33,
+        "elo": 1657.3,
+        "votes": 25560
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 27639057420974,
@@ -700,11 +729,11 @@
       "components": {
         "aa": 37,
         "agent": 49.3,
-        "webdev": null,
+        "webdev": 80.4,
         "usage": 99.8
       },
-      "composite": 55.8,
-      "coverage": 3
+      "composite": 60.7,
+      "coverage": 4
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214",
@@ -752,7 +781,11 @@
         "costPerTask": 0.16,
         "confidence": "1,139 – 1,170"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 20,
+        "elo": 1694.5,
+        "votes": 9552
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 125016307298303,
@@ -762,11 +795,11 @@
       "components": {
         "aa": 65.2,
         "agent": 67.3,
-        "webdev": null,
+        "webdev": 87.5,
         "usage": 99.9
       },
-      "composite": 74.4,
-      "coverage": 3
+      "composite": 77,
+      "coverage": 4
     },
     {
       "id": "google/gemini-4-carbon",
@@ -816,7 +849,11 @@
         "costPerTask": 1.83,
         "confidence": "1,305 – 1,321"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 10,
+        "elo": 1758.7,
+        "votes": 5910
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 582176645382,
@@ -826,11 +863,11 @@
       "components": {
         "aa": 85.9,
         "agent": 91.3,
-        "webdev": null,
+        "webdev": 93.9,
         "usage": 92.9
       },
-      "composite": 89,
-      "coverage": 3
+      "composite": 90,
+      "coverage": 4
     },
     {
       "id": "google/gemini-4-hydrogen",
@@ -880,7 +917,11 @@
         "costPerTask": 1.51,
         "confidence": "1,250 – 1,280"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 19,
+        "elo": 1697.2,
+        "votes": 5102
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 426646513490,
@@ -890,11 +931,11 @@
       "components": {
         "aa": 77.2,
         "agent": 87.3,
-        "webdev": null,
+        "webdev": 88.1,
         "usage": 91.8
       },
-      "composite": 83.4,
-      "coverage": 3
+      "composite": 84.3,
+      "coverage": 4
     },
     {
       "id": "google/gemini-4-neon",
@@ -944,7 +985,11 @@
         "costPerTask": 2.55,
         "confidence": "1,320 – 1,353"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 9,
+        "elo": 1760.8,
+        "votes": 5562
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 2782866809505,
@@ -954,11 +999,11 @@
       "components": {
         "aa": 91.3,
         "agent": 92.7,
-        "webdev": null,
+        "webdev": 94.6,
         "usage": 98.1
       },
-      "composite": 93.4,
-      "coverage": 3
+      "composite": 93.6,
+      "coverage": 4
     },
     {
       "id": "google/gemini-helium",
@@ -1008,7 +1053,11 @@
         "costPerTask": 1.12,
         "confidence": "1,261 – 1,307"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 12,
+        "elo": 1754.5,
+        "votes": 3092
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 638092473365,
@@ -1018,11 +1067,11 @@
       "components": {
         "aa": 85.9,
         "agent": 88.7,
-        "webdev": null,
+        "webdev": 92.6,
         "usage": 93.7
       },
-      "composite": 88.6,
-      "coverage": 3
+      "composite": 89.4,
+      "coverage": 4
     },
     {
       "id": "inclusionai/ling-3.2-flash",
@@ -1127,7 +1176,11 @@
         "costPerTask": 0.059,
         "confidence": "1,085 – 1,097"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 35,
+        "elo": 1655.2,
+        "votes": 3850
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 6321676721237,
@@ -1137,11 +1190,11 @@
       "components": {
         "aa": 54.3,
         "agent": 42,
-        "webdev": null,
+        "webdev": 79.8,
         "usage": 99
       },
-      "composite": 62.4,
-      "coverage": 3
+      "composite": 65.9,
+      "coverage": 4
     },
     {
       "id": "meta/muse-glimmer-1.5",
@@ -1191,7 +1244,11 @@
         "costPerTask": 0.18,
         "confidence": "1,005 – 1,044"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 58,
+        "elo": 1589.6,
+        "votes": 1847
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 313266678153,
@@ -1201,11 +1258,11 @@
       "components": {
         "aa": 37,
         "agent": 20.7,
-        "webdev": null,
+        "webdev": 65.7,
         "usage": 89.6
       },
-      "composite": 46.1,
-      "coverage": 3
+      "composite": 50,
+      "coverage": 4
     },
     {
       "id": "meta/muse-glimmer-30b",
@@ -1309,7 +1366,11 @@
         "costPerTask": 1.35,
         "confidence": "1,101 – 1,133"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 38,
+        "elo": 1642.3,
+        "votes": 9452
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 98750235708,
@@ -1319,11 +1380,11 @@
       "components": {
         "aa": 65.2,
         "agent": 60.7,
-        "webdev": null,
+        "webdev": 77.9,
         "usage": 85.7
       },
-      "composite": 69.2,
-      "coverage": 3
+      "composite": 70.9,
+      "coverage": 4
     },
     {
       "id": "minimax/minimax-m4",
@@ -1370,7 +1431,11 @@
         "costPerTask": 0.66,
         "confidence": "1,203 – 1,238"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 17,
+        "elo": 1734.8,
+        "votes": 3445
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 2495289721572,
@@ -1380,11 +1445,11 @@
       "components": {
         "aa": 69.6,
         "agent": 76.7,
-        "webdev": null,
+        "webdev": 89.4,
         "usage": 97.3
       },
-      "composite": 78.3,
-      "coverage": 3
+      "composite": 80.5,
+      "coverage": 4
     },
     {
       "id": "mistralai/mistral-5-flash",
@@ -1433,7 +1498,11 @@
         "costPerTask": 0.24,
         "confidence": "1,130 – 1,166"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 32,
+        "elo": 1657.9,
+        "votes": 2735
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 3111094532681,
@@ -1443,11 +1512,11 @@
       "components": {
         "aa": 54.3,
         "agent": 66,
-        "webdev": null,
+        "webdev": 81.1,
         "usage": 98.4
       },
-      "composite": 68.3,
-      "coverage": 3
+      "composite": 70.8,
+      "coverage": 4
     },
     {
       "id": "mistralai/mistral-5-nano",
@@ -1495,7 +1564,11 @@
         "costPerTask": 0.12,
         "confidence": "1,081 – 1,098"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 54,
+        "elo": 1604.9,
+        "votes": 2808
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 1227850097238,
@@ -1505,11 +1578,11 @@
       "components": {
         "aa": 44.6,
         "agent": 40,
-        "webdev": null,
+        "webdev": 68.3,
         "usage": 95.4
       },
-      "composite": 56.2,
-      "coverage": 3
+      "composite": 58.6,
+      "coverage": 4
     },
     {
       "id": "mistralai/mistral-large-4-0",
@@ -1558,7 +1631,11 @@
         "costPerTask": 0.4,
         "confidence": "1,001 – 1,043"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 69,
+        "elo": 1574.7,
+        "votes": 5417
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 64061105212,
@@ -1568,11 +1645,11 @@
       "components": {
         "aa": 18.5,
         "agent": 19.3,
-        "webdev": null,
+        "webdev": 59.3,
         "usage": 84.2
       },
-      "composite": 35.1,
-      "coverage": 3
+      "composite": 40,
+      "coverage": 4
     },
     {
       "id": "moonshotai/kimi-k3.1-pro",
@@ -1622,7 +1699,11 @@
         "costPerTask": 1.32,
         "confidence": "1,143 – 1,168"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 25,
+        "elo": 1682.7,
+        "votes": 8486
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 5676228471524,
@@ -1632,11 +1713,11 @@
       "components": {
         "aa": 69.6,
         "agent": 68.7,
-        "webdev": null,
+        "webdev": 84.3,
         "usage": 98.8
       },
-      "composite": 76.7,
-      "coverage": 3
+      "composite": 78.2,
+      "coverage": 4
     },
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -1683,7 +1764,11 @@
         "costPerTask": 0.31,
         "confidence": "1,197 – 1,252"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 6,
+        "elo": 1773.4,
+        "votes": 3204
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 1686112132178,
@@ -1693,11 +1778,11 @@
       "components": {
         "aa": 72.8,
         "agent": 78,
-        "webdev": null,
+        "webdev": 96.5,
         "usage": 95.9
       },
-      "composite": 79.9,
-      "coverage": 3
+      "composite": 83.2,
+      "coverage": 4
     },
     {
       "id": "nvidia/nemotron-3.5-super-vl",
@@ -1803,7 +1888,11 @@
         "costPerTask": 0.098,
         "confidence": "1,088 – 1,097"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 66,
+        "elo": 1580.9,
+        "votes": 37005
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 7597265683707,
@@ -1813,11 +1902,11 @@
       "components": {
         "aa": 18.5,
         "agent": 43.3,
-        "webdev": null,
+        "webdev": 60.3,
         "usage": 99.3
       },
-      "composite": 44.9,
-      "coverage": 3
+      "composite": 48,
+      "coverage": 4
     },
     {
       "id": "openai/gpt-6.1-terra",
@@ -1865,7 +1954,11 @@
         "costPerTask": 1.01,
         "confidence": "1,226 – 1,248"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 22,
+        "elo": 1693.8,
+        "votes": 7520
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 764012961638,
@@ -1875,11 +1968,11 @@
       "components": {
         "aa": 75,
         "agent": 80.7,
-        "webdev": null,
+        "webdev": 86.2,
         "usage": 94.5
       },
-      "composite": 81.3,
-      "coverage": 3
+      "composite": 82.3,
+      "coverage": 4
     },
     {
       "id": "openai/gpt-6.2-sol",
@@ -1928,7 +2021,11 @@
         "costPerTask": 1.06,
         "confidence": "1,200 – 1,239"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 11,
+        "elo": 1756.2,
+        "votes": 4577
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 1714916602297,
@@ -1938,11 +2035,11 @@
       "components": {
         "aa": 81.5,
         "agent": 75.3,
-        "webdev": null,
+        "webdev": 93.3,
         "usage": 96
       },
-      "composite": 83.6,
-      "coverage": 3
+      "composite": 85.5,
+      "coverage": 4
     },
     {
       "id": "openai/gpt-6.3-astra",
@@ -1991,7 +2088,11 @@
         "costPerTask": 3.94,
         "confidence": "1,369 – 1,421"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 1,
+        "elo": 1936.1,
+        "votes": 2265
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 1149094687483,
@@ -2001,11 +2102,11 @@
       "components": {
         "aa": 94.6,
         "agent": 98,
-        "webdev": null,
+        "webdev": 99.7,
         "usage": 95.1
       },
-      "composite": 95.6,
-      "coverage": 3
+      "composite": 96.4,
+      "coverage": 4
     },
     {
       "id": "qwen/qwen4-35b-a3b",
@@ -2053,7 +2154,11 @@
         "costPerTask": 0.073,
         "confidence": "1,070 – 1,109"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 70,
+        "elo": 1564.3,
+        "votes": 1054
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 2182473119897,
@@ -2063,11 +2168,11 @@
       "components": {
         "aa": 18.5,
         "agent": 40,
-        "webdev": null,
+        "webdev": 58.7,
         "usage": 97
       },
-      "composite": 43.5,
-      "coverage": 3
+      "composite": 46.5,
+      "coverage": 4
     },
     {
       "id": "qwen/qwen4-max",
@@ -2114,7 +2219,11 @@
         "costPerTask": 1.9,
         "confidence": "1,149 – 1,179"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 16,
+        "elo": 1734.9,
+        "votes": 3586
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 278027570570,
@@ -2124,11 +2233,11 @@
       "components": {
         "aa": 62,
         "agent": 70,
-        "webdev": null,
+        "webdev": 90.1,
         "usage": 88.9
       },
-      "composite": 70.7,
-      "coverage": 3
+      "composite": 74.6,
+      "coverage": 4
     },
     {
       "id": "reflection/beam-1.0-501b-a23b",
@@ -2176,7 +2285,11 @@
         "costPerTask": null,
         "confidence": "945 – 987"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 113,
+        "elo": 1438.5,
+        "votes": 2437
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 16279546418,
@@ -2186,11 +2299,11 @@
       "components": {
         "aa": 7.6,
         "agent": 10,
-        "webdev": null,
+        "webdev": 36.9,
         "usage": 74.2
       },
-      "composite": 24.9,
-      "coverage": 3
+      "composite": 27.3,
+      "coverage": 4
     },
     {
       "id": "stepfun/step-5",
@@ -2238,7 +2351,11 @@
         "costPerTask": 0.77,
         "confidence": "1,027 – 1,068"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 62,
+        "elo": 1582.3,
+        "votes": 10046
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 26914870957,
@@ -2248,11 +2365,11 @@
       "components": {
         "aa": 54.3,
         "agent": 25.3,
-        "webdev": null,
+        "webdev": 63.1,
         "usage": 78.4
       },
-      "composite": 53.1,
-      "coverage": 3
+      "composite": 55.1,
+      "coverage": 4
     },
     {
       "id": "subquadratic/subq-savant-1.5",
@@ -2356,7 +2473,11 @@
         "costPerTask": 0.57,
         "confidence": "1,136 – 1,156"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 37,
+        "elo": 1651.3,
+        "votes": 6600
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 364843796260,
@@ -2366,11 +2487,11 @@
       "components": {
         "aa": 40.2,
         "agent": 64.7,
-        "webdev": null,
+        "webdev": 78.5,
         "usage": 90.4
       },
-      "composite": 58.9,
-      "coverage": 3
+      "composite": 62.8,
+      "coverage": 4
     },
     {
       "id": "tencent/hy4-flash",
@@ -2416,7 +2537,11 @@
         "costPerTask": 0.027,
         "confidence": "1,042 – 1,073"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 61,
+        "elo": 1583.8,
+        "votes": 4421
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 2553763545302,
@@ -2426,11 +2551,11 @@
       "components": {
         "aa": 12,
         "agent": 28.7,
-        "webdev": null,
+        "webdev": 63.8,
         "usage": 97.6
       },
-      "composite": 37.6,
-      "coverage": 3
+      "composite": 42.8,
+      "coverage": 4
     },
     {
       "id": "thinkingmachines/inkling-2-mini",
@@ -2476,7 +2601,11 @@
         "costPerTask": 0.14,
         "confidence": "997 – 1,025"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 71,
+        "elo": 1560.8,
+        "votes": 4078
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 352447478887,
@@ -2486,11 +2615,11 @@
       "components": {
         "aa": 9.8,
         "agent": 18,
-        "webdev": null,
+        "webdev": 58,
         "usage": 90.3
       },
-      "composite": 32,
-      "coverage": 3
+      "composite": 37.2,
+      "coverage": 4
     },
     {
       "id": "thinkingmachines/inkling-2-small",
@@ -2537,7 +2666,11 @@
         "costPerTask": 0.25,
         "confidence": "1,094 – 1,110"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 40,
+        "elo": 1639.5,
+        "votes": 1215
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 579658393126,
@@ -2547,11 +2680,11 @@
       "components": {
         "aa": 29.3,
         "agent": 49.3,
-        "webdev": null,
+        "webdev": 76.6,
         "usage": 92.8
       },
-      "composite": 50.2,
-      "coverage": 3
+      "composite": 55.5,
+      "coverage": 4
     },
     {
       "id": "upstage/solar-mini-4-5",
@@ -2653,7 +2786,11 @@
         "costPerTask": 3.47,
         "confidence": "1,083 – 1,126"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 39,
+        "elo": 1641.4,
+        "votes": 11704
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 198279566929,
@@ -2663,11 +2800,11 @@
       "components": {
         "aa": 44.6,
         "agent": 53.3,
-        "webdev": null,
+        "webdev": 77.2,
         "usage": 87.8
       },
-      "composite": 57.6,
-      "coverage": 3
+      "composite": 61.5,
+      "coverage": 4
     },
     {
       "id": "xiaomi/mimo-v2.6-pro",
@@ -2717,7 +2854,11 @@
         "costPerTask": 0.16,
         "confidence": "1,098 – 1,111"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 45,
+        "elo": 1626.6,
+        "votes": 13668
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 679954281984,
@@ -2727,11 +2868,11 @@
       "components": {
         "aa": 27.2,
         "agent": 53.3,
-        "webdev": null,
+        "webdev": 74,
         "usage": 93.8
       },
-      "composite": 50.4,
-      "coverage": 3
+      "composite": 55.1,
+      "coverage": 4
     },
     {
       "id": "z-ai/glm-5.3-flash",
@@ -2781,7 +2922,11 @@
         "costPerTask": 0.16,
         "confidence": "1,050 – 1,072"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 52,
+        "elo": 1612.2,
+        "votes": 28325
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 6623892183832,
@@ -2791,11 +2936,11 @@
       "components": {
         "aa": 25,
         "agent": 30,
-        "webdev": null,
+        "webdev": 69.6,
         "usage": 99.1
       },
-      "composite": 44.8,
-      "coverage": 3
+      "composite": 49.7,
+      "coverage": 4
     },
     {
       "id": "z-ai/glm-5.4",
@@ -2843,7 +2988,11 @@
         "costPerTask": 1.01,
         "confidence": "1,111 – 1,151"
       },
-      "arenaWebdev": null,
+      "arenaWebdev": {
+        "rank": 21,
+        "elo": 1694.1,
+        "votes": 4326
+      },
       "usage": {
         "date": "2026-12-28",
         "tokens": 1047480424020,
@@ -2853,11 +3002,11 @@
       "components": {
         "aa": 54.3,
         "agent": 62,
-        "webdev": null,
+        "webdev": 86.9,
         "usage": 94.9
       },
-      "composite": 66.4,
-      "coverage": 3
+      "composite": 70.5,
+      "coverage": 4
     }
   ],
   "boards": {
@@ -3043,7 +3192,148 @@
         "modelId": null
       }
     ],
-    "arenaWebdev": [],
+    "arenaWebdev": [
+      {
+        "name": "GPT-6.3 Astra (Max)",
+        "elo": 1936.1,
+        "rank": 1,
+        "votes": 2265,
+        "modelId": "openai/gpt-6.3-astra"
+      },
+      {
+        "name": "Claude Opus 5.6 (High)",
+        "elo": 1861.2,
+        "rank": 2,
+        "votes": 2070,
+        "modelId": "anthropic/claude-opus-5.6"
+      },
+      {
+        "name": "Claude Opus 5.5 (Max)",
+        "elo": 1820.5,
+        "rank": 3,
+        "votes": 7073,
+        "modelId": "anthropic/claude-opus-5.5"
+      },
+      {
+        "name": "Claude Fable 5.2 (xHigh)",
+        "elo": 1815.9,
+        "rank": 4,
+        "votes": 4026,
+        "modelId": "anthropic/claude-fable-5.2"
+      },
+      {
+        "name": "GPT-6.2 Astra (Max)",
+        "elo": 1778.4,
+        "rank": 5,
+        "votes": 4558,
+        "modelId": null
+      },
+      {
+        "name": "Kimi K3.2 Flash (Max)",
+        "elo": 1773.4,
+        "rank": 6,
+        "votes": 3204,
+        "modelId": "moonshotai/kimi-k3.2-flash"
+      },
+      {
+        "name": "Claude Sonnet 5.5 (xHigh)",
+        "elo": 1769.6,
+        "rank": 7,
+        "votes": 9210,
+        "modelId": "anthropic/claude-sonnet-5.5"
+      },
+      {
+        "name": "GPT-6 Astra (Max)",
+        "elo": 1765.8,
+        "rank": 8,
+        "votes": 11313,
+        "modelId": null
+      },
+      {
+        "name": "Gemini 4 Neon (xHigh)",
+        "elo": 1760.8,
+        "rank": 9,
+        "votes": 5562,
+        "modelId": "google/gemini-4-neon"
+      },
+      {
+        "name": "Gemini 4 Carbon (High)",
+        "elo": 1758.7,
+        "rank": 10,
+        "votes": 5910,
+        "modelId": "google/gemini-4-carbon"
+      },
+      {
+        "name": "GPT-6.2 Sol (Max)",
+        "elo": 1756.2,
+        "rank": 11,
+        "votes": 4577,
+        "modelId": "openai/gpt-6.2-sol"
+      },
+      {
+        "name": "Gemini Helium (xHigh)",
+        "elo": 1754.5,
+        "rank": 12,
+        "votes": 3092,
+        "modelId": "google/gemini-helium"
+      },
+      {
+        "name": "GPT-6.1 Sol (Max)",
+        "elo": 1750,
+        "rank": 13,
+        "votes": 8703,
+        "modelId": null
+      },
+      {
+        "name": "Claude Fable 5.1 (Max)",
+        "elo": 1740.9,
+        "rank": 14,
+        "votes": 12741,
+        "modelId": null
+      },
+      {
+        "name": "MAI-Code-2.1",
+        "elo": 1740.1,
+        "rank": 15,
+        "votes": 1477,
+        "modelId": null
+      },
+      {
+        "name": "Qwen4-Max (xHigh)",
+        "elo": 1734.9,
+        "rank": 16,
+        "votes": 3586,
+        "modelId": "qwen/qwen4-max"
+      },
+      {
+        "name": "MiniMax-M4",
+        "elo": 1734.8,
+        "rank": 17,
+        "votes": 3445,
+        "modelId": "minimax/minimax-m4"
+      },
+      {
+        "name": "Muse Wonder Full (Max)",
+        "elo": 1722,
+        "rank": 18,
+        "votes": 2015,
+        "modelId": null
+      },
+      {
+        "name": "Gemini 4 Hydrogen (xHigh)",
+        "elo": 1697.2,
+        "rank": 19,
+        "votes": 5102,
+        "modelId": "google/gemini-4-hydrogen"
+      },
+      {
+        "name": "DeepSeek-V4.1-Flash-20261214 (Max)",
+        "elo": 1694.5,
+        "rank": 20,
+        "votes": 9552,
+        "modelId": "deepseek/deepseek-v4.1-flash-1214"
+      }
+    ],
     "usage": [
       {
         "slug": "deepseek/deepseek-v4.1-flash-20261214",
