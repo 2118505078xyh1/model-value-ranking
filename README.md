@@ -111,7 +111,7 @@ model-value-ranking/
 | 工作流 | 触发 | 作用 |
 | --- | --- | --- |
 | `update-data.yml` | 每 6 小时 / 手动 | 抓取最新数据快照，有变化就提交 |
-| `deploy-pages.yml` | 推送到 `main` / 手动 | 构建并发布到 GitHub Pages |
+| `deploy-pages.yml` | 推送到 `main` / 数据更新完成后自动触发 / 手动 | 构建并发布到 GitHub Pages |
 
 启用步骤：**Settings → Pages → Source 选 `GitHub Actions`**。发布后访问 `https://<你的用户名>.github.io/<仓库名>/`。
 
