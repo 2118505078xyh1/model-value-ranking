@@ -4,7 +4,7 @@ import { Hero } from './components/Hero';
 import { StatsStrip, type StatItem } from './components/StatsStrip';
 import { Leaderboard } from './components/Leaderboard';
 import { LandscapeChart } from './components/LandscapeChart';
-import { SignalBoards } from './components/SignalBoards';
+import { SignalTables } from './components/SignalTables';
 import { Methodology } from './components/Methodology';
 import { Footer } from './components/Footer';
 import { ModelDrawer } from './components/ModelDrawer';
@@ -167,10 +167,11 @@ export default function App() {
           onSelect={handleSelect}
         />
 
-        <SignalBoards
+        <SignalTables
           usage={dataset.boards.usage}
           harness={dataset.boards.harness}
           usageDate={meta.usageDate}
+          generatedAt={meta.generatedAt}
           models={scored}
           onSelect={handleSelect}
         />

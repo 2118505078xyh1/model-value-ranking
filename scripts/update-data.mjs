@@ -17,7 +17,7 @@ import {
   fetchText,
   parseArenaAgent,
   parseArenaWebdev,
-  parseAaCoding,
+  parseHarnessRanking,
   parseUsage,
 } from './sources.mjs';
 import { WEIGHTS, MIN_COVERAGE, enrichModels, buildHarnessBoard } from './enrich.mjs';
@@ -364,7 +364,7 @@ async function fetchExternal(log) {
     // benchmarklist.com 偶发超时或被机房 IP 拦截，单独放宽超时与重试次数
     arenaWebdev: async () =>
       parseArenaWebdev(await fetchText(SOURCES.arenaWebdev, { timeoutMs: 45_000, maxAttempts: 5 })),
-    aaCoding: async () => parseAaCoding(await fetchText(SOURCES.aaCoding)),
+    harness: async () => parseHarnessRanking(await fetchText(SOURCES.harness)),
     usage: async () =>
       parseUsage(JSON.parse(await fetchText(SOURCES.usage, { accept: 'application/json' }))),
   };
@@ -372,7 +372,7 @@ async function fetchExternal(log) {
   const keys = Object.keys(tasks);
   const cache = await readSourceCache();
   const updatedAt = { ...(cache.updatedAt ?? {}) };
-  const nextCache = { arenaAgent: cache.arenaAgent ?? [], arenaWebdev: cache.arenaWebdev ?? [], aaCoding: cache.aaCoding ?? [], usage: cache.usage ?? null };
+  const nextCache = { arenaAgent: cache.arenaAgent ?? [], arenaWebdev: cache.arenaWebdev ?? [], harness: cache.harness ?? [], usage: cache.usage ?? null };
   const data = {};
   const status = {};
   const now = new Date().toISOString();
@@ -425,10 +425,10 @@ export async function updateData({ log = console.log, writeHistory = true } = {}
   const baseDataset = buildDataset(payload);
   const { meta, models: baseModels } = baseDataset;
 
-  log('[update] 正在拉取 Arena Agent / Arena WebDev / AA Coding / OpenRouter 用量…');
+  log('[update] 正在拉取 Arena Agent / Arena WebDev / OpenRouter 用量与 Harness 榜…');
   const { data: external, status: sourceStatus } = await fetchExternal(log);
   log(
-    `[update] 外部源：Agent ${external.arenaAgent.length} 条 · WebDev ${external.arenaWebdev.length} 条 · Coding ${external.aaCoding.length} 条 · 用量 ${external.usage.length} 条`,
+    `[update] 外部源：Agent ${external.arenaAgent.length} 条 · WebDev ${external.arenaWebdev.length} 条 · Harness ${external.harness.length} 条 · 用量 ${external.usage.length} 条`,
   );
 
   const enriched = enrichModels(baseModels, {
@@ -437,7 +437,7 @@ export async function updateData({ log = console.log, writeHistory = true } = {}
     usage: external.usage,
     usageDate: external.usageDate ?? null,
   });
-  const harness = buildHarnessBoard(external.aaCoding);
+  const harness = buildHarnessBoard(external.harness);
   const usageDate = external.usageDate ?? null;
 
   const models = enriched.models;
@@ -469,7 +469,7 @@ export async function updateData({ log = console.log, writeHistory = true } = {}
     harnessCount: harness.length,
     arenaAgentUpdated: sourceStatus.arenaAgent?.ok ? 'live' : sourceStatus.arenaAgent?.fallback === 'cache' ? 'cache' : 'unavailable',
     arenaWebdevUpdated: sourceStatus.arenaWebdev?.ok ? 'live' : sourceStatus.arenaWebdev?.fallback === 'cache' ? 'cache' : 'unavailable',
-    aaCodingUpdated: sourceStatus.aaCoding?.ok ? 'live' : sourceStatus.aaCoding?.fallback === 'cache' ? 'cache' : 'unavailable',
+    harnessUpdated: sourceStatus.harness?.ok ? 'live' : sourceStatus.harness?.fallback === 'cache' ? 'cache' : 'unavailable',
     usageUpdated: sourceStatus.usage?.ok ? 'live' : sourceStatus.usage?.fallback === 'cache' ? 'cache' : 'unavailable',
   };
 

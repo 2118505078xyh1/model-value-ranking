@@ -186,27 +186,17 @@
 }
 
 .weight-aa {
-  border-color: rgba(201, 247, 90, 0.28);
-  background: rgba(201, 247, 90, 0.16);
-  color: var(--lime);
+  border-color: rgba(201, 247, 90, 0.22);
+  background: rgba(201, 247, 90, 0.09);
+  color: #d7ee9d;
 }
 
-.weight-agent {
-  border-color: rgba(103, 215, 255, 0.24);
-  background: rgba(103, 215, 255, 0.12);
-  color: var(--blue);
-}
-
-.weight-webdev {
-  border-color: rgba(182, 156, 255, 0.26);
-  background: rgba(182, 156, 255, 0.13);
-  color: var(--violet);
-}
-
+.weight-agent,
+.weight-webdev,
 .weight-usage {
-  border-color: rgba(255, 180, 84, 0.24);
-  background: rgba(255, 180, 84, 0.12);
-  color: var(--amber);
+  border-color: rgba(255, 255, 255, 0.09);
+  background: rgba(255, 255, 255, 0.025);
+  color: #c4ccd6;
 }
 
 .formula-expand {

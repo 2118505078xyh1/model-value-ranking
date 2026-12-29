@@ -2020,480 +2020,535 @@
       "votes": 832
     }
   ],
-  "aaCoding": [
-    {
-      "rank": 1,
-      "config": "Perplexity CLI - Gemini 4 Carbon (high) + Claude Opus 5.5 critic (max)",
-      "harness": "Perplexity CLI",
-      "score": 60.2
-    },
-    {
-      "rank": 2,
-      "config": "GitHub Copilot - Copilot Fusion (max)",
-      "harness": "GitHub Copilot",
-      "score": 60.1
-    },
-    {
-      "rank": 3,
-      "config": "Claude Code - Claude Opus 5.6 (Max, Default Fallback)",
-      "harness": "Claude Code",
-      "score": 59.8
-    },
-    {
-      "rank": 4,
-      "config": "Claude Code - Claude Opus 5.6 (Xhigh, Default Fallback)",
-      "harness": "Claude Code",
-      "score": 59.7
-    },
-    {
-      "rank": 5,
-      "config": "Antigravity CLI - Gemini 4 Neon (Xhigh)",
-      "harness": "Antigravity CLI",
-      "score": 58.8
-    },
-    {
-      "rank": 6,
-      "config": "Claude Code - Claude Opus 5.6 (High, Default Fallback)",
-      "harness": "Claude Code",
-      "score": 58.7
-    },
-    {
-      "rank": 7,
-      "config": "Claude Code - Claude Fable 5.2 (Xhigh, Default Fallback)",
-      "harness": "Claude Code",
-      "score": 58.5
-    },
-    {
-      "rank": 8,
-      "config": "Devin Fusion CLI - Claude Opus 5.5 Max + GPT-6 Luna High",
-      "harness": "Devin Fusion CLI",
-      "score": 58.4
-    },
-    {
-      "rank": 9,
-      "config": "Claude Code - Claude Fable 5.2 (High, Default Fallback)",
-      "harness": "Claude Code",
-      "score": 58.2
-    },
-    {
-      "rank": 10,
-      "config": "Claude Code - Claude Opus 5.5 (Max, Default Fallback)",
-      "harness": "Claude Code",
-      "score": 58.2
-    },
-    {
-      "rank": 11,
-      "config": "Claude Code - Claude Opus 5.6 (Medium, Default Fallback)",
-      "harness": "Claude Code",
-      "score": 57.6
-    },
-    {
-      "rank": 12,
-      "config": "Claude Code - Claude Opus 5.6 (Low, Default Fallback)",
-      "harness": "Claude Code",
-      "score": 57.5
-    },
-    {
-      "rank": 13,
-      "config": "Claude Code - Claude Sonnet 5.6 (Max, Default Fallback)",
-      "harness": "Claude Code",
-      "score": 57.3
-    },
-    {
-      "rank": 14,
-      "config": "Claude Code - Claude Sonnet 5.6 (Xhigh, Default Fallback)",
-      "harness": "Claude Code",
-      "score": 57.2
-    },
-    {
-      "rank": 15,
-      "config": "Claude Code - Claude Sonnet 5.5 (Max, Default Fallback)",
-      "harness": "Claude Code",
-      "score": 56.3
-    },
-    {
-      "rank": 16,
-      "config": "Claude Code - Claude Fable 5.2 (Max, Default Fallback)",
-      "harness": "Claude Code",
-      "score": 55.7
-    },
-    {
-      "rank": 17,
-      "config": "Antigravity CLI - Gemini 4 Carbon (High)",
-      "harness": "Antigravity CLI",
-      "score": 55.5
-    },
-    {
-      "rank": 18,
-      "config": "Codex - GPT-6.3 Astra (Max)",
-      "harness": "Codex",
-      "score": 55.3
-    },
-    {
-      "rank": 19,
-      "config": "Antigravity CLI - Gemini 4 Neon (High)",
-      "harness": "Antigravity CLI",
-      "score": 55.2
-    },
-    {
-      "rank": 20,
-      "config": "Muse Code - Muse Wonder Full (Max)",
-      "harness": "Muse Code",
-      "score": 54.5
-    },
-    {
-      "rank": 21,
-      "config": "Codex - GPT-6.3 Astra (Xhigh)",
-      "harness": "Codex",
-      "score": 53.6
-    },
-    {
-      "rank": 22,
-      "config": "Claude Code - Claude Sonnet 5.6 (High, Default Fallback)",
-      "harness": "Claude Code",
-      "score": 53.6
-    },
-    {
-      "rank": 23,
-      "config": "Codex - GPT-6.3 Astra (High)",
-      "harness": "Codex",
-      "score": 53.6
-    },
-    {
-      "rank": 24,
-      "config": "GitHub Copilot - MAI Code 2.1 (Max)",
-      "harness": "GitHub Copilot CLI",
-      "score": 53.5
-    },
-    {
-      "rank": 25,
-      "config": "Codex - GPT-6.2 Astra (Max)",
-      "harness": "Codex",
-      "score": 53.5
-    },
-    {
-      "rank": 26,
-      "config": "Codex - GPT-6.2 Astra (Xhigh)",
-      "harness": "Codex",
-      "score": 53.1
-    },
-    {
-      "rank": 27,
-      "config": "Codex - GPT-6 Astra (Max)",
-      "harness": "Codex",
-      "score": 53.1
-    },
-    {
-      "rank": 28,
-      "config": "Claude Code - Claude Fable 5.2 (Medium, Default Fallback)",
-      "harness": "Claude Code",
-      "score": 53
-    },
-    {
-      "rank": 29,
-      "config": "Claude Code - Claude Fable 5.1 (Max, Default Fallback)",
-      "harness": "Claude Code",
-      "score": 52.5
-    },
-    {
-      "rank": 30,
-      "config": "Antigravity CLI - Gemini 4 Hydrogen (Xhigh)",
-      "harness": "Antigravity CLI",
-      "score": 52.3
-    },
-    {
-      "rank": 31,
-      "config": "Codex - GPT-6.2 Astra (High)",
-      "harness": "Codex",
-      "score": 52.3
-    },
-    {
-      "rank": 32,
-      "config": "Codex - GPT-6.1 Sol (Max)",
-      "harness": "Codex",
-      "score": 52.2
-    },
-    {
-      "rank": 33,
-      "config": "Devin Fusion CLI - Gemini 4 Neon Medium + GPT-6.2 Sol High",
-      "harness": "Devin Fusion CLI",
-      "score": 52.1
-    },
-    {
-      "rank": 34,
-      "config": "Claude Code - SubQ Savant 1.5",
-      "harness": "Claude Code",
-      "score": 51.3
-    },
-    {
-      "rank": 35,
-      "config": "Antigravity CLI - Gemini 4 Hydrogen (High)",
-      "harness": "Antigravity CLI",
-      "score": 50.4
-    },
-    {
-      "rank": 36,
-      "config": "Claude Code - Claude Sonnet 5.6 (Medium, Default Fallback)",
-      "harness": "Claude Code",
-      "score": 50.2
-    },
-    {
-      "rank": 37,
-      "config": "Antigravity CLI - Gemini Helium (Xhigh)",
-      "harness": "Antigravity CLI",
-      "score": 50.1
-    },
-    {
-      "rank": 38,
-      "config": "Codex - GPT-6.3 Astra (Medium)",
-      "harness": "Codex",
-      "score": 50
-    },
-    {
-      "rank": 39,
-      "config": "Codex - GPT-6.2 Sol (Xhigh)",
-      "harness": "Codex",
-      "score": 49.8
-    },
-    {
-      "rank": 40,
-      "config": "Codex - GPT-6.2 Astra (Medium)",
-      "harness": "Codex",
-      "score": 49.1
-    },
-    {
-      "rank": 41,
-      "config": "DSH - DeepSeek V4.1 Flash 1214 (Max)",
-      "harness": "DeepSeek Harness",
-      "score": 49
-    },
-    {
-      "rank": 42,
-      "config": "Codex - GPT-6.1 Terra (Max)",
-      "harness": "Codex",
-      "score": 48.6
-    },
-    {
-      "rank": 43,
-      "config": "Kimi Code CLI - Kimi K3.1 Pro (Max)",
-      "harness": "Kimi Code CLI",
-      "score": 48.6
-    },
-    {
-      "rank": 44,
-      "config": "Codex - GPT-6.2 Sol (Max)",
-      "harness": "Codex",
-      "score": 48.6
-    },
-    {
-      "rank": 45,
-      "config": "Claude Code - Claude Sonnet 5.6 (Low, Default Fallback)",
-      "harness": "Claude Code",
-      "score": 48.5
-    },
-    {
-      "rank": 46,
-      "config": "Claude Code - Claude Fable 5.2 (Low, Default Fallback)",
-      "harness": "Claude Code",
-      "score": 48
-    },
-    {
-      "rank": 47,
-      "config": "Mistral Vibe - Mistral 5 Flash (Max)",
-      "harness": "Mistral Vibe",
-      "score": 47.5
-    },
-    {
-      "rank": 48,
-      "config": "Codex - GPT-6.2 Sol (High)",
-      "harness": "Codex",
-      "score": 47.5
-    },
-    {
-      "rank": 49,
-      "config": "Antigravity CLI - Gemini Helium (High)",
-      "harness": "Antigravity CLI",
-      "score": 46.9
-    },
-    {
-      "rank": 50,
-      "config": "Claude Code - Claude Opus 5.5 (Medium, Default Fallback)",
-      "harness": "Claude Code",
-      "score": 46.8
-    },
-    {
-      "rank": 51,
-      "config": "DSH - DeepSeek V4.1 Flash 1214 (High)",
-      "harness": "DeepSeek Harness",
-      "score": 46.5
-    },
-    {
-      "rank": 52,
-      "config": "Muse Code - Muse Ember 1.1 (Max)",
-      "harness": "Muse Code",
-      "score": 45.9
-    },
-    {
-      "rank": 53,
-      "config": "Antigravity CLI - Gemini 4 Argon (High)",
-      "harness": "Antigravity CLI",
-      "score": 45.5
-    },
-    {
-      "rank": 54,
-      "config": "Codex - GPT-6.2 Sol (Medium)",
-      "harness": "Codex",
-      "score": 45.4
-    },
-    {
-      "rank": 55,
-      "config": "Muse Code - Muse Wonder (Max)",
-      "harness": "Muse Code",
-      "score": 44.5
-    },
-    {
-      "rank": 56,
-      "config": "Mistral Vibe - Mistral 5 Nano (Max)",
-      "harness": "Mistral Vibe",
-      "score": 41.7
-    },
-    {
-      "rank": 57,
-      "config": "Grok Build - Grok 4.7 (Xhigh)",
-      "harness": "Grok Build",
-      "score": 41.6
-    },
-    {
-      "rank": 58,
-      "config": "Mistral Vibe - Mistral Large 4 (High)",
-      "harness": "Mistral Vibe",
-      "score": 40.6
-    },
-    {
-      "rank": 59,
-      "config": "OpenCode - GLM-5.3 (Max)",
-      "harness": "Opencode",
-      "score": 40.1
-    },
-    {
-      "rank": 60,
-      "config": "Muse Code - Muse Ember (Max)",
-      "harness": "Muse Code",
-      "score": 39.7
-    },
-    {
-      "rank": 61,
-      "config": "Kimi Code CLI - Kimi K3.1 Pro (High)",
-      "harness": "Kimi Code CLI",
-      "score": 39.1
-    },
-    {
-      "rank": 62,
-      "config": "GitHub Copilot - MAI Code 2",
-      "harness": "GitHub Copilot",
-      "score": 39
-    },
-    {
-      "rank": 63,
-      "config": "Codex - GPT-6.2 Sol (Low)",
-      "harness": "Codex",
-      "score": 37.2
-    },
-    {
-      "rank": 64,
-      "config": "DSH - DeepSeek V4.1 Flash 1017 (Max)",
-      "harness": "DeepSeek Harness",
-      "score": 36.8
-    },
-    {
-      "rank": 65,
-      "config": "ZCode - GLM-5.3-Flash (Max)",
-      "harness": "ZCode",
-      "score": 36.8
-    },
-    {
-      "rank": 66,
-      "config": "Muse Code - Muse Spark 1.3 (Max)",
-      "harness": "Muse Code",
-      "score": 36.8
-    },
-    {
-      "rank": 67,
-      "config": "Claude Code - Step 5 Preview",
-      "harness": "Claude Code",
-      "score": 35.8
-    },
-    {
-      "rank": 68,
-      "config": "Muse Code - Muse Glimmer 1.5 (Xhigh)",
-      "harness": "Muse Code",
-      "score": 35.8
-    },
-    {
-      "rank": 69,
-      "config": "Codex - GPT-6.2 Astra (Low)",
-      "harness": "Codex",
-      "score": 35.6
-    },
-    {
-      "rank": 70,
-      "config": "Claude Code - ERNIE 5.5 Flash Preview",
-      "harness": "Claude Code",
-      "score": 34.4
-    },
-    {
-      "rank": 71,
-      "config": "Codex - GPT-6.3 Astra (Low)",
-      "harness": "Codex",
-      "score": 34.4
-    },
-    {
-      "rank": 72,
-      "config": "Antigravity CLI - Gemini Helium (Medium)",
-      "harness": "Antigravity CLI",
-      "score": 33.8
-    },
-    {
-      "rank": 73,
-      "config": "Claude Code - Qwen3.8 Max",
-      "harness": "Claude Code",
-      "score": 32.7
-    },
-    {
-      "rank": 74,
-      "config": "Mistral Vibe - Mistral Large 4 (Medium)",
-      "harness": "Mistral Vibe",
-      "score": 29.6
-    },
-    {
-      "rank": 75,
-      "config": "Claude Code - Claude Haiku 5.5 (Max)",
-      "harness": "Claude Code",
-      "score": 29.6
-    },
-    {
-      "rank": 76,
-      "config": "Claude Code - Claude Sonnet 5.5 (Medium, Default Fallback)",
-      "harness": "Claude Code",
-      "score": 29.5
-    },
-    {
-      "rank": 77,
-      "config": "Codex - GPT-6 Luna (Max)",
-      "harness": "Codex",
-      "score": 25.9
-    },
-    {
-      "rank": 78,
-      "config": "Mirror - Beam 1.0",
-      "harness": "Mirror",
-      "score": 15.5
-    },
-    {
-      "rank": 79,
-      "config": "Antigravity CLI - Gemini Helium (Low)",
-      "harness": "Antigravity CLI",
-      "score": 13.8
+  "harness": [
+    {
+      "name": "Hermes Agent",
+      "tokens": 2207448950766,
+      "requests": 19245439,
+      "categories": [
+        "personal-agent",
+        "cli-agent"
+      ],
+      "url": "https://openrouter.ai/apps/hermes-agent",
+      "rank": 1
+    },
+    {
+      "name": "pi",
+      "tokens": 1902072996217,
+      "requests": 16972882,
+      "categories": [
+        "cli-agent"
+      ],
+      "url": "https://openrouter.ai/apps/pi",
+      "rank": 2
+    },
+    {
+      "name": "Claude Code",
+      "tokens": 1592731962048,
+      "requests": 10642110,
+      "categories": [
+        "cli-agent"
+      ],
+      "url": "https://openrouter.ai/apps/claude-code",
+      "rank": 3
+    },
+    {
+      "name": "Kilo Code",
+      "tokens": 790352543633,
+      "requests": 8664140,
+      "categories": [
+        "cli-agent",
+        "ide-extension"
+      ],
+      "url": "https://openrouter.ai/apps/kilo-code",
+      "rank": 4
+    },
+    {
+      "name": "Strix",
+      "tokens": 781029910815,
+      "requests": 6180445,
+      "categories": [
+        "cli-agent",
+        "security",
+        "agent-framework"
+      ],
+      "url": "https://strix.ai/",
+      "rank": 5
+    },
+    {
+      "name": "Codex",
+      "tokens": 514716219224,
+      "requests": 7933812,
+      "categories": [
+        "cli-agent"
+      ],
+      "url": "https://openrouter.ai/apps/codex",
+      "rank": 6
+    },
+    {
+      "name": "DeepSeek Harness",
+      "tokens": 425996000855,
+      "requests": 2019556,
+      "categories": [
+        "cli-agent"
+      ],
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "rank": 7
+    },
+    {
+      "name": "omp",
+      "tokens": 343647725169,
+      "requests": 3306716,
+      "categories": [
+        "cli-agent"
+      ],
+      "url": "https://omp.sh/",
+      "rank": 8
+    },
+    {
+      "name": "OpenClaw",
+      "tokens": 289361228145,
+      "requests": 3009381,
+      "categories": [
+        "personal-agent",
+        "cli-agent"
+      ],
+      "url": "https://openrouter.ai/apps/openclaw",
+      "rank": 9
+    },
+    {
+      "name": "OpenHands",
+      "tokens": 84832986453,
+      "requests": 658664,
+      "categories": [
+        "cli-agent"
+      ],
+      "url": "https://openrouter.ai/apps/openhands",
+      "rank": 10
+    },
+    {
+      "name": "Portkey AI",
+      "tokens": 74553360254,
+      "requests": 13859765,
+      "categories": [
+        "programming-app"
+      ],
+      "url": "https://openrouter.ai/apps/portkey-ai",
+      "rank": 11
+    },
+    {
+      "name": "Freebuff",
+      "tokens": 72196459487,
+      "requests": 954013,
+      "categories": [
+        "cli-agent"
+      ],
+      "url": "https://freebuff.com/",
+      "rank": 12
+    },
+    {
+      "name": "CodeGPT",
+      "tokens": 50481956345,
+      "requests": 222615,
+      "categories": [
+        "ide-extension",
+        "cli-agent",
+        "cloud-agent"
+      ],
+      "url": "https://codegpt.co/",
+      "rank": 13
+    },
+    {
+      "name": "Cursor",
+      "tokens": 48680538699,
+      "requests": 302940,
+      "categories": [
+        "programming-app",
+        "cli-agent"
+      ],
+      "url": "https://cursor.com/",
+      "rank": 14
+    },
+    {
+      "name": "ZCode",
+      "tokens": 41924360186,
+      "requests": 264626,
+      "categories": [
+        "programming-app"
+      ],
+      "url": "https://zcode.z.ai/",
+      "rank": 15
+    },
+    {
+      "name": "GDevelop",
+      "tokens": 39315317794,
+      "requests": 601411,
+      "categories": [
+        "native-app-builder"
+      ],
+      "url": "https://openrouter.ai/apps/gdevelop",
+      "rank": 16
+    },
+    {
+      "name": "Zed Editor",
+      "tokens": 32917661935,
+      "requests": 135777,
+      "categories": [
+        "programming-app"
+      ],
+      "url": "https://openrouter.ai/apps/zed-editor",
+      "rank": 17
+    },
+    {
+      "name": "goose",
+      "tokens": 20686744729,
+      "requests": 248142,
+      "categories": [
+        "cloud-agent",
+        "cli-agent",
+        "programming-app"
+      ],
+      "url": "https://goose-docs.ai/",
+      "rank": 18
+    },
+    {
+      "name": "Free Code",
+      "tokens": 20635237893,
+      "requests": 244939,
+      "categories": [
+        "programming-app"
+      ],
+      "url": "https://freecode.sh/",
+      "rank": 19
+    },
+    {
+      "name": "Paperclip",
+      "tokens": 20066685356,
+      "requests": 203083,
+      "categories": [
+        "cloud-agent",
+        "programming-app"
+      ],
+      "url": "https://paperclip.ing/",
+      "rank": 20
+    },
+    {
+      "name": "Zoo Code",
+      "tokens": 18216892269,
+      "requests": 128848,
+      "categories": [
+        "ide-extension"
+      ],
+      "url": "https://github.com/Zoo-Code-Org/Zoo-Code",
+      "rank": 21
+    },
+    {
+      "name": "Aura",
+      "tokens": 15815708129,
+      "requests": 151631,
+      "categories": [
+        "ide-extension",
+        "programming-app"
+      ],
+      "url": "https://geniusplugin.vercel.app/",
+      "rank": 22
+    },
+    {
+      "name": "Trenzel",
+      "tokens": 11488218730,
+      "requests": 52190,
+      "categories": [
+        "cli-agent"
+      ],
+      "url": "https://trenzel.com/",
+      "rank": 23
+    },
+    {
+      "name": "Digen AI",
+      "tokens": 9729779773,
+      "requests": 427266,
+      "categories": [
+        "cli-agent",
+        "video-gen",
+        "cloud-agent"
+      ],
+      "url": "https://agent.digen.ai/",
+      "rank": 24
+    },
+    {
+      "name": "Lemonade",
+      "tokens": 9665790245,
+      "requests": 285576,
+      "categories": [
+        "programming-app"
+      ],
+      "url": "https://openrouter.ai/apps/lemonade",
+      "rank": 25
+    },
+    {
+      "name": "Letta",
+      "tokens": 9537908359,
+      "requests": 35974,
+      "categories": [
+        "cli-agent",
+        "cloud-agent"
+      ],
+      "url": "https://openrouter.ai/apps/letta",
+      "rank": 26
+    },
+    {
+      "name": "Forge sandbox",
+      "tokens": 9424238102,
+      "requests": 87040,
+      "categories": [
+        "cli-agent"
+      ],
+      "url": "https://forge.osinternal.io/",
+      "rank": 27
+    },
+    {
+      "name": "Antigravity",
+      "tokens": 8547069162,
+      "requests": 37055,
+      "categories": [
+        "ide-extension"
+      ],
+      "url": "https://antigravity.google/product",
+      "rank": 28
+    },
+    {
+      "name": "T3 Code via Codex",
+      "tokens": 8164442912,
+      "requests": 63325,
+      "categories": [
+        "programming-app"
+      ],
+      "url": "https://t3.codes/",
+      "rank": 29
+    },
+    {
+      "name": "Letaido",
+      "tokens": 6309615958,
+      "requests": 148468,
+      "categories": [
+        "cloud-agent",
+        "personal-agent"
+      ],
+      "url": "https://letaido.com/",
+      "rank": 30
+    },
+    {
+      "name": "Omnara",
+      "tokens": 6102046309,
+      "requests": 93538,
+      "categories": [
+        "cloud-agent"
+      ],
+      "url": "https://omnara.com/",
+      "rank": 31
+    },
+    {
+      "name": "Qwen Code",
+      "tokens": 5932188984,
+      "requests": 44111,
+      "categories": [
+        "cli-agent"
+      ],
+      "url": "https://openrouter.ai/apps/qwen-code",
+      "rank": 32
+    },
+    {
+      "name": "DXAP - Agentic Trading Protocol",
+      "tokens": 5383736690,
+      "requests": 110295,
+      "categories": [
+        "personal-agent",
+        "cloud-agent"
+      ],
+      "url": "https://www.dxap.ai/",
+      "rank": 33
+    },
+    {
+      "name": "Factory AI Droid",
+      "tokens": 5023018087,
+      "requests": 26774,
+      "categories": [
+        "cli-agent"
+      ],
+      "url": "https://factory.ai/droid",
+      "rank": 34
+    },
+    {
+      "name": "Crush",
+      "tokens": 4764773104,
+      "requests": 27636,
+      "categories": [
+        "cli-agent"
+      ],
+      "url": "https://charm.land/",
+      "rank": 35
+    },
+    {
+      "name": "Maki",
+      "tokens": 4395407259,
+      "requests": 22791,
+      "categories": [
+        "cli-agent"
+      ],
+      "url": "https://maki.sh/",
+      "rank": 36
+    },
+    {
+      "name": "Roo Code",
+      "tokens": 4378303097,
+      "requests": 21765,
+      "categories": [
+        "ide-extension",
+        "cloud-agent"
+      ],
+      "url": "https://openrouter.ai/apps/roo-code",
+      "rank": 37
+    },
+    {
+      "name": "Ribas",
+      "tokens": 4258669109,
+      "requests": 48205,
+      "categories": [
+        "cloud-agent"
+      ],
+      "url": "https://ribas.ai/",
+      "rank": 38
+    },
+    {
+      "name": "Dyad",
+      "tokens": 3707227990,
+      "requests": 28277,
+      "categories": [
+        "native-app-builder"
+      ],
+      "url": "https://www.dyad.sh/",
+      "rank": 39
+    },
+    {
+      "name": "Agent Duel",
+      "tokens": 3563297522,
+      "requests": 25682,
+      "categories": [
+        "programming-app"
+      ],
+      "url": "https://agentduel.com/",
+      "rank": 40
+    },
+    {
+      "name": "TriClaps",
+      "tokens": 2942143227,
+      "requests": 26948,
+      "categories": [
+        "cloud-agent",
+        "personal-agent"
+      ],
+      "url": "http://triclaps.com/",
+      "rank": 41
+    },
+    {
+      "name": "Rayline",
+      "tokens": 2831525977,
+      "requests": 34401,
+      "categories": [
+        "cli-agent",
+        "cloud-agent"
+      ],
+      "url": "https://rayline.ai/",
+      "rank": 42
+    },
+    {
+      "name": "Gitlab",
+      "tokens": 2672451045,
+      "requests": 58370,
+      "categories": [
+        "cloud-agent"
+      ],
+      "url": "https://gitlab.com/",
+      "rank": 43
+    },
+    {
+      "name": "mimocode",
+      "tokens": 2593264422,
+      "requests": 12387,
+      "categories": [
+        "programming-app",
+        "cli-agent"
+      ],
+      "url": "https://mimo.xiaomi.com/coder",
+      "rank": 44
+    },
+    {
+      "name": "Craft Anything",
+      "tokens": 2382459762,
+      "requests": 19583,
+      "categories": [
+        "programming-app"
+      ],
+      "url": "https://github.com/storytold/craft-anything",
+      "rank": 45
+    },
+    {
+      "name": "Agent Zero",
+      "tokens": 2345090947,
+      "requests": 45801,
+      "categories": [
+        "cloud-agent"
+      ],
+      "url": "https://openrouter.ai/apps/agent-zero",
+      "rank": 46
+    },
+    {
+      "name": "Shogo",
+      "tokens": 2300920273,
+      "requests": 23002,
+      "categories": [
+        "cloud-agent",
+        "native-app-builder",
+        "personal-agent"
+      ],
+      "url": "https://shogo.ai/",
+      "rank": 47
+    },
+    {
+      "name": "pi",
+      "tokens": 2153160556,
+      "requests": 14041,
+      "categories": [
+        "cli-agent"
+      ],
+      "url": "https://exploita.ai/",
+      "rank": 48
+    },
+    {
+      "name": "Superbot",
+      "tokens": 2138290729,
+      "requests": 201402,
+      "categories": [
+        "personal-agent",
+        "general-chat",
+        "cloud-agent",
+        "cli-agent",
+        "video-gen",
+        "image-gen"
+      ],
+      "url": "https://openrouter.ai/apps/superbot",
+      "rank": 49
+    },
+    {
+      "name": "StakeBetApp",
+      "tokens": 2070082516,
+      "requests": 11184,
+      "categories": [
+        "cli-agent",
+        "cloud-agent"
+      ],
+      "url": "https://app.stakebetvip.com/",
+      "rank": 50
     }
   ],
   "usage": {
@@ -2537,8 +2592,8 @@
       {
         "slug": "deepseek/deepseek-v4.1-flash-20260910",
         "provider": "deepseek",
-        "tokens": 9963243451648,
-        "requests": 389069751,
+        "tokens": 9963251069733,
+        "requests": 389069843,
         "variants": [
           "standard",
           "batch"
@@ -2559,8 +2614,8 @@
       {
         "slug": "z-ai/glm-5.3-flash-20260826",
         "provider": "z-ai",
-        "tokens": 6623892183832,
-        "requests": 282282770,
+        "tokens": 6623892688242,
+        "requests": 282282780,
         "variants": [
           "tee",
           "batch",
@@ -2795,8 +2850,8 @@
       {
         "slug": "deepseek/deepseek-v4-flash-20260731",
         "provider": "deepseek",
-        "tokens": 1574557185892,
-        "requests": 174650931,
+        "tokens": 1574557794188,
+        "requests": 174650960,
         "variants": [
           "standard",
           "batch"
@@ -3236,8 +3291,8 @@
       {
         "slug": "openai/gpt-oss-120b",
         "provider": "openai",
-        "tokens": 306806224627,
-        "requests": 91603308,
+        "tokens": 306806336707,
+        "requests": 91603338,
         "variants": [
           "tee",
           "batch",
@@ -3449,8 +3504,8 @@
       {
         "slug": "openai/gpt-oss-20b",
         "provider": "openai",
-        "tokens": 142771293674,
-        "requests": 128259206,
+        "tokens": 142776042372,
+        "requests": 128259256,
         "variants": [
           "standard",
           "batch"
@@ -4406,9 +4461,10 @@
       {
         "slug": "meta/muse-glimmer-30b-20260810",
         "provider": "meta",
-        "tokens": 13719808558,
-        "requests": 1193109,
+        "tokens": 13748292050,
+        "requests": 1201546,
         "variants": [
+          "batch",
           "standard"
         ],
         "rank": 182
@@ -8216,54 +8272,14 @@
         "rank": 560
       },
       {
-        "slug": "fish-audio/transcribe-1-pro-20260924",
-        "provider": "fish-audio",
+        "slug": "alibaba/happywan-prime-20261207",
+        "provider": "alibaba",
         "tokens": 0,
-        "requests": 38952,
+        "requests": 8177,
         "variants": [
           "standard"
         ],
         "rank": 561
-      },
-      {
-        "slug": "elevenlabs/scribe-v2-20260929",
-        "provider": "elevenlabs",
-        "tokens": 0,
-        "requests": 5038768,
-        "variants": [
-          "standard"
-        ],
-        "rank": 562
-      },
-      {
-        "slug": "inworld/inworld-stt-1.5-20261222",
-        "provider": "inworld",
-        "tokens": 0,
-        "requests": 81733,
-        "variants": [
-          "standard"
-        ],
-        "rank": 563
-      },
-      {
-        "slug": "x-ai/grok-stt-2.0-20260918",
-        "provider": "x-ai",
-        "tokens": 0,
-        "requests": 1283528,
-        "variants": [
-          "standard"
-        ],
-        "rank": 564
-      },
-      {
-        "slug": "stepfun/stepaudio-3-asr-max-20261208",
-        "provider": "stepfun",
-        "tokens": 0,
-        "requests": 25941,
-        "variants": [
-          "standard"
-        ],
-        "rank": 565
       },
       {
         "slug": "microsoft/mai-transcribe-2-20260903",
@@ -8273,308 +8289,7 @@
         "variants": [
           "standard"
         ],
-        "rank": 566
-      },
-      {
-        "slug": "amazon/rerank-v1-20261203",
-        "provider": "amazon",
-        "tokens": 0,
-        "requests": 16019,
-        "variants": [
-          "standard"
-        ],
-        "rank": 567
-      },
-      {
-        "slug": "alibaba/happywan-20261207",
-        "provider": "alibaba",
-        "tokens": 0,
-        "requests": 53910,
-        "variants": [
-          "standard"
-        ],
-        "rank": 568
-      },
-      {
-        "slug": "openai/whisper-large-v3",
-        "provider": "openai",
-        "tokens": 0,
-        "requests": 11825521,
-        "variants": [
-          "standard"
-        ],
-        "rank": 569
-      },
-      {
-        "slug": "qwen/qwen3-asr-0.6b-20260813",
-        "provider": "qwen",
-        "tokens": 0,
-        "requests": 189109,
-        "variants": [
-          "standard"
-        ],
-        "rank": 570
-      },
-      {
-        "slug": "bytedance/seedance-2.0-mini-20260811",
-        "provider": "bytedance",
-        "tokens": 0,
-        "requests": 9279,
-        "variants": [
-          "standard"
-        ],
-        "rank": 571
-      },
-      {
-        "slug": "bytedance/seedance-2.6-20261218",
-        "provider": "bytedance",
-        "tokens": 0,
-        "requests": 11507,
-        "variants": [
-          "standard"
-        ],
-        "rank": 572
-      },
-      {
-        "slug": "minimax/hailuo-3-max-20260901",
-        "provider": "minimax",
-        "tokens": 0,
-        "requests": 4547,
-        "variants": [
-          "standard"
-        ],
-        "rank": 573
-      },
-      {
-        "slug": "fish-audio/transcribe-2-pro-20261202",
-        "provider": "fish-audio",
-        "tokens": 0,
-        "requests": 129313,
-        "variants": [
-          "free"
-        ],
-        "rank": 574
-      },
-      {
-        "slug": "alibaba/happywan-prime-20261207",
-        "provider": "alibaba",
-        "tokens": 0,
-        "requests": 8177,
-        "variants": [
-          "standard"
-        ],
-        "rank": 575
-      },
-      {
-        "slug": "inworld-ai/inworld-tts-2-flash-20261217",
-        "provider": "inworld-ai",
-        "tokens": 0,
-        "requests": 5489,
-        "variants": [
-          "free",
-          "standard"
-        ],
-        "rank": 576
-      },
-      {
-        "slug": "mistralai/voxtral-small-24b-2507-stt-20260813",
-        "provider": "mistralai",
-        "tokens": 0,
-        "requests": 8259,
-        "variants": [
-          "standard"
-        ],
-        "rank": 577
-      },
-      {
-        "slug": "meta/muse-realtime-voice-1.0-20261217",
-        "provider": "meta",
-        "tokens": 0,
-        "requests": 8262,
-        "variants": [
-          "standard"
-        ],
-        "rank": 578
-      },
-      {
-        "slug": "google/veo-3.1-fast-20260320",
-        "provider": "google",
-        "tokens": 0,
-        "requests": 24152,
-        "variants": [
-          "standard"
-        ],
-        "rank": 579
-      },
-      {
-        "slug": "deepgram/nova-3-20260714",
-        "provider": "deepgram",
-        "tokens": 0,
-        "requests": 455644,
-        "variants": [
-          "standard"
-        ],
-        "rank": 580
-      },
-      {
-        "slug": "openai/gpt-live-1",
-        "provider": "openai",
-        "tokens": 0,
-        "requests": 32,
-        "variants": [
-          "standard"
-        ],
-        "rank": 581
-      },
-      {
-        "slug": "x-ai/grok-imagine-video-1.5-lite-20261001",
-        "provider": "x-ai",
-        "tokens": 0,
-        "requests": 51553,
-        "variants": [
-          "standard"
-        ],
-        "rank": 582
-      },
-      {
-        "slug": "black-forest-labs/flux-video-edit-20260910",
-        "provider": "black-forest-labs",
-        "tokens": 0,
-        "requests": 3248,
-        "variants": [
-          "standard"
-        ],
-        "rank": 583
-      },
-      {
-        "slug": "minimax/hailuo-03-20260730",
-        "provider": "minimax",
-        "tokens": 0,
-        "requests": 7942,
-        "variants": [
-          "standard"
-        ],
-        "rank": 584
-      },
-      {
-        "slug": "mistralai/voxtral-mini-3b-2507-20260813",
-        "provider": "mistralai",
-        "tokens": 0,
-        "requests": 5108,
-        "variants": [
-          "standard"
-        ],
-        "rank": 585
-      },
-      {
-        "slug": "microsoft/azure-llm-speech-20261202",
-        "provider": "microsoft",
-        "tokens": 0,
-        "requests": 99392,
-        "variants": [
-          "standard"
-        ],
-        "rank": 586
-      },
-      {
-        "slug": "nvidia/nemotron-3.5-transcribe-20261028",
-        "provider": "nvidia",
-        "tokens": 0,
-        "requests": 409171,
-        "variants": [
-          "standard"
-        ],
-        "rank": 587
-      },
-      {
-        "slug": "moondream/parakeet-ultra-20261102",
-        "provider": "moondream",
-        "tokens": 0,
-        "requests": 66956,
-        "variants": [
-          "standard"
-        ],
-        "rank": 588
-      },
-      {
-        "slug": "runway/aleph-2-20260729",
-        "provider": "runway",
-        "tokens": 0,
-        "requests": 455,
-        "variants": [
-          "standard"
-        ],
-        "rank": 589
-      },
-      {
-        "slug": "cohere/rerank-v3.5",
-        "provider": "cohere",
-        "tokens": 0,
-        "requests": 818088,
-        "variants": [
-          "standard"
-        ],
-        "rank": 590
-      },
-      {
-        "slug": "x-ai/grok-imagine-video-1.5-20260719",
-        "provider": "x-ai",
-        "tokens": 0,
-        "requests": 11776,
-        "variants": [
-          "standard"
-        ],
-        "rank": 591
-      },
-      {
-        "slug": "mistralai/voxtral-mini-transcribe-realtime-3-20261020",
-        "provider": "mistralai",
-        "tokens": 0,
-        "requests": 900,
-        "variants": [
-          "standard"
-        ],
-        "rank": 592
-      },
-      {
-        "slug": "black-forest-labs/flux-video-upscale-20260819",
-        "provider": "black-forest-labs",
-        "tokens": 0,
-        "requests": 2085,
-        "variants": [
-          "standard"
-        ],
-        "rank": 593
-      },
-      {
-        "slug": "bytedance/seedance-2.5-20260807",
-        "provider": "bytedance",
-        "tokens": 0,
-        "requests": 17891,
-        "variants": [
-          "standard"
-        ],
-        "rank": 594
-      },
-      {
-        "slug": "nvidia/parakeet-tdt-0.6b-v3",
-        "provider": "nvidia",
-        "tokens": 0,
-        "requests": 363225,
-        "variants": [
-          "standard"
-        ],
-        "rank": 595
-      },
-      {
-        "slug": "fish-audio/transcribe-1-20260729",
-        "provider": "fish-audio",
-        "tokens": 0,
-        "requests": 48534,
-        "variants": [
-          "standard"
-        ],
-        "rank": 596
+        "rank": 562
       },
       {
         "slug": "inworld-ai/inworld-tts-2-20261217",
@@ -8585,137 +8300,168 @@
           "free",
           "standard"
         ],
-        "rank": 597
+        "rank": 563
       },
       {
-        "slug": "cohere/transcribe-2-20261207",
-        "provider": "cohere",
+        "slug": "bytedance/seedance-2.5-flash-20261115",
+        "provider": "bytedance",
         "tokens": 0,
-        "requests": 541218,
+        "requests": 6835,
         "variants": [
           "standard"
         ],
-        "rank": 598
+        "rank": 564
       },
       {
-        "slug": "meta/muse-video-2-20261216",
-        "provider": "meta",
+        "slug": "fish-audio/transcribe-2-pro-20261202",
+        "provider": "fish-audio",
         "tokens": 0,
-        "requests": 92645,
+        "requests": 129313,
+        "variants": [
+          "free"
+        ],
+        "rank": 565
+      },
+      {
+        "slug": "openai/gpt-live-1",
+        "provider": "openai",
+        "tokens": 0,
+        "requests": 32,
         "variants": [
           "standard"
         ],
-        "rank": 599
+        "rank": 566
       },
       {
-        "slug": "minimax/hailuo-2.3-20260420",
-        "provider": "minimax",
-        "tokens": 0,
-        "requests": 151,
-        "variants": [
-          "standard"
-        ],
-        "rank": 600
-      },
-      {
-        "slug": "qwen/qwen3-asr-1.7b-20260813",
+        "slug": "qwen/qwen3-asr-0.6b-20260813",
         "provider": "qwen",
         "tokens": 0,
-        "requests": 1790407,
+        "requests": 189109,
         "variants": [
           "standard"
         ],
-        "rank": 601
+        "rank": 567
       },
       {
-        "slug": "alibaba/happyhorse-1.1-20260624",
-        "provider": "alibaba",
+        "slug": "fish-audio/transcribe-1-20260729",
+        "provider": "fish-audio",
         "tokens": 0,
-        "requests": 1244,
+        "requests": 48534,
         "variants": [
           "standard"
         ],
-        "rank": 602
+        "rank": 568
       },
       {
-        "slug": "tbc/mischief-1-20261023",
-        "provider": "tbc",
+        "slug": "inworld-ai/inworld-tts-2-flash-20261217",
+        "provider": "inworld-ai",
         "tokens": 0,
-        "requests": 16176,
+        "requests": 5489,
         "variants": [
+          "free",
           "standard"
         ],
-        "rank": 603
+        "rank": 569
       },
       {
-        "slug": "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b-20260813",
-        "provider": "nvidia",
+        "slug": "bytedance/seedance-2.6-flash-20261222",
+        "provider": "bytedance",
         "tokens": 0,
-        "requests": 53691,
+        "requests": 16641,
         "variants": [
           "standard"
         ],
-        "rank": 604
+        "rank": 570
       },
       {
-        "slug": "cohere/rerank-4-fast",
-        "provider": "cohere",
+        "slug": "bytedance/seedance-2.0-fast-20260414",
+        "provider": "bytedance",
         "tokens": 0,
-        "requests": 405127,
+        "requests": 3675,
         "variants": [
           "standard"
         ],
-        "rank": 605
+        "rank": 571
       },
       {
-        "slug": "heygen/heygen-avatar-6-20261117",
-        "provider": "heygen",
+        "slug": "meta/muse-realtime-voice-1.0-20261217",
+        "provider": "meta",
         "tokens": 0,
-        "requests": 3472,
+        "requests": 8262,
         "variants": [
           "standard"
         ],
-        "rank": 606
+        "rank": 572
       },
       {
-        "slug": "black-forest-labs/flux-3-video-20260804",
+        "slug": "fish-audio/transcribe-1-pro-20260924",
+        "provider": "fish-audio",
+        "tokens": 0,
+        "requests": 38952,
+        "variants": [
+          "standard"
+        ],
+        "rank": 573
+      },
+      {
+        "slug": "x-ai/grok-imagine-video-1.5-lite-20261001",
+        "provider": "x-ai",
+        "tokens": 0,
+        "requests": 51553,
+        "variants": [
+          "standard"
+        ],
+        "rank": 574
+      },
+      {
+        "slug": "black-forest-labs/flux-video-edit-20260910",
         "provider": "black-forest-labs",
         "tokens": 0,
-        "requests": 451,
+        "requests": 3248,
         "variants": [
           "standard"
         ],
-        "rank": 607
+        "rank": 575
       },
       {
-        "slug": "tbc/mischief-2-20261221",
-        "provider": "tbc",
+        "slug": "minimax/hailuo-03-20260730",
+        "provider": "minimax",
         "tokens": 0,
-        "requests": 30467,
+        "requests": 7942,
         "variants": [
           "standard"
         ],
-        "rank": 608
+        "rank": 576
       },
       {
-        "slug": "tencent/hy-3d-3.6-20261127",
-        "provider": "tencent",
-        "tokens": 0,
-        "requests": 723,
-        "variants": [
-          "standard"
-        ],
-        "rank": 609
-      },
-      {
-        "slug": "elevenlabs/scribe-v3-live",
+        "slug": "elevenlabs/scribe-v2-20260929",
         "provider": "elevenlabs",
         "tokens": 0,
-        "requests": 51763,
+        "requests": 5038768,
         "variants": [
           "standard"
         ],
-        "rank": 610
+        "rank": 577
+      },
+      {
+        "slug": "inworld/inworld-stt-1.5-20261222",
+        "provider": "inworld",
+        "tokens": 0,
+        "requests": 81733,
+        "variants": [
+          "standard"
+        ],
+        "rank": 578
+      },
+      {
+        "slug": "x-ai/grok-stt-2.0-20260918",
+        "provider": "x-ai",
+        "tokens": 0,
+        "requests": 1283528,
+        "variants": [
+          "standard"
+        ],
+        "rank": 579
       },
       {
         "slug": "assemblyai/universal-3-6-pro-20261014",
@@ -8725,7 +8471,7 @@
         "variants": [
           "standard"
         ],
-        "rank": 611
+        "rank": 580
       },
       {
         "slug": "inworld/inworld-stt-1.5-realtime-20261217",
@@ -8736,117 +8482,17 @@
           "free",
           "standard"
         ],
-        "rank": 612
+        "rank": 581
       },
       {
-        "slug": "assemblyai/universal-3-5-pro-20260914",
-        "provider": "assemblyai",
-        "tokens": 0,
-        "requests": 42088,
-        "variants": [
-          "standard"
-        ],
-        "rank": 613
-      },
-      {
-        "slug": "heygen/heygen-video-1-20260930",
-        "provider": "heygen",
-        "tokens": 0,
-        "requests": 55725,
-        "variants": [
-          "standard"
-        ],
-        "rank": 614
-      },
-      {
-        "slug": "x-ai/grok-voice",
-        "provider": "x-ai",
-        "tokens": 0,
-        "requests": 8640,
-        "variants": [
-          "standard"
-        ],
-        "rank": 615
-      },
-      {
-        "slug": "mistralai/voxtral-mini-transcribe-realtime-3-1-20261221",
-        "provider": "mistralai",
-        "tokens": 0,
-        "requests": 6453,
-        "variants": [
-          "standard"
-        ],
-        "rank": 616
-      },
-      {
-        "slug": "bytedance/seedance-2.5-flash-20261115",
+        "slug": "bytedance/seedance-2.5-20260807",
         "provider": "bytedance",
         "tokens": 0,
-        "requests": 6835,
+        "requests": 17891,
         "variants": [
           "standard"
         ],
-        "rank": 617
-      },
-      {
-        "slug": "runway/gen-4.5-20260729",
-        "provider": "runway",
-        "tokens": 0,
-        "requests": 770,
-        "variants": [
-          "standard"
-        ],
-        "rank": 618
-      },
-      {
-        "slug": "elevenlabs/scribe-v2-realtime",
-        "provider": "elevenlabs",
-        "tokens": 0,
-        "requests": 3324,
-        "variants": [
-          "standard"
-        ],
-        "rank": 619
-      },
-      {
-        "slug": "elevenlabs/scribe-v3-20261110",
-        "provider": "elevenlabs",
-        "tokens": 0,
-        "requests": 1058474,
-        "variants": [
-          "standard"
-        ],
-        "rank": 620
-      },
-      {
-        "slug": "openai/whisper-1",
-        "provider": "openai",
-        "tokens": 0,
-        "requests": 654191,
-        "variants": [
-          "standard"
-        ],
-        "rank": 621
-      },
-      {
-        "slug": "google/veo-3.1-lite-20260331",
-        "provider": "google",
-        "tokens": 0,
-        "requests": 84350,
-        "variants": [
-          "standard"
-        ],
-        "rank": 622
-      },
-      {
-        "slug": "alibaba/happyhorse-1.0-20260624",
-        "provider": "alibaba",
-        "tokens": 0,
-        "requests": 148,
-        "variants": [
-          "standard"
-        ],
-        "rank": 623
+        "rank": 582
       },
       {
         "slug": "x-ai/grok-imagine-video-20260512",
@@ -8856,7 +8502,7 @@
         "variants": [
           "standard"
         ],
-        "rank": 624
+        "rank": 583
       },
       {
         "slug": "cohere/transcribe-2-nano-20261207",
@@ -8866,77 +8512,17 @@
         "variants": [
           "standard"
         ],
-        "rank": 625
+        "rank": 584
       },
       {
-        "slug": "bytedance/seedance-2.6-flash-20261222",
-        "provider": "bytedance",
+        "slug": "meta/muse-voice-transcribe-1.0-20260903",
+        "provider": "meta",
         "tokens": 0,
-        "requests": 16641,
+        "requests": 24717,
         "variants": [
           "standard"
         ],
-        "rank": 626
-      },
-      {
-        "slug": "openai/gpt-live-1.2-20261218",
-        "provider": "openai",
-        "tokens": 0,
-        "requests": 776,
-        "variants": [
-          "standard"
-        ],
-        "rank": 627
-      },
-      {
-        "slug": "cohere/rerank-4-pro",
-        "provider": "cohere",
-        "tokens": 0,
-        "requests": 632482,
-        "variants": [
-          "standard"
-        ],
-        "rank": 628
-      },
-      {
-        "slug": "openai/whisper-large-v3-turbo",
-        "provider": "openai",
-        "tokens": 0,
-        "requests": 14021466,
-        "variants": [
-          "standard"
-        ],
-        "rank": 629
-      },
-      {
-        "slug": "black-forest-labs/flux-3-1-video-20261209",
-        "provider": "black-forest-labs",
-        "tokens": 0,
-        "requests": 2859,
-        "variants": [
-          "standard"
-        ],
-        "rank": 630
-      },
-      {
-        "slug": "elevenlabs/scribe-v2-medical-20260929",
-        "provider": "elevenlabs",
-        "tokens": 0,
-        "requests": 102682,
-        "variants": [
-          "standard"
-        ],
-        "rank": 631
-      },
-      {
-        "slug": "google/chirp-3",
-        "provider": "google",
-        "tokens": 0,
-        "requests": 66036,
-        "variants": [
-          "standard"
-        ],
-        "rank": 632
+        "rank": 585
       },
       {
         "slug": "google/veo-3.1-20260320",
@@ -8946,27 +8532,87 @@
         "variants": [
           "standard"
         ],
-        "rank": 633
+        "rank": 586
       },
       {
-        "slug": "alibaba/wan-3.0-20260824",
-        "provider": "alibaba",
+        "slug": "google/veo-3.1-lite-20260331",
+        "provider": "google",
         "tokens": 0,
-        "requests": 86148,
+        "requests": 84350,
         "variants": [
           "standard"
         ],
-        "rank": 634
+        "rank": 587
       },
       {
-        "slug": "heygen/avatar-iv-20260625",
-        "provider": "heygen",
+        "slug": "stepfun/stepaudio-3-asr-max-20261208",
+        "provider": "stepfun",
         "tokens": 0,
-        "requests": 5774,
+        "requests": 25941,
         "variants": [
           "standard"
         ],
-        "rank": 635
+        "rank": 588
+      },
+      {
+        "slug": "x-ai/grok-voice",
+        "provider": "x-ai",
+        "tokens": 0,
+        "requests": 8640,
+        "variants": [
+          "standard"
+        ],
+        "rank": 589
+      },
+      {
+        "slug": "amazon/rerank-v1-20261203",
+        "provider": "amazon",
+        "tokens": 0,
+        "requests": 16019,
+        "variants": [
+          "standard"
+        ],
+        "rank": 590
+      },
+      {
+        "slug": "mistralai/voxtral-mini-3b-2507-20260813",
+        "provider": "mistralai",
+        "tokens": 0,
+        "requests": 5108,
+        "variants": [
+          "standard"
+        ],
+        "rank": 591
+      },
+      {
+        "slug": "bytedance/seedance-2.6-20261218",
+        "provider": "bytedance",
+        "tokens": 0,
+        "requests": 11507,
+        "variants": [
+          "standard"
+        ],
+        "rank": 592
+      },
+      {
+        "slug": "minimax/hailuo-3-max-20260901",
+        "provider": "minimax",
+        "tokens": 0,
+        "requests": 4547,
+        "variants": [
+          "standard"
+        ],
+        "rank": 593
+      },
+      {
+        "slug": "meta/muse-video-2-20261216",
+        "provider": "meta",
+        "tokens": 0,
+        "requests": 92645,
+        "variants": [
+          "standard"
+        ],
+        "rank": 594
       },
       {
         "slug": "alibaba/wan-3.0-prime-20260827",
@@ -8976,13 +8622,423 @@
         "variants": [
           "standard"
         ],
-        "rank": 636
+        "rank": 595
       },
       {
         "slug": "microsoft/mai-transcribe-2.5-20261203",
         "provider": "microsoft",
         "tokens": 0,
         "requests": 4725137,
+        "variants": [
+          "standard"
+        ],
+        "rank": 596
+      },
+      {
+        "slug": "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b-20260813",
+        "provider": "nvidia",
+        "tokens": 0,
+        "requests": 53691,
+        "variants": [
+          "standard"
+        ],
+        "rank": 597
+      },
+      {
+        "slug": "black-forest-labs/flux-3-video-20260804",
+        "provider": "black-forest-labs",
+        "tokens": 0,
+        "requests": 451,
+        "variants": [
+          "standard"
+        ],
+        "rank": 598
+      },
+      {
+        "slug": "tbc/mischief-2-20261221",
+        "provider": "tbc",
+        "tokens": 0,
+        "requests": 30467,
+        "variants": [
+          "standard"
+        ],
+        "rank": 599
+      },
+      {
+        "slug": "tbc/mischief-1-20261023",
+        "provider": "tbc",
+        "tokens": 0,
+        "requests": 16176,
+        "variants": [
+          "standard"
+        ],
+        "rank": 600
+      },
+      {
+        "slug": "openai/gpt-live-1.2-20261218",
+        "provider": "openai",
+        "tokens": 0,
+        "requests": 776,
+        "variants": [
+          "standard"
+        ],
+        "rank": 601
+      },
+      {
+        "slug": "black-forest-labs/flux-3-1-video-20261209",
+        "provider": "black-forest-labs",
+        "tokens": 0,
+        "requests": 2859,
+        "variants": [
+          "standard"
+        ],
+        "rank": 602
+      },
+      {
+        "slug": "cohere/rerank-v3.5",
+        "provider": "cohere",
+        "tokens": 0,
+        "requests": 818088,
+        "variants": [
+          "standard"
+        ],
+        "rank": 603
+      },
+      {
+        "slug": "openai/gpt-transcribe-20260805",
+        "provider": "openai",
+        "tokens": 0,
+        "requests": 1300687,
+        "variants": [
+          "standard"
+        ],
+        "rank": 604
+      },
+      {
+        "slug": "moondream/parakeet-ultra-20261102",
+        "provider": "moondream",
+        "tokens": 0,
+        "requests": 66956,
+        "variants": [
+          "standard"
+        ],
+        "rank": 605
+      },
+      {
+        "slug": "heygen/heygen-video-1-20260930",
+        "provider": "heygen",
+        "tokens": 0,
+        "requests": 55725,
+        "variants": [
+          "standard"
+        ],
+        "rank": 606
+      },
+      {
+        "slug": "black-forest-labs/flux-video-upscale-20260819",
+        "provider": "black-forest-labs",
+        "tokens": 0,
+        "requests": 2085,
+        "variants": [
+          "standard"
+        ],
+        "rank": 607
+      },
+      {
+        "slug": "alibaba/happywan-20261207",
+        "provider": "alibaba",
+        "tokens": 0,
+        "requests": 53910,
+        "variants": [
+          "standard"
+        ],
+        "rank": 608
+      },
+      {
+        "slug": "openai/whisper-large-v3",
+        "provider": "openai",
+        "tokens": 0,
+        "requests": 11825521,
+        "variants": [
+          "standard"
+        ],
+        "rank": 609
+      },
+      {
+        "slug": "bytedance/seedance-2.0-mini-20260811",
+        "provider": "bytedance",
+        "tokens": 0,
+        "requests": 9279,
+        "variants": [
+          "standard"
+        ],
+        "rank": 610
+      },
+      {
+        "slug": "mistralai/voxtral-mini-transcribe-realtime-3-1-20261221",
+        "provider": "mistralai",
+        "tokens": 0,
+        "requests": 6453,
+        "variants": [
+          "standard"
+        ],
+        "rank": 611
+      },
+      {
+        "slug": "mistralai/voxtral-small-24b-2507-stt-20260813",
+        "provider": "mistralai",
+        "tokens": 0,
+        "requests": 8259,
+        "variants": [
+          "standard"
+        ],
+        "rank": 612
+      },
+      {
+        "slug": "elevenlabs/scribe-v3-live",
+        "provider": "elevenlabs",
+        "tokens": 0,
+        "requests": 51763,
+        "variants": [
+          "standard"
+        ],
+        "rank": 613
+      },
+      {
+        "slug": "alibaba/happyhorse-1.0-20260624",
+        "provider": "alibaba",
+        "tokens": 0,
+        "requests": 148,
+        "variants": [
+          "standard"
+        ],
+        "rank": 614
+      },
+      {
+        "slug": "elevenlabs/scribe-v2-realtime",
+        "provider": "elevenlabs",
+        "tokens": 0,
+        "requests": 3324,
+        "variants": [
+          "standard"
+        ],
+        "rank": 615
+      },
+      {
+        "slug": "elevenlabs/scribe-v3-20261110",
+        "provider": "elevenlabs",
+        "tokens": 0,
+        "requests": 1058474,
+        "variants": [
+          "standard"
+        ],
+        "rank": 616
+      },
+      {
+        "slug": "microsoft/azure-llm-speech-20261202",
+        "provider": "microsoft",
+        "tokens": 0,
+        "requests": 99392,
+        "variants": [
+          "standard"
+        ],
+        "rank": 617
+      },
+      {
+        "slug": "nvidia/parakeet-tdt-0.6b-v3",
+        "provider": "nvidia",
+        "tokens": 0,
+        "requests": 363225,
+        "variants": [
+          "standard"
+        ],
+        "rank": 618
+      },
+      {
+        "slug": "runway/gen-4.5-20260729",
+        "provider": "runway",
+        "tokens": 0,
+        "requests": 770,
+        "variants": [
+          "standard"
+        ],
+        "rank": 619
+      },
+      {
+        "slug": "cohere/rerank-4-pro",
+        "provider": "cohere",
+        "tokens": 0,
+        "requests": 632482,
+        "variants": [
+          "standard"
+        ],
+        "rank": 620
+      },
+      {
+        "slug": "google/chirp-3",
+        "provider": "google",
+        "tokens": 0,
+        "requests": 66036,
+        "variants": [
+          "standard"
+        ],
+        "rank": 621
+      },
+      {
+        "slug": "minimax/hailuo-2.3-20260420",
+        "provider": "minimax",
+        "tokens": 0,
+        "requests": 151,
+        "variants": [
+          "standard"
+        ],
+        "rank": 622
+      },
+      {
+        "slug": "mistralai/voxtral-mini-transcribe-realtime-3-20261020",
+        "provider": "mistralai",
+        "tokens": 0,
+        "requests": 900,
+        "variants": [
+          "standard"
+        ],
+        "rank": 623
+      },
+      {
+        "slug": "assemblyai/universal-3-5-pro-20260914",
+        "provider": "assemblyai",
+        "tokens": 0,
+        "requests": 42088,
+        "variants": [
+          "standard"
+        ],
+        "rank": 624
+      },
+      {
+        "slug": "openai/whisper-large-v3-turbo",
+        "provider": "openai",
+        "tokens": 0,
+        "requests": 14021466,
+        "variants": [
+          "standard"
+        ],
+        "rank": 625
+      },
+      {
+        "slug": "google/veo-3.1-fast-20260320",
+        "provider": "google",
+        "tokens": 0,
+        "requests": 24152,
+        "variants": [
+          "standard"
+        ],
+        "rank": 626
+      },
+      {
+        "slug": "deepgram/nova-3-20260714",
+        "provider": "deepgram",
+        "tokens": 0,
+        "requests": 455644,
+        "variants": [
+          "standard"
+        ],
+        "rank": 627
+      },
+      {
+        "slug": "heygen/heygen-avatar-6-20261117",
+        "provider": "heygen",
+        "tokens": 0,
+        "requests": 3472,
+        "variants": [
+          "standard"
+        ],
+        "rank": 628
+      },
+      {
+        "slug": "elevenlabs/scribe-v2-medical-20260929",
+        "provider": "elevenlabs",
+        "tokens": 0,
+        "requests": 102682,
+        "variants": [
+          "standard"
+        ],
+        "rank": 629
+      },
+      {
+        "slug": "alibaba/wan-3.0-20260824",
+        "provider": "alibaba",
+        "tokens": 0,
+        "requests": 86148,
+        "variants": [
+          "standard"
+        ],
+        "rank": 630
+      },
+      {
+        "slug": "runway/aleph-2-20260729",
+        "provider": "runway",
+        "tokens": 0,
+        "requests": 455,
+        "variants": [
+          "standard"
+        ],
+        "rank": 631
+      },
+      {
+        "slug": "nvidia/nemotron-3.5-transcribe-20261028",
+        "provider": "nvidia",
+        "tokens": 0,
+        "requests": 409171,
+        "variants": [
+          "standard"
+        ],
+        "rank": 632
+      },
+      {
+        "slug": "heygen/avatar-iv-20260625",
+        "provider": "heygen",
+        "tokens": 0,
+        "requests": 5774,
+        "variants": [
+          "standard"
+        ],
+        "rank": 633
+      },
+      {
+        "slug": "cohere/transcribe-2-20261207",
+        "provider": "cohere",
+        "tokens": 0,
+        "requests": 541218,
+        "variants": [
+          "standard"
+        ],
+        "rank": 634
+      },
+      {
+        "slug": "alibaba/happyhorse-1.1-20260624",
+        "provider": "alibaba",
+        "tokens": 0,
+        "requests": 1244,
+        "variants": [
+          "standard"
+        ],
+        "rank": 635
+      },
+      {
+        "slug": "openai/whisper-1",
+        "provider": "openai",
+        "tokens": 0,
+        "requests": 654191,
+        "variants": [
+          "standard"
+        ],
+        "rank": 636
+      },
+      {
+        "slug": "cohere/rerank-4-fast",
+        "provider": "cohere",
+        "tokens": 0,
+        "requests": 405127,
         "variants": [
           "standard"
         ],
@@ -8999,20 +9055,20 @@
         "rank": 638
       },
       {
-        "slug": "meta/muse-voice-transcribe-1.0-20260903",
-        "provider": "meta",
+        "slug": "x-ai/grok-imagine-video-1.5-20260719",
+        "provider": "x-ai",
         "tokens": 0,
-        "requests": 24717,
+        "requests": 11776,
         "variants": [
           "standard"
         ],
         "rank": 639
       },
       {
-        "slug": "bytedance/seedance-2.0-fast-20260414",
-        "provider": "bytedance",
+        "slug": "tencent/hy-3d-3.6-20261127",
+        "provider": "tencent",
         "tokens": 0,
-        "requests": 3675,
+        "requests": 723,
         "variants": [
           "standard"
         ],
@@ -9029,10 +9085,10 @@
         "rank": 641
       },
       {
-        "slug": "openai/gpt-transcribe-20260805",
-        "provider": "openai",
+        "slug": "qwen/qwen3-asr-1.7b-20260813",
+        "provider": "qwen",
         "tokens": 0,
-        "requests": 1300687,
+        "requests": 1790407,
         "variants": [
           "standard"
         ],
@@ -9041,9 +9097,10 @@
     ]
   },
   "updatedAt": {
-    "arenaAgent": "2026-12-29T12:21:44.010Z",
-    "arenaWebdev": "2026-12-29T12:20:43.170Z",
+    "arenaAgent": "2026-12-29T14:18:40.941Z",
+    "arenaWebdev": "2026-12-29T14:18:40.941Z",
     "aaCoding": "2026-12-29T12:21:44.010Z",
-    "usage": "2026-12-29T12:21:44.010Z"
+    "usage": "2026-12-29T14:18:40.941Z",
+    "harness": "2026-12-29T14:18:40.941Z"
   }
 }

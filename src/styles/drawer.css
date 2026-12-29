@@ -427,21 +427,13 @@
   display: block;
   height: 100%;
   border-radius: 999px;
-  background: linear-gradient(90deg, rgba(201, 247, 90, 0.6), var(--lime));
+  background: rgba(255, 255, 255, 0.26);
   transform-origin: left;
   animation: barGrow 0.9s var(--ease-out) both;
 }
 
-.mix-row:nth-child(2) .mix-bar i {
-  background: linear-gradient(90deg, rgba(103, 215, 255, 0.55), var(--blue));
-}
-
-.mix-row:nth-child(3) .mix-bar i {
-  background: linear-gradient(90deg, rgba(182, 156, 255, 0.55), var(--violet));
-}
-
-.mix-row:nth-child(4) .mix-bar i {
-  background: linear-gradient(90deg, rgba(255, 180, 84, 0.55), var(--amber));
+.mix-row:first-child .mix-bar i {
+  background: rgba(201, 247, 90, 0.68);
 }
 
 .mix-val {

@@ -11,7 +11,7 @@
 混合价格   = 输入价 × 输入占比 + 输出价 × 输出占比   （USD / 1M tokens）
 ```
 
-另设两张独立信号副榜：**OpenRouter 当日调用量排行**（按 token 调用总量）与 **Harness 排行**（AA Coding Agents 榜中各编程 harness 的最佳成绩）。
+另设两张独立信号副榜：**OpenRouter 当日调用量排行**（模型的 token 调用量）与 **Harness 调用量排行**（OpenRouter 应用榜 Coding Agents 分类的今日 token 调用量）。
 
 数据每 6 小时自动抓取一次，页面每 5 分钟检测新快照，**无需刷新**即可切换到最新榜单。
 
@@ -50,7 +50,7 @@ npm run dev        # 本地开发，默认 http://localhost:5173
   - **全球榜**：全部模型；可一键「排除国模，仅看海外」。
 - **排序**：性价比指数降序；同分时依次比较综合能力分、发布日期、名称。
 - **配比**：页面上的滑块只影响混合价（输入/输出 Token 占比 10%–90%，步进 5%），价格、排名、速读结论随之重算；综合能力分与权重不变。
-- **副榜**：当日调用量榜取 OpenRouter 公开统计中最新一天的数据；Harness 榜取 AA Coding Agents 榜中每个 harness 的最高分配置。
+- **副榜**：模型调用量榜取 OpenRouter 公开统计中最新一天的数据；Harness 榜取 OpenRouter 应用与智能体排行「Coding Agents」分类的当日 token 调用量前 15 名（仅含自愿开启用量追踪的公开应用）。另有一张能力信号对照表，把 AA 智能指数超过 30 分的模型作为列，逐行列出 AA 智能指数、Arena Agent 指数与 Arena WebDev ELO。
 
 > 榜单按 API 挂牌单价计算，不含缓存命中、Batch 折扣、免费额度与汇率因素；数据来自公开接口，仅供参考，不构成采购建议。
 
@@ -131,8 +131,9 @@ npx serve dist    # 或任意静态服务器
 - [OpenRouter Models API](https://openrouter.ai/api/v1/models) —— 模型清单、挂牌价格、上下文长度、模态。
 - [OpenRouter 公开用量统计](https://openrouter.ai/api/frontend/v1/public/stats/rankings/models) —— 当日各模型 token 调用量与请求数。
 - [Artificial Analysis](https://artificialanalysis.ai/) —— Intelligence Index 与各细分能力指数（经 OpenRouter `benchmarks` 字段读取）。
-- [Arena Agent 榜（benchlm.ai 镜像）](https://benchlm.ai/benchmarks/arena-agent) 与 [AA Coding Agents 榜（benchlm.ai 镜像）](https://benchlm.ai/benchmarks/aacodingagents) —— Agent 会话能力与 harness 成绩。
+- [Arena Agent 榜（benchlm.ai 镜像）](https://benchlm.ai/benchmarks/arena-agent) —— Agent 会话能力。
 - [Arena WebDev 榜（benchmarklist.com 镜像）](https://benchmarklist.com/benchmarks/arena_ai_code/) —— 网站 / 前端生成 ELO。
+- [OpenRouter 应用与智能体排行](https://openrouter.ai/apps/category/coding) —— Coding Agents（harness）按当日 token 调用量排行。
 
 > arena.ai 原始站有 Cloudflare 访问保护，服务端无法直连，因此 Arena 两榜通过公开镜像读取；评分口径仍以原始榜单为准。任一外部源抓取失败时只降级对应信号并记录在数据文件的 `meta.sources` 中。
 

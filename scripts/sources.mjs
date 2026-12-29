@@ -3,7 +3,7 @@
  *
  * 说明：Arena 官网（arena.ai）受 Cloudflare 保护，服务端直连会被 403 拦截，
  * 因此这里从两个公开镜像站点抓取同一份榜单数据：
- *   - benchlm.ai      → Arena Agent 榜、AA Coding Agents（harness）榜
+ *   - benchlm.ai        → Arena Agent 榜
  *   - benchmarklist.com → Arena WebDev 榜
  * 镜像仅做数据搬运，评分口径仍以原始榜单为准。
  */
@@ -18,7 +18,7 @@ const MAX_ATTEMPTS = 3;
 export const SOURCES = {
   arenaAgent: 'https://benchlm.ai/benchmarks/arena-agent',
   arenaWebdev: 'https://benchmarklist.com/benchmarks/arena_ai_code/',
-  aaCoding: 'https://benchlm.ai/benchmarks/aacodingagents',
+  harness: 'https://openrouter.ai/apps/category/coding',
   usage: 'https://openrouter.ai/api/frontend/v1/public/stats/rankings/models',
 };
 
@@ -158,32 +158,80 @@ export function parseArenaWebdev(html) {
   return entries;
 }
 
-// ── AA Coding Agents（harness）榜 ─────────────────────────
+// ── OpenRouter Coding Agents（harness）调用量榜 ──────────────
+
+/** 把 Next.js 页面内嵌的 flight 数据块拼接成纯文本 */
+function extractFlightText(html) {
+  const chunks = [];
+  for (const match of String(html).matchAll(/self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)/g)) {
+    try {
+      chunks.push(JSON.parse(match[1]));
+    } catch {
+      // 忽略无法解析的数据块
+    }
+  }
+  return chunks.join('');
+}
+
+/** 从 flight 文本中取出 `"key":[...]` 的 JSON 数组（按括号配对截取） */
+function extractFlightArray(text, key) {
+  const keyIndex = text.indexOf(`"${key}":[`);
+  if (keyIndex < 0) return null;
+  const start = text.indexOf('[', keyIndex);
+  let depth = 0;
+  let inString = false;
+  let escaped = false;
+  for (let i = start; i < text.length; i += 1) {
+    const ch = text[i];
+    if (inString) {
+      if (escaped) escaped = false;
+      else if (ch === '\\') escaped = true;
+      else if (ch === '"') inString = false;
+      continue;
+    }
+    if (ch === '"') inString = true;
+    else if (ch === '[') depth += 1;
+    else if (ch === ']') {
+      depth -= 1;
+      if (depth === 0) {
+        try {
+          return JSON.parse(text.slice(start, i + 1));
+        } catch {
+          return null;
+        }
+      }
+    }
+  }
+  return null;
+}
 
 /**
- * Artificial Analysis Coding Agents 榜：不同「harness / 编程智能体」配置的成绩。
- * 条目形如 "Claude Code - Claude Opus 5.6 (Max, Default Fallback)"，harness 名在后面。
+ * OpenRouter 应用榜「Coding Agents」分类（今日）：按 token 调用量排序的 harness / 编程智能体榜单。
+ * 页面为服务端渲染，数据内嵌在 flight 数据块的 apps 数组中，结构与
+ * /api/frontend/v1/public/stats/rankings/apps 的 day 数组一致。
  */
-export function parseAaCoding(html) {
-  const tables = extractTables(html);
-  const table = tables.find((t) => t.rows.length > 20 && t.rows[0]?.text[2] === 'Score') ?? tables[0];
-  if (!table) throw new Error('AA Coding Agents 榜单解析失败：未找到结果表');
-
-  const entries = [];
-  for (const row of table.rows.slice(1)) {
-    const rank = toNumber(row.text[0]);
-    const score = toNumber((row.text[2] ?? '').replace('%', ''));
-    if (rank == null || score == null) continue;
-
-    const cell = row.html[1] ?? '';
-    const anchor = (cell.match(/<a[^>]*>([\s\S]*?)<\/a>/) || [])[1] ?? '';
-    const harnessSpan = (cell.match(/<span[^>]*>([\s\S]*?)<\/span>/) || [])[1] ?? '';
-    const config = decodeEntities(anchor) || decodeEntities(row.text[1]);
-    const harness = decodeEntities(harnessSpan) || (config.split(' - ').pop() ?? config).trim();
-
-    entries.push({ rank, config, harness, score });
+export function parseHarnessRanking(html) {
+  const flight = extractFlightText(html);
+  const apps = extractFlightArray(flight, 'apps');
+  if (!Array.isArray(apps) || apps.length === 0) {
+    throw new Error('OpenRouter Coding Agents 榜解析失败：未找到 apps 数据');
   }
-  if (entries.length === 0) throw new Error('AA Coding Agents 榜单解析失败：没有有效行');
+  const entries = apps
+    .map((item) => {
+      const app = item?.app ?? {};
+      const slug = app.slug ? String(app.slug) : null;
+      return {
+        name: String(app.title ?? '').trim(),
+        tokens: Number(item?.total_tokens) || 0,
+        requests: Number(item?.total_requests) || 0,
+        categories: Array.isArray(app.categories) ? app.categories.map(String) : [],
+        url: slug ? `https://openrouter.ai/apps/${slug}` : app.origin_url || app.main_url || null,
+      };
+    })
+    .filter((entry) => entry.name && entry.tokens > 0)
+    .sort((a, b) => b.tokens - a.tokens || b.requests - a.requests || a.name.localeCompare(b.name))
+    .map((entry, index) => ({ ...entry, rank: index + 1 }));
+  if (entries.length === 0) throw new Error('OpenRouter Coding Agents 榜解析失败：没有有效条目');
   return entries;
 }
 

@@ -31,7 +31,7 @@ export function Footer({ generatedAt }: FooterProps) {
               <ArrowUpRight size={13} aria-hidden="true" />
             </a>
             <a href="https://benchlm.ai/benchmarks/arena-agent" target="_blank" rel="noreferrer">
-              Arena Agent 榜 · AA Coding Agents
+              Arena Agent 榜
               <ArrowUpRight size={13} aria-hidden="true" />
             </a>
             <a href="https://benchmarklist.com/benchmarks/arena_ai_code/" target="_blank" rel="noreferrer">

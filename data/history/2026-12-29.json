@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-29T12:21:28.549Z",
+    "generatedAt": "2026-12-29T14:18:36.817Z",
     "methodologyVersion": "2.0",
     "source": "OpenRouter Models API",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
@@ -26,12 +26,9 @@
         "ok": true
       },
       "arenaWebdev": {
-        "ok": false,
-        "error": "HTTP 403 Forbidden",
-        "fallback": "cache",
-        "cachedAt": "2026-12-29T12:20:43.170Z"
+        "ok": true
       },
-      "aaCoding": {
+      "harness": {
         "ok": true
       },
       "usage": {
@@ -43,8 +40,8 @@
     "usageDate": "2026-12-28",
     "harnessCount": 15,
     "arenaAgentUpdated": "live",
-    "arenaWebdevUpdated": "cache",
-    "aaCodingUpdated": "live",
+    "arenaWebdevUpdated": "live",
+    "harnessUpdated": "live",
     "usageUpdated": "live"
   },
   "models": [
@@ -658,8 +655,8 @@
       "arenaWebdev": null,
       "usage": {
         "date": "2026-12-28",
-        "tokens": 9963243451648,
-        "requests": 389069751,
+        "tokens": 9963251069733,
+        "requests": 389069843,
         "rank": 4
       },
       "components": {
@@ -1308,8 +1305,8 @@
       "arenaWebdev": null,
       "usage": {
         "date": "2026-12-28",
-        "tokens": 13719808558,
-        "requests": 1193109,
+        "tokens": 13748292050,
+        "requests": 1201546,
         "rank": 182
       },
       "components": {
@@ -2932,8 +2929,8 @@
       },
       "usage": {
         "date": "2026-12-28",
-        "tokens": 6623892183832,
-        "requests": 282282770,
+        "tokens": 6623892688242,
+        "requests": 282282780,
         "rank": 6
       },
       "components": {
@@ -3389,8 +3386,8 @@
         "developerGlyph": "DS",
         "developerColor": "#5B7CFA",
         "region": "cn",
-        "tokens": 9963243451648,
-        "requests": 389069751,
+        "tokens": 9963251069733,
+        "requests": 389069843,
         "rank": 4,
         "modelId": "deepseek/deepseek-v4.1-flash"
       },
@@ -3417,8 +3414,8 @@
         "developerGlyph": "Z",
         "developerColor": "#39A9FF",
         "region": "cn",
-        "tokens": 6623892183832,
-        "requests": 282282770,
+        "tokens": 6623892688242,
+        "requests": 282282780,
         "rank": 6,
         "modelId": "z-ai/glm-5.3-flash"
       },
@@ -3621,109 +3618,162 @@
     ],
     "harness": [
       {
-        "harness": "Perplexity CLI",
-        "score": 60.2,
-        "config": "Perplexity CLI - Gemini 4 Carbon (high) + Claude Opus 5.5 critic (max)",
-        "configurations": 1,
-        "rank": 1
+        "rank": 1,
+        "name": "Hermes Agent",
+        "tokens": 2207448950766,
+        "requests": 19245439,
+        "categories": [
+          "personal-agent",
+          "cli-agent"
+        ],
+        "url": "https://openrouter.ai/apps/hermes-agent"
       },
       {
-        "harness": "GitHub Copilot",
-        "score": 60.1,
-        "config": "GitHub Copilot - Copilot Fusion (max)",
-        "configurations": 2,
-        "rank": 2
+        "rank": 2,
+        "name": "pi",
+        "tokens": 1902072996217,
+        "requests": 16972882,
+        "categories": [
+          "cli-agent"
+        ],
+        "url": "https://openrouter.ai/apps/pi"
       },
       {
-        "harness": "Claude Code",
-        "score": 59.8,
-        "config": "Claude Code - Claude Opus 5.6 (Max, Default Fallback)",
-        "configurations": 25,
-        "rank": 3
+        "rank": 3,
+        "name": "Claude Code",
+        "tokens": 1592731962048,
+        "requests": 10642110,
+        "categories": [
+          "cli-agent"
+        ],
+        "url": "https://openrouter.ai/apps/claude-code"
       },
       {
-        "harness": "Antigravity CLI",
-        "score": 58.8,
-        "config": "Antigravity CLI - Gemini 4 Neon (Xhigh)",
-        "configurations": 10,
-        "rank": 4
+        "rank": 4,
+        "name": "Kilo Code",
+        "tokens": 790352543633,
+        "requests": 8664140,
+        "categories": [
+          "cli-agent",
+          "ide-extension"
+        ],
+        "url": "https://openrouter.ai/apps/kilo-code"
       },
       {
-        "harness": "Devin Fusion CLI",
-        "score": 58.4,
-        "config": "Devin Fusion CLI - Claude Opus 5.5 Max + GPT-6 Luna High",
-        "configurations": 2,
-        "rank": 5
+        "rank": 5,
+        "name": "Strix",
+        "tokens": 781029910815,
+        "requests": 6180445,
+        "categories": [
+          "cli-agent",
+          "security",
+          "agent-framework"
+        ],
+        "url": "https://strix.ai/"
       },
       {
-        "harness": "Codex",
-        "score": 55.3,
-        "config": "Codex - GPT-6.3 Astra (Max)",
-        "configurations": 19,
-        "rank": 6
+        "rank": 6,
+        "name": "Codex",
+        "tokens": 514716219224,
+        "requests": 7933812,
+        "categories": [
+          "cli-agent"
+        ],
+        "url": "https://openrouter.ai/apps/codex"
       },
       {
-        "harness": "Muse Code",
-        "score": 54.5,
-        "config": "Muse Code - Muse Wonder Full (Max)",
-        "configurations": 6,
-        "rank": 7
+        "rank": 7,
+        "name": "DeepSeek Harness",
+        "tokens": 425996000855,
+        "requests": 2019556,
+        "categories": [
+          "cli-agent"
+        ],
+        "url": "https://github.com/deepseek-ai/deepseek-harness"
       },
       {
-        "harness": "GitHub Copilot CLI",
-        "score": 53.5,
-        "config": "GitHub Copilot - MAI Code 2.1 (Max)",
-        "configurations": 1,
-        "rank": 8
+        "rank": 8,
+        "name": "omp",
+        "tokens": 343647725169,
+        "requests": 3306716,
+        "categories": [
+          "cli-agent"
+        ],
+        "url": "https://omp.sh/"
       },
       {
-        "harness": "DeepSeek Harness",
-        "score": 49,
-        "config": "DSH - DeepSeek V4.1 Flash 1214 (Max)",
-        "configurations": 3,
-        "rank": 9
+        "rank": 9,
+        "name": "OpenClaw",
+        "tokens": 289361228145,
+        "requests": 3009381,
+        "categories": [
+          "personal-agent",
+          "cli-agent"
+        ],
+        "url": "https://openrouter.ai/apps/openclaw"
       },
       {
-        "harness": "Kimi Code CLI",
-        "score": 48.6,
-        "config": "Kimi Code CLI - Kimi K3.1 Pro (Max)",
-        "configurations": 2,
-        "rank": 10
+        "rank": 10,
+        "name": "OpenHands",
+        "tokens": 84832986453,
+        "requests": 658664,
+        "categories": [
+          "cli-agent"
+        ],
+        "url": "https://openrouter.ai/apps/openhands"
       },
       {
-        "harness": "Mistral Vibe",
-        "score": 47.5,
-        "config": "Mistral Vibe - Mistral 5 Flash (Max)",
-        "configurations": 4,
-        "rank": 11
+        "rank": 11,
+        "name": "Portkey AI",
+        "tokens": 74553360254,
+        "requests": 13859765,
+        "categories": [
+          "programming-app"
+        ],
+        "url": "https://openrouter.ai/apps/portkey-ai"
       },
       {
-        "harness": "Grok Build",
-        "score": 41.6,
-        "config": "Grok Build - Grok 4.7 (Xhigh)",
-        "configurations": 1,
-        "rank": 12
+        "rank": 12,
+        "name": "Freebuff",
+        "tokens": 72196459487,
+        "requests": 954013,
+        "categories": [
+          "cli-agent"
+        ],
+        "url": "https://freebuff.com/"
       },
       {
-        "harness": "Opencode",
-        "score": 40.1,
-        "config": "OpenCode - GLM-5.3 (Max)",
-        "configurations": 1,
-        "rank": 13
+        "rank": 13,
+        "name": "CodeGPT",
+        "tokens": 50481956345,
+        "requests": 222615,
+        "categories": [
+          "ide-extension",
+          "cli-agent",
+          "cloud-agent"
+        ],
+        "url": "https://codegpt.co/"
       },
       {
-        "harness": "ZCode",
-        "score": 36.8,
-        "config": "ZCode - GLM-5.3-Flash (Max)",
-        "configurations": 1,
-        "rank": 14
+        "rank": 14,
+        "name": "Cursor",
+        "tokens": 48680538699,
+        "requests": 302940,
+        "categories": [
+          "programming-app",
+          "cli-agent"
+        ],
+        "url": "https://cursor.com/"
       },
       {
-        "harness": "Mirror",
-        "score": 15.5,
-        "config": "Mirror - Beam 1.0",
-        "configurations": 1,
-        "rank": 15
+        "rank": 15,
+        "name": "ZCode",
+        "tokens": 41924360186,
+        "requests": 264626,
+        "categories": [
+          "programming-app"
+        ],
+        "url": "https://zcode.z.ai/"
       }
     ]
   }

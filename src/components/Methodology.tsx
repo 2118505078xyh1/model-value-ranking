@@ -40,7 +40,7 @@ export function Methodology({ meta, inputWeight, example }: MethodologyProps) {
       index: '01',
       icon: Database,
       title: '取样',
-      text: `读取 OpenRouter 模型列表，只保留带 AA 智能指数的付费文本基础模型：剔除 :free / :batch / :tee 等变体、~ 自动别名、零价与负价路由、非文本输出模型。本次从 ${meta.totalModels} 个原始条目中筛出 ${meta.benchmarkedModels} 个有效评测模型，并同步抓取 Arena Agent、Arena WebDev、AA Coding Agents 与 OpenRouter 当日调用量四路信号。`,
+      text: `读取 OpenRouter 模型列表，只保留带 AA 智能指数的付费文本基础模型：剔除 :free / :batch / :tee 等变体、~ 自动别名、零价与负价路由、非文本输出模型。本次从 ${meta.totalModels} 个原始条目中筛出 ${meta.benchmarkedModels} 个有效评测模型，并同步抓取 Arena Agent、Arena WebDev 与 OpenRouter 当日调用量三路信号；四路信号里的「AA 智能指数」直接取自模型列表。`,
     },
     {
       index: '02',
@@ -218,7 +218,7 @@ export function Methodology({ meta, inputWeight, example }: MethodologyProps) {
                 数据来源与镜像
               </h3>
               <p>
-                价格与 AA 智能指数取自 OpenRouter；Arena Agent、Arena WebDev 与 AA Coding Agents 取自公开镜像 benchlm.ai 与 benchmarklist.com（arena.ai 有 Cloudflare 访问保护，服务端无法直连）；当日调用量取自 OpenRouter 公开统计接口。评分口径仍以原始榜单为准。
+                价格与 AA 智能指数取自 OpenRouter；Arena Agent、Arena WebDev 取自公开镜像 benchlm.ai 与 benchmarklist.com（arena.ai 有 Cloudflare 访问保护，服务端无法直连）；当日模型调用量取自 OpenRouter 公开统计接口，Harness 调用量取自 OpenRouter 应用与智能体排行（Coding Agents 分类）。评分口径仍以原始榜单为准。
               </p>
             </article>
             <article className="note-card">

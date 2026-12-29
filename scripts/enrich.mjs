@@ -274,23 +274,18 @@ export function enrichModels(baseModels, extras) {
   };
 }
 
-/** harness 榜：每个 harness 取最高分配置 */
-export function buildHarnessBoard(entries) {
-  const byHarness = new Map();
-  for (const entry of entries) {
-    const key = entry.harness;
-    const current = byHarness.get(key);
-    if (!current) {
-      byHarness.set(key, { harness: key, score: entry.score, config: entry.config, configurations: 1 });
-    } else {
-      current.configurations += 1;
-      if (entry.score > current.score) {
-        current.score = entry.score;
-        current.config = entry.config;
-      }
-    }
-  }
-  return [...byHarness.values()]
-    .sort((a, b) => b.score - a.score)
-    .map((entry, index) => ({ ...entry, rank: index + 1 }));
+/** OpenRouter Coding Agents（harness）调用量榜：按今日 token 调用量降序取前 N */
+export function buildHarnessBoard(entries, limit = 15) {
+  return [...(entries ?? [])]
+    .filter((entry) => entry && entry.name && Number.isFinite(entry.tokens) && entry.tokens > 0)
+    .sort((a, b) => b.tokens - a.tokens || b.requests - a.requests || a.name.localeCompare(b.name))
+    .slice(0, limit)
+    .map((entry, index) => ({
+      rank: index + 1,
+      name: entry.name,
+      tokens: entry.tokens,
+      requests: entry.requests,
+      categories: entry.categories ?? [],
+      url: entry.url ?? null,
+    }));
 }

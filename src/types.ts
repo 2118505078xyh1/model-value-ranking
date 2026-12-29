@@ -130,6 +130,7 @@ export interface DatasetMeta {
   /** OpenRouter 用量统计对应的日期 YYYY-MM-DD */
   usageDate: string | null;
   harnessCount: number;
+  harnessUpdated?: 'live' | 'cache' | 'unavailable';
   sources: Record<string, SourceStatus>;
 }
 
@@ -168,10 +169,11 @@ export interface UsageBoardEntry {
 
 export interface HarnessBoardEntry {
   rank: number;
-  harness: string;
-  score: number;
-  config: string;
-  configurations: number;
+  name: string;
+  tokens: number;
+  requests: number;
+  categories: string[];
+  url: string | null;
 }
 
 export interface DatasetBoards {
