@@ -1,0 +1,1787 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-29T07:31:46.782Z",
+    "methodologyVersion": "1.0",
+    "source": "OpenRouter Models API",
+    "sourceUrl": "https://openrouter.ai/api/v1/models",
+    "benchmarkSource": "Artificial Analysis Intelligence Index（经 OpenRouter benchmarks 字段）",
+    "benchmarkUrl": "https://artificialanalysis.ai/",
+    "totalModels": 491,
+    "benchmarkedModels": 45,
+    "qualifiedModels": 31,
+    "domesticQualified": 10,
+    "overseasQualified": 21,
+    "capabilityFloor": 30,
+    "defaultInputWeight": 0.75,
+    "topN": 10
+  },
+  "models": [
+    {
+      "id": "amazon/ergo-1.0",
+      "name": "Amazon Ergo",
+      "provider": "amazon",
+      "developer": "Amazon",
+      "developerZh": "Amazon",
+      "developerGlyph": "a",
+      "developerColor": "#FFB454",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 35,
+      "inputPrice": 1,
+      "outputPrice": 3,
+      "cacheReadPrice": 0.03,
+      "contextLength": 1048576,
+      "maxOutput": 131072,
+      "openWeights": true,
+      "releaseDate": "2026-12-01",
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "economics": 43,
+        "engineering": 39,
+        "finance": 47,
+        "healthcare": 43,
+        "legal": 42,
+        "openness": 33,
+        "strategy": 54
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/amazon/ergo-1.0",
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights..."
+    },
+    {
+      "id": "anthropic/claude-fable-5.2",
+      "name": "Claude Fable 5.2",
+      "provider": "anthropic",
+      "developer": "Anthropic",
+      "developerZh": "Anthropic",
+      "developerGlyph": "A",
+      "developerColor": "#E08A6B",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 62,
+      "inputPrice": 8,
+      "outputPrice": 40,
+      "cacheReadPrice": 0.2,
+      "contextLength": 1000000,
+      "maxOutput": 128000,
+      "openWeights": false,
+      "releaseDate": "2026-11-09",
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 58,
+        "economics": 69,
+        "engineering": 69,
+        "finance": 65,
+        "healthcare": 66,
+        "legal": 65,
+        "strategy": 71
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/anthropic/claude-fable-5.2",
+      "description": "Claude Fable 5.2 is Anthropic's most capable model for the most demanding technical work, with gains over Fable 5.1 in coding, reasoning, and vision. In prerelease testing it completed otherwise-infeasible..."
+    },
+    {
+      "id": "anthropic/claude-haiku-5.5",
+      "name": "Claude Haiku 5.5",
+      "provider": "anthropic",
+      "developer": "Anthropic",
+      "developerZh": "Anthropic",
+      "developerGlyph": "A",
+      "developerColor": "#E08A6B",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 34,
+      "inputPrice": 0.1,
+      "outputPrice": 0.5,
+      "cacheReadPrice": 0.01,
+      "contextLength": 1000000,
+      "maxOutput": 128000,
+      "openWeights": false,
+      "releaseDate": "2026-10-07",
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 30,
+        "decision": 76,
+        "economics": 45,
+        "engineering": 39,
+        "finance": 45,
+        "healthcare": 38,
+        "legal": 40,
+        "strategy": 43
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/anthropic/claude-haiku-5.5",
+      "description": "Claude Haiku 5.5 is Anthropic's small, fast model for high-volume, cost-sensitive work such as summarization, subagents, and browser use. It succeeds Claude Haiku 4.5 with stronger coding, computer use, and..."
+    },
+    {
+      "id": "anthropic/claude-opus-5.5",
+      "name": "Claude Opus 5.5",
+      "provider": "anthropic",
+      "developer": "Anthropic",
+      "developerZh": "Anthropic",
+      "developerGlyph": "A",
+      "developerColor": "#E08A6B",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 55,
+      "inputPrice": 4,
+      "outputPrice": 20,
+      "cacheReadPrice": 0.2,
+      "contextLength": 1000000,
+      "maxOutput": 128000,
+      "openWeights": false,
+      "releaseDate": "2026-09-22",
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 58,
+        "cyber": 29,
+        "economics": 62,
+        "engineering": 61,
+        "finance": 60,
+        "healthcare": 56,
+        "legal": 59,
+        "strategy": 61
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/anthropic/claude-opus-5.5",
+      "description": "Claude Opus 5.5 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5. It is particularly strong at multi-step changes in large codebases, code..."
+    },
+    {
+      "id": "anthropic/claude-opus-5.6",
+      "name": "Claude Opus 5.6",
+      "provider": "anthropic",
+      "developer": "Anthropic",
+      "developerZh": "Anthropic",
+      "developerGlyph": "A",
+      "developerColor": "#E08A6B",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 65,
+      "inputPrice": 4,
+      "outputPrice": 20,
+      "cacheReadPrice": 0.2,
+      "contextLength": 1000000,
+      "maxOutput": 128000,
+      "openWeights": false,
+      "releaseDate": "2026-12-21",
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 60,
+        "economics": 69,
+        "engineering": 70,
+        "finance": 70,
+        "healthcare": 70,
+        "legal": 69,
+        "strategy": 74
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/anthropic/claude-opus-5.6",
+      "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,..."
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.5",
+      "name": "Claude Sonnet 5.5",
+      "provider": "anthropic",
+      "developer": "Anthropic",
+      "developerZh": "Anthropic",
+      "developerGlyph": "A",
+      "developerColor": "#E08A6B",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 52,
+      "inputPrice": 2,
+      "outputPrice": 10,
+      "cacheReadPrice": 0.1,
+      "contextLength": 1000000,
+      "maxOutput": 128000,
+      "openWeights": false,
+      "releaseDate": "2026-09-28",
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 56,
+        "economics": 57,
+        "engineering": 55,
+        "finance": 56,
+        "healthcare": 52,
+        "legal": 53,
+        "strategy": 59
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/anthropic/claude-sonnet-5.5",
+      "description": "Claude Sonnet 5.5 is Anthropic's Sonnet-class model for well-scoped everyday work, succeeding Claude Sonnet 5 as a direct upgrade. It is especially strong at building features, fixing bugs, and producing..."
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6",
+      "name": "Claude Sonnet 5.6",
+      "provider": "anthropic",
+      "developer": "Anthropic",
+      "developerZh": "Anthropic",
+      "developerGlyph": "A",
+      "developerColor": "#E08A6B",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 59,
+      "inputPrice": 2,
+      "outputPrice": 10,
+      "cacheReadPrice": 0.1,
+      "contextLength": 1000000,
+      "maxOutput": 128000,
+      "openWeights": false,
+      "releaseDate": "2026-12-21",
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 57,
+        "economics": 64,
+        "engineering": 64,
+        "finance": 67,
+        "healthcare": 63,
+        "legal": 64,
+        "strategy": 68
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6",
+      "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent..."
+    },
+    {
+      "id": "baidu/ernie-5.5-flash-preview",
+      "name": "ERNIE-5.5-Flash-Preview",
+      "provider": "baidu",
+      "developer": "Baidu",
+      "developerZh": "百度文心",
+      "developerGlyph": "B",
+      "developerColor": "#4C8DFF",
+      "region": "cn",
+      "country": "中国",
+      "intelligence": 29,
+      "inputPrice": 0.28,
+      "outputPrice": 1.13,
+      "cacheReadPrice": 0.028,
+      "contextLength": 1024000,
+      "maxOutput": 921600,
+      "openWeights": true,
+      "releaseDate": "2026-11-10",
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 34,
+        "economics": 40,
+        "engineering": 33,
+        "finance": 43,
+        "healthcare": 38,
+        "legal": 39,
+        "openness": 50,
+        "strategy": 49
+      },
+      "qualified": false,
+      "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview",
+      "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total..."
+    },
+    {
+      "id": "cohere/command-a-plus",
+      "name": "Command A+",
+      "provider": "cohere",
+      "developer": "Cohere",
+      "developerZh": "Cohere",
+      "developerGlyph": "C",
+      "developerColor": "#2DD4BF",
+      "region": "overseas",
+      "country": "加拿大",
+      "intelligence": 6,
+      "inputPrice": 0.3,
+      "outputPrice": 1.5,
+      "cacheReadPrice": 0.15,
+      "contextLength": 192000,
+      "maxOutput": 64000,
+      "openWeights": true,
+      "releaseDate": "2026-09-22",
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "economics": 17,
+        "engineering": 16,
+        "finance": 17,
+        "healthcare": 10,
+        "legal": 16,
+        "openness": 39,
+        "strategy": 7
+      },
+      "qualified": false,
+      "url": "https://openrouter.ai/cohere/command-a-plus",
+      "description": "Command A+ is Cohere's flagship model for enterprise agentic workflows. It accepts text and image inputs with a 192K context window, supports native tool calling with strict tool schemas, structured..."
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "provider": "deepseek",
+      "developer": "DeepSeek",
+      "developerZh": "深度求索",
+      "developerGlyph": "DS",
+      "developerColor": "#5B7CFA",
+      "region": "cn",
+      "country": "中国",
+      "intelligence": 31,
+      "inputPrice": 0.04,
+      "outputPrice": 0.3,
+      "cacheReadPrice": 0.0111,
+      "contextLength": 1048576,
+      "maxOutput": 943718,
+      "openWeights": true,
+      "releaseDate": "2026-10-17",
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 37,
+        "cyber": 57,
+        "economics": 41,
+        "engineering": 35,
+        "finance": 44,
+        "healthcare": 39,
+        "legal": 39,
+        "openness": 44,
+        "strategy": 52
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+      "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the deepseek-flash API model name. V4.1 Flash is a sparse mixture-of-experts model..."
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "provider": "deepseek",
+      "developer": "DeepSeek",
+      "developerZh": "深度求索",
+      "developerGlyph": "DS",
+      "developerColor": "#5B7CFA",
+      "region": "cn",
+      "country": "中国",
+      "intelligence": 40,
+      "inputPrice": 0.015,
+      "outputPrice": 0.06,
+      "cacheReadPrice": 0.0003,
+      "contextLength": 1048576,
+      "maxOutput": 393216,
+      "openWeights": true,
+      "releaseDate": "2026-12-14",
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 49,
+        "economics": 45,
+        "engineering": 42,
+        "finance": 47,
+        "healthcare": 43,
+        "legal": 41,
+        "openness": 44,
+        "strategy": 55
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks..."
+    },
+    {
+      "id": "google/gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "provider": "google",
+      "developer": "Google",
+      "developerZh": "Google DeepMind",
+      "developerGlyph": "G",
+      "developerColor": "#5B9BFF",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 55,
+      "inputPrice": 4,
+      "outputPrice": 20,
+      "cacheReadPrice": 0.2,
+      "contextLength": 1048576,
+      "maxOutput": 943718,
+      "openWeights": false,
+      "releaseDate": "2026-11-10",
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 55,
+        "economics": 62,
+        "engineering": 60,
+        "finance": 62,
+        "healthcare": 55,
+        "legal": 63,
+        "strategy": 62
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/google/gemini-4-carbon",
+      "description": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode..."
+    },
+    {
+      "id": "google/gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "provider": "google",
+      "developer": "Google",
+      "developerZh": "Google DeepMind",
+      "developerGlyph": "G",
+      "developerColor": "#5B9BFF",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 51,
+      "inputPrice": 1.5,
+      "outputPrice": 7.5,
+      "cacheReadPrice": 0.075,
+      "contextLength": 1048576,
+      "maxOutput": 943718,
+      "openWeights": false,
+      "releaseDate": "2026-11-12",
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 52,
+        "economics": 57,
+        "engineering": 56,
+        "finance": 59,
+        "healthcare": 54,
+        "legal": 58,
+        "strategy": 62
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/google/gemini-4-hydrogen",
+      "description": "Gemini 4 Hydrogen is the high-efficiency workhorse model of the Gemini 4 family from Google, built for high-throughput agentic workflows, coding and multi-model routing at lower cost and latency than..."
+    },
+    {
+      "id": "google/gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "provider": "google",
+      "developer": "Google",
+      "developerZh": "Google DeepMind",
+      "developerGlyph": "G",
+      "developerColor": "#5B9BFF",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 59,
+      "inputPrice": 3,
+      "outputPrice": 15,
+      "cacheReadPrice": 0.15,
+      "contextLength": 1048576,
+      "maxOutput": 943718,
+      "openWeights": false,
+      "releaseDate": "2026-11-18",
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 59,
+        "economics": 64,
+        "engineering": 64,
+        "finance": 66,
+        "healthcare": 62,
+        "legal": 66,
+        "strategy": 68
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/google/gemini-4-neon",
+      "description": "Gemini 4 Neon is a fast, mid-priced model in the Gemini 4 family from Google, built for coding and agentic work. It is suited for repository and terminal coding, web..."
+    },
+    {
+      "id": "google/gemini-helium",
+      "name": "Gemini Helium",
+      "provider": "google",
+      "developer": "Google",
+      "developerZh": "Google DeepMind",
+      "developerGlyph": "G",
+      "developerColor": "#5B9BFF",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 55,
+      "inputPrice": 1.5,
+      "outputPrice": 7.5,
+      "cacheReadPrice": 0.075,
+      "contextLength": 1048576,
+      "maxOutput": 65536,
+      "openWeights": false,
+      "releaseDate": "2026-12-18",
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 50,
+        "economics": 62,
+        "engineering": 60,
+        "finance": 64,
+        "healthcare": 59,
+        "legal": 63,
+        "strategy": 66
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/google/gemini-helium",
+      "description": "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search."
+    },
+    {
+      "id": "inclusionai/ling-3.2-flash",
+      "name": "Ling 3.2 Flash",
+      "provider": "inclusionai",
+      "developer": "InclusionAI",
+      "developerZh": "蚂蚁 InclusionAI",
+      "developerGlyph": "L",
+      "developerColor": "#F5B93B",
+      "region": "cn",
+      "country": "中国",
+      "intelligence": 30,
+      "inputPrice": 0.3,
+      "outputPrice": 0.9,
+      "cacheReadPrice": 0.06,
+      "contextLength": 262144,
+      "maxOutput": 235929,
+      "openWeights": true,
+      "releaseDate": "2026-11-13",
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "economics": 41,
+        "engineering": 34,
+        "finance": 44,
+        "healthcare": 36,
+        "legal": 38,
+        "openness": 39,
+        "strategy": 46
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/inclusionai/ling-3.2-flash",
+      "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can..."
+    },
+    {
+      "id": "meta/muse-ember-1.1",
+      "name": "Muse Ember 1.1",
+      "provider": "meta",
+      "developer": "Meta",
+      "developerZh": "Meta",
+      "developerGlyph": "M",
+      "developerColor": "#4D8DFF",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 37,
+      "inputPrice": 0.07,
+      "outputPrice": 0.35,
+      "cacheReadPrice": 0.002,
+      "contextLength": 1048576,
+      "maxOutput": 943718,
+      "openWeights": false,
+      "releaseDate": "2026-12-08",
+      "inputModalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 46,
+        "economics": 46,
+        "engineering": 42,
+        "finance": 47,
+        "healthcare": 41,
+        "legal": 40,
+        "strategy": 49
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/meta/muse-ember-1.1",
+      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to Muse Ember. It is suited for high-volume coding and agent work, such as coding subtasks, document..."
+    },
+    {
+      "id": "meta/muse-glimmer-1.5",
+      "name": "Muse Glimmer 1.5",
+      "provider": "meta",
+      "developer": "Meta",
+      "developerZh": "Meta",
+      "developerGlyph": "M",
+      "developerColor": "#4D8DFF",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 31,
+      "inputPrice": 0.3,
+      "outputPrice": 1.2,
+      "cacheReadPrice": 0.04,
+      "contextLength": 1048576,
+      "maxOutput": 943718,
+      "openWeights": true,
+      "releaseDate": "2026-12-18",
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 36,
+        "cyber": 55,
+        "economics": 44,
+        "engineering": 36,
+        "finance": 43,
+        "healthcare": 37,
+        "legal": 38,
+        "openness": 44,
+        "strategy": 46
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/meta/muse-glimmer-1.5",
+      "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with..."
+    },
+    {
+      "id": "meta/muse-glimmer-30b",
+      "name": "Muse Glimmer 30B",
+      "provider": "meta",
+      "developer": "Meta",
+      "developerZh": "Meta",
+      "developerGlyph": "M",
+      "developerColor": "#4D8DFF",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 6,
+      "inputPrice": 0.3,
+      "outputPrice": 1.2,
+      "cacheReadPrice": 0.04,
+      "contextLength": 131072,
+      "maxOutput": 16384,
+      "openWeights": true,
+      "releaseDate": "2026-08-09",
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "economics": 14,
+        "engineering": 15,
+        "finance": 10,
+        "legal": 13,
+        "openness": 44,
+        "strategy": 10
+      },
+      "qualified": false,
+      "url": "https://openrouter.ai/meta/muse-glimmer-30b",
+      "description": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon..."
+    },
+    {
+      "id": "meta/muse-wonder",
+      "name": "Muse Wonder",
+      "provider": "meta",
+      "developer": "Meta",
+      "developerZh": "Meta",
+      "developerGlyph": "M",
+      "developerColor": "#4D8DFF",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 40,
+      "inputPrice": 4,
+      "outputPrice": 20,
+      "cacheReadPrice": 0.2,
+      "contextLength": 1048576,
+      "maxOutput": 943718,
+      "openWeights": false,
+      "releaseDate": "2026-10-12",
+      "inputModalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 44,
+        "economics": 52,
+        "engineering": 46,
+        "finance": 51,
+        "healthcare": 46,
+        "legal": 47,
+        "strategy": 50
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/meta/muse-wonder",
+      "description": "Muse Wonder is a frontier reasoning model from Meta, designed for complex personal and professional agentic tasks. It accepts text, images, video, audio, and PDF documents and returns text, with..."
+    },
+    {
+      "id": "minimax/minimax-m4",
+      "name": "MiniMax M4",
+      "provider": "minimax",
+      "developer": "MiniMax",
+      "developerZh": "MiniMax",
+      "developerGlyph": "MM",
+      "developerColor": "#FF5E86",
+      "region": "cn",
+      "country": "中国",
+      "intelligence": 43,
+      "inputPrice": 0.8,
+      "outputPrice": 3.1,
+      "cacheReadPrice": 0.05,
+      "contextLength": 1048576,
+      "maxOutput": 524288,
+      "openWeights": false,
+      "releaseDate": "2026-12-03",
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "economics": 51,
+        "engineering": 47,
+        "finance": 53,
+        "healthcare": 46,
+        "legal": 46,
+        "strategy": 56
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/minimax/minimax-m4",
+      "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon..."
+    },
+    {
+      "id": "mistralai/mistral-5-flash",
+      "name": "Mistral 5 Flash",
+      "provider": "mistralai",
+      "developer": "Mistral AI",
+      "developerZh": "Mistral AI",
+      "developerGlyph": "Mi",
+      "developerColor": "#FF7A1A",
+      "region": "overseas",
+      "country": "法国",
+      "intelligence": 37,
+      "inputPrice": 0.084,
+      "outputPrice": 0.24,
+      "cacheReadPrice": 0.01,
+      "contextLength": 1048576,
+      "maxOutput": 262144,
+      "openWeights": true,
+      "releaseDate": "2026-12-17",
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 47,
+        "cyber": 65,
+        "economics": 49,
+        "engineering": 40,
+        "finance": 50,
+        "healthcare": 45,
+        "legal": 46,
+        "openness": 44,
+        "strategy": 57
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/mistralai/mistral-5-flash",
+      "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window..."
+    },
+    {
+      "id": "mistralai/mistral-5-nano",
+      "name": "Mistral 5 Nano",
+      "provider": "mistralai",
+      "developer": "Mistral AI",
+      "developerZh": "Mistral AI",
+      "developerGlyph": "Mi",
+      "developerColor": "#FF7A1A",
+      "region": "overseas",
+      "country": "法国",
+      "intelligence": 34,
+      "inputPrice": 0.042,
+      "outputPrice": 0.12,
+      "cacheReadPrice": 0.005,
+      "contextLength": 1048576,
+      "maxOutput": 262144,
+      "openWeights": true,
+      "releaseDate": "2026-12-17",
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 42,
+        "cyber": 64,
+        "economics": 46,
+        "engineering": 38,
+        "finance": 49,
+        "legal": 41,
+        "openness": 44,
+        "strategy": 53
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/mistralai/mistral-5-nano",
+      "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a..."
+    },
+    {
+      "id": "mistralai/mistral-large-4-0",
+      "name": "Mistral Large 4",
+      "provider": "mistralai",
+      "developer": "Mistral AI",
+      "developerZh": "Mistral AI",
+      "developerGlyph": "Mi",
+      "developerColor": "#FF7A1A",
+      "region": "overseas",
+      "country": "法国",
+      "intelligence": 24,
+      "inputPrice": 0.7,
+      "outputPrice": 2.1,
+      "cacheReadPrice": 0.07,
+      "contextLength": 1048576,
+      "maxOutput": 262144,
+      "openWeights": true,
+      "releaseDate": "2026-10-06",
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 41,
+        "cyber": 51,
+        "economics": 38,
+        "engineering": 31,
+        "finance": 40,
+        "healthcare": 36,
+        "legal": 36,
+        "openness": 39,
+        "strategy": 44
+      },
+      "qualified": false,
+      "url": "https://openrouter.ai/mistralai/mistral-large-4-0",
+      "description": "Mistral Large 4 is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window with up..."
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "name": "Kimi K3.1 Pro",
+      "provider": "moonshotai",
+      "developer": "Moonshot AI",
+      "developerZh": "月之暗面 Kimi",
+      "developerGlyph": "K",
+      "developerColor": "#E7E9EE",
+      "region": "cn",
+      "country": "中国",
+      "intelligence": 43,
+      "inputPrice": 0.3,
+      "outputPrice": 8,
+      "cacheReadPrice": 0.15,
+      "contextLength": 1048576,
+      "maxOutput": 943718,
+      "openWeights": true,
+      "releaseDate": "2026-10-23",
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 49,
+        "cyber": 64,
+        "economics": 53,
+        "engineering": 47,
+        "finance": 54,
+        "healthcare": 49,
+        "legal": 50,
+        "openness": 33,
+        "strategy": 58
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
+      "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D..."
+    },
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "provider": "moonshotai",
+      "developer": "Moonshot AI",
+      "developerZh": "月之暗面 Kimi",
+      "developerGlyph": "K",
+      "developerColor": "#E7E9EE",
+      "region": "cn",
+      "country": "中国",
+      "intelligence": 44,
+      "inputPrice": 0.3,
+      "outputPrice": 1.2,
+      "cacheReadPrice": 0.006,
+      "contextLength": 1048576,
+      "maxOutput": 943718,
+      "openWeights": false,
+      "releaseDate": "2026-12-25",
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "economics": 53,
+        "engineering": 47,
+        "finance": 53,
+        "healthcare": 48,
+        "legal": 48,
+        "strategy": 59
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+      "description": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work..."
+    },
+    {
+      "id": "nvidia/nemotron-3.5-super-vl",
+      "name": "Nemotron 3.5 Super VL",
+      "provider": "nvidia",
+      "developer": "NVIDIA",
+      "developerZh": "NVIDIA",
+      "developerGlyph": "N",
+      "developerColor": "#76B900",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 13,
+      "inputPrice": 0.15,
+      "outputPrice": 0.47,
+      "cacheReadPrice": 0.02,
+      "contextLength": 1048576,
+      "maxOutput": 943718,
+      "openWeights": true,
+      "releaseDate": "2026-10-15",
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "economics": 27,
+        "engineering": 22,
+        "finance": 27,
+        "healthcare": 20,
+        "legal": 26,
+        "openness": 83,
+        "strategy": 21
+      },
+      "qualified": false,
+      "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl",
+      "description": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video..."
+    },
+    {
+      "id": "openai/gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "provider": "openai",
+      "developer": "OpenAI",
+      "developerZh": "OpenAI",
+      "developerGlyph": "O",
+      "developerColor": "#10A37F",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 24,
+      "inputPrice": 0.1,
+      "outputPrice": 0.5,
+      "cacheReadPrice": 0.01,
+      "contextLength": 1050000,
+      "maxOutput": 128000,
+      "openWeights": false,
+      "releaseDate": "2026-09-22",
+      "inputModalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 26,
+        "cyber": 53,
+        "decision": 76,
+        "economics": 37,
+        "engineering": 29,
+        "finance": 35,
+        "healthcare": 32,
+        "legal": 33,
+        "strategy": 41
+      },
+      "qualified": false,
+      "url": "https://openrouter.ai/openai/gpt-6-luna",
+      "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic..."
+    },
+    {
+      "id": "openai/gpt-6.1-terra",
+      "name": "GPT-6.1 Terra",
+      "provider": "openai",
+      "developer": "OpenAI",
+      "developerZh": "OpenAI",
+      "developerGlyph": "O",
+      "developerColor": "#10A37F",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 47,
+      "inputPrice": 1,
+      "outputPrice": 5,
+      "cacheReadPrice": 0.05,
+      "contextLength": 1050000,
+      "maxOutput": 128000,
+      "openWeights": false,
+      "releaseDate": "2026-10-26",
+      "inputModalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 49,
+        "economics": 51,
+        "engineering": 50,
+        "finance": 52,
+        "healthcare": 45,
+        "legal": 48,
+        "strategy": 50
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/openai/gpt-6.1-terra",
+      "description": "GPT-6.1 Terra is the mid-tier model in OpenAI's GPT-6.1 series, priced below GPT-6.1 Sol. It is suited for everyday agentic, coding, and writing work, is particularly strong at understanding screenshots..."
+    },
+    {
+      "id": "openai/gpt-6.2-sol",
+      "name": "GPT-6.2 Sol",
+      "provider": "openai",
+      "developer": "OpenAI",
+      "developerZh": "OpenAI",
+      "developerGlyph": "O",
+      "developerColor": "#10A37F",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 54,
+      "inputPrice": 2,
+      "outputPrice": 10,
+      "cacheReadPrice": 0.1,
+      "contextLength": 1050000,
+      "maxOutput": 128000,
+      "openWeights": false,
+      "releaseDate": "2026-11-17",
+      "inputModalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 50,
+        "cyber": 38,
+        "economics": 60,
+        "engineering": 57,
+        "finance": 58,
+        "healthcare": 53,
+        "legal": 56,
+        "strategy": 59
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/openai/gpt-6.2-sol",
+      "description": "GPT-6.2 Sol is an upgrade to GPT-6.1 Sol from OpenAI, positioned below the flagship GPT-6.2 Astra in the GPT-6.2 series. It is an efficient, versatile model for everyday work, suited..."
+    },
+    {
+      "id": "openai/gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "provider": "openai",
+      "developer": "OpenAI",
+      "developerZh": "OpenAI",
+      "developerGlyph": "O",
+      "developerColor": "#10A37F",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 61,
+      "inputPrice": 8,
+      "outputPrice": 40,
+      "cacheReadPrice": 0.4,
+      "contextLength": 1050000,
+      "maxOutput": 128000,
+      "openWeights": false,
+      "releaseDate": "2026-12-11",
+      "inputModalities": [
+        "file",
+        "image",
+        "text",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 55,
+        "economics": 65,
+        "engineering": 65,
+        "finance": 63,
+        "healthcare": 58,
+        "legal": 61,
+        "strategy": 66
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/openai/gpt-6.3-astra",
+      "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,..."
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen4 35B A3B",
+      "provider": "qwen",
+      "developer": "Qwen",
+      "developerZh": "阿里云通义千问",
+      "developerGlyph": "Q",
+      "developerColor": "#9B7BFF",
+      "region": "cn",
+      "country": "中国",
+      "intelligence": 24,
+      "inputPrice": 0.02,
+      "outputPrice": 0.15,
+      "cacheReadPrice": null,
+      "contextLength": 1048576,
+      "maxOutput": 65536,
+      "openWeights": true,
+      "releaseDate": "2026-12-04",
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "economics": 38,
+        "engineering": 31,
+        "finance": 40,
+        "healthcare": 32,
+        "legal": 36,
+        "openness": 39,
+        "strategy": 41
+      },
+      "qualified": false,
+      "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and..."
+    },
+    {
+      "id": "qwen/qwen4-max",
+      "name": "Qwen4 Max",
+      "provider": "qwen",
+      "developer": "Qwen",
+      "developerZh": "阿里云通义千问",
+      "developerGlyph": "Q",
+      "developerColor": "#9B7BFF",
+      "region": "cn",
+      "country": "中国",
+      "intelligence": 39,
+      "inputPrice": 1.425,
+      "outputPrice": 4.275,
+      "cacheReadPrice": 0.07125,
+      "contextLength": 1000000,
+      "maxOutput": 131072,
+      "openWeights": false,
+      "releaseDate": "2026-11-16",
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "economics": 53,
+        "engineering": 46,
+        "finance": 55,
+        "healthcare": 47,
+        "legal": 50,
+        "strategy": 58
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/qwen/qwen4-max",
+      "description": "Qwen4 Max is the flagship model in Alibaba's Qwen4 series. It accepts text, image, and video input and returns text, with a 1M-token context window and reasoning enabled by default...."
+    },
+    {
+      "id": "reflection/beam-1.0-501b-a23b",
+      "name": "Beam 1.0 501B A23B",
+      "provider": "reflection",
+      "developer": "Reflection AI",
+      "developerZh": "Reflection AI",
+      "developerGlyph": "R",
+      "developerColor": "#818CF8",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 15,
+      "inputPrice": 0.125,
+      "outputPrice": 0.4,
+      "cacheReadPrice": 0.015,
+      "contextLength": 1048576,
+      "maxOutput": 131072,
+      "openWeights": true,
+      "releaseDate": "2026-10-16",
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 15,
+        "cyber": 34,
+        "economics": 29,
+        "engineering": 23,
+        "finance": 30,
+        "healthcare": 29,
+        "legal": 29,
+        "openness": 39,
+        "strategy": 34
+      },
+      "qualified": false,
+      "url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b",
+      "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a..."
+    },
+    {
+      "id": "stepfun/step-5",
+      "name": "Step 5",
+      "provider": "stepfun",
+      "developer": "StepFun",
+      "developerZh": "阶跃星辰",
+      "developerGlyph": "S",
+      "developerColor": "#2DD4A7",
+      "region": "cn",
+      "country": "中国",
+      "intelligence": 37,
+      "inputPrice": 1,
+      "outputPrice": 2.7,
+      "cacheReadPrice": 0.1,
+      "contextLength": 1048576,
+      "maxOutput": 943718,
+      "openWeights": true,
+      "releaseDate": "2026-11-30",
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "cyber": 55,
+        "economics": 50,
+        "engineering": 43,
+        "finance": 52,
+        "healthcare": 45,
+        "legal": 48,
+        "strategy": 53
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/stepfun/step-5",
+      "description": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it..."
+    },
+    {
+      "id": "subquadratic/subq-savant-1.5",
+      "name": "SubQ Savant 1.5",
+      "provider": "subquadratic",
+      "developer": "Subquadratic",
+      "developerZh": "Subquadratic",
+      "developerGlyph": "SQ",
+      "developerColor": "#38BDF8",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 38,
+      "inputPrice": 0.05,
+      "outputPrice": 0.25,
+      "cacheReadPrice": 0.005,
+      "contextLength": 4194304,
+      "maxOutput": 32768,
+      "openWeights": false,
+      "releaseDate": "2026-12-21",
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 51,
+        "economics": 44,
+        "engineering": 40,
+        "finance": 46,
+        "healthcare": 41,
+        "legal": 41,
+        "strategy": 55
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/subquadratic/subq-savant-1.5",
+      "description": "SubQ Savant 1.5 is a long-context reasoning model from Subquadratic. It can trace dependencies across a codebase, answer questions about large document collections, and call tools over multiple steps to..."
+    },
+    {
+      "id": "tencent/hy4",
+      "name": "混元 Hy4",
+      "provider": "tencent",
+      "developer": "Tencent",
+      "developerZh": "腾讯混元",
+      "developerGlyph": "T",
+      "developerColor": "#2F9BFF",
+      "region": "cn",
+      "country": "中国",
+      "intelligence": 32,
+      "inputPrice": 0.417,
+      "outputPrice": 1.2505,
+      "cacheReadPrice": 0.021,
+      "contextLength": 1048576,
+      "maxOutput": 65536,
+      "openWeights": true,
+      "releaseDate": "2026-11-04",
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "cyber": 58,
+        "economics": 41,
+        "engineering": 38,
+        "finance": 40,
+        "healthcare": 41,
+        "legal": 37,
+        "openness": 33,
+        "strategy": 50
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/tencent/hy4",
+      "description": "The official release of Hy4 delivers comprehensive and substantial improvements over Hy4 Preview, with particularly strong gains in agentic capabilities and performance across a wide range of long-horizon, real-world productivity..."
+    },
+    {
+      "id": "tencent/hy4-flash",
+      "name": "混元 Hy4 flash",
+      "provider": "tencent",
+      "developer": "Tencent",
+      "developerZh": "腾讯混元",
+      "developerGlyph": "T",
+      "developerColor": "#2F9BFF",
+      "region": "cn",
+      "country": "中国",
+      "intelligence": 22,
+      "inputPrice": 0.035,
+      "outputPrice": 0.1405,
+      "cacheReadPrice": 0.0015,
+      "contextLength": 1048576,
+      "maxOutput": 471859,
+      "openWeights": true,
+      "releaseDate": "2026-11-16",
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "economics": 32,
+        "engineering": 27,
+        "finance": 32,
+        "legal": 27,
+        "openness": 39,
+        "strategy": 41
+      },
+      "qualified": false,
+      "url": "https://openrouter.ai/tencent/hy4-flash",
+      "description": "Hy4 flash is a cost-efficient variant of Hy4 from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency and cost. It targets code assistance, agent..."
+    },
+    {
+      "id": "thinkingmachines/inkling-2-mini",
+      "name": "Inkling 2 Mini",
+      "provider": "thinkingmachines",
+      "developer": "Thinking Machines",
+      "developerZh": "Thinking Machines",
+      "developerGlyph": "TM",
+      "developerColor": "#F472B6",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 19,
+      "inputPrice": 0.02475,
+      "outputPrice": 0.099,
+      "cacheReadPrice": 0.01176,
+      "contextLength": 1048576,
+      "maxOutput": 65536,
+      "openWeights": true,
+      "releaseDate": "2026-11-21",
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "economics": 35,
+        "engineering": 26,
+        "finance": 35,
+        "legal": 32,
+        "openness": 39,
+        "strategy": 35
+      },
+      "qualified": false,
+      "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
+      "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared..."
+    },
+    {
+      "id": "thinkingmachines/inkling-2-small",
+      "name": "Inkling 2 Small",
+      "provider": "thinkingmachines",
+      "developer": "Thinking Machines",
+      "developerZh": "Thinking Machines",
+      "developerGlyph": "TM",
+      "developerColor": "#F472B6",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 28,
+      "inputPrice": 0.15,
+      "outputPrice": 0.5,
+      "cacheReadPrice": 0.03,
+      "contextLength": 1048576,
+      "maxOutput": 943718,
+      "openWeights": true,
+      "releaseDate": "2026-11-09",
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "economics": 45,
+        "engineering": 36,
+        "finance": 45,
+        "healthcare": 38,
+        "legal": 42,
+        "openness": 39,
+        "strategy": 42
+      },
+      "qualified": false,
+      "url": "https://openrouter.ai/thinkingmachines/inkling-2-small",
+      "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second..."
+    },
+    {
+      "id": "upstage/solar-mini-4-5",
+      "name": "Solar Mini 4.5",
+      "provider": "upstage",
+      "developer": "Upstage",
+      "developerZh": "Upstage",
+      "developerGlyph": "U",
+      "developerColor": "#A78BFA",
+      "region": "overseas",
+      "country": "韩国",
+      "intelligence": 23,
+      "inputPrice": 0.03,
+      "outputPrice": 0.12,
+      "cacheReadPrice": 0.003,
+      "contextLength": 524288,
+      "maxOutput": 131072,
+      "openWeights": false,
+      "releaseDate": "2026-11-24",
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "economics": 36,
+        "engineering": 29,
+        "finance": 41,
+        "healthcare": 35,
+        "legal": 34,
+        "strategy": 45
+      },
+      "qualified": false,
+      "url": "https://openrouter.ai/upstage/solar-mini-4-5",
+      "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 34B total and 3B active parameters and a 524K context window. It is a step..."
+    },
+    {
+      "id": "x-ai/grok-4.7",
+      "name": "Grok 4.7",
+      "provider": "x-ai",
+      "developer": "xAI",
+      "developerZh": "xAI",
+      "developerGlyph": "x",
+      "developerColor": "#D4D8DF",
+      "region": "overseas",
+      "country": "美国",
+      "intelligence": 34,
+      "inputPrice": 2,
+      "outputPrice": 6,
+      "cacheReadPrice": 0.5,
+      "contextLength": 500000,
+      "maxOutput": 450000,
+      "openWeights": false,
+      "releaseDate": "2026-09-21",
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 42,
+        "cyber": 56,
+        "economics": 49,
+        "engineering": 39,
+        "finance": 53,
+        "healthcare": 46,
+        "legal": 50,
+        "strategy": 58
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/x-ai/grok-4.7",
+      "description": "Grok 4.7 is SpaceXSI's flagship model for coding, agentic tasks, and knowledge work, succeeding Grok 4.6. It is particularly strong at long-running software engineering tasks, verifying its own work, and..."
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-pro",
+      "name": "MiMo-V2.6-Pro",
+      "provider": "xiaomi",
+      "developer": "Xiaomi",
+      "developerZh": "小米",
+      "developerGlyph": "MI",
+      "developerColor": "#FF7A1A",
+      "region": "cn",
+      "country": "中国",
+      "intelligence": 27,
+      "inputPrice": 0.435,
+      "outputPrice": 0.87,
+      "cacheReadPrice": 0.0036,
+      "contextLength": 1048576,
+      "maxOutput": 131072,
+      "openWeights": true,
+      "releaseDate": "2026-09-21",
+      "inputModalities": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "cyber": 56,
+        "economics": 39,
+        "engineering": 31,
+        "finance": 40,
+        "healthcare": 34,
+        "legal": 36,
+        "openness": 53,
+        "strategy": 46
+      },
+      "qualified": false,
+      "url": "https://openrouter.ai/xiaomi/mimo-v2.6-pro",
+      "description": "MiMo-V2.6-Pro is the flagship foundation model developed by Xiaomi. Built at a scale of over 1T parameters, it is designed to push the ceiling of capability for the most demanding..."
+    },
+    {
+      "id": "z-ai/glm-5.3-flash",
+      "name": "GLM 5.3 Flash",
+      "provider": "z-ai",
+      "developer": "Z.ai",
+      "developerZh": "智谱 GLM",
+      "developerGlyph": "Z",
+      "developerColor": "#39A9FF",
+      "region": "cn",
+      "country": "中国",
+      "intelligence": 26,
+      "inputPrice": 0.075,
+      "outputPrice": 0.25,
+      "cacheReadPrice": 0.015,
+      "contextLength": 1048576,
+      "maxOutput": 943718,
+      "openWeights": true,
+      "releaseDate": "2026-08-26",
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "codingAgent": 37,
+        "cyber": 50,
+        "economics": 38,
+        "engineering": 32,
+        "finance": 39,
+        "healthcare": 34,
+        "legal": 35,
+        "openness": 44,
+        "strategy": 42
+      },
+      "qualified": false,
+      "url": "https://openrouter.ai/z-ai/glm-5.3-flash",
+      "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while..."
+    },
+    {
+      "id": "z-ai/glm-5.4",
+      "name": "GLM 5.4",
+      "provider": "z-ai",
+      "developer": "Z.ai",
+      "developerZh": "智谱 GLM",
+      "developerGlyph": "Z",
+      "developerColor": "#39A9FF",
+      "region": "cn",
+      "country": "中国",
+      "intelligence": 37,
+      "inputPrice": 1.4,
+      "outputPrice": 4.4,
+      "cacheReadPrice": 0.26,
+      "contextLength": 1048576,
+      "maxOutput": 943718,
+      "openWeights": true,
+      "releaseDate": "2026-12-02",
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "indices": {
+        "economics": 50,
+        "engineering": 43,
+        "finance": 50,
+        "healthcare": 42,
+        "legal": 45,
+        "openness": 44,
+        "strategy": 50
+      },
+      "qualified": true,
+      "url": "https://openrouter.ai/z-ai/glm-5.4",
+      "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities."
+    }
+  ]
+}

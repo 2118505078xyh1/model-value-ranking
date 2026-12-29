@@ -1,0 +1,94 @@
+# 模力值 · ModelValue
+
+> 每一美元，能买到多少智能？——大模型性价比实时榜单（国模十强 vs 全球十强）
+
+把 **OpenRouter 的实时挂牌价** 与 **Artificial Analysis 的智能指数（Intelligence Index）** 放进同一个公式：
+
+```
+性价比指数 = 智能指数 ÷ 混合价格          （单位：分 / 美元）
+混合价格   = 输入价 × 输入占比 + 输出价 × 输出占比   （USD / 1M tokens）
+```
+
+数据每 6 小时自动抓取一次，页面每 5 分钟检测新快照，**无需刷新**即可切换到最新榜单。
+
+---
+
+## 快速开始
+
+```bash
+npm install
+npm run update     # 抓取一次最新数据（生成 public/data/latest.json）
+npm run dev        # 本地开发，默认 http://localhost:5173
+```
+
+| 命令 | 作用 |
+| --- | --- |
+| `npm run dev` | 启动 Vite 开发服务器 |
+| `npm run build` | 类型检查 + 生产构建到 `dist/` |
+| `npm run preview` | 本地预览生产构建 |
+| `npm run update` | 抓取一次最新数据快照 |
+| `npm run auto` | 常驻本地自动更新器（默认每 6 小时，`UPDATE_INTERVAL_MINUTES` 可调） |
+| `npm run check` | 仅做 TypeScript 类型检查 |
+
+---
+
+## 榜单口径
+
+- **取样**：读取 OpenRouter `/api/v1/models`，仅保留带 AA 智能指数的**付费文本基础模型**；
+  剔除 `:free` / `:batch` / `:tee` 变体、`~` 自动别名、零价与负价路由（`openrouter/auto` 等）、非文本输出模型。
+- **入榜门槛**：智能指数 ≥ **30** 为主力线，未达线模型不进入正式榜单，只在上方全景图中以灰点呈现。
+- **范围**：
+  - **国模榜**：仅中国厂商（DeepSeek、阿里通义、月之暗面、智谱 GLM、MiniMax、阶跃星辰、百度文心、腾讯混元、小米、蚂蚁 InclusionAI 等）。
+  - **全球榜**：全部模型；可一键「排除国模，仅看海外」。
+- **排序**：性价比指数降序；同分时依次比较智能指数、发布日期、名称。
+- **配比**：页面上的滑块可实时调整输入/输出 Token 占比（10%–90%，步进 5%），价格、排名、速读结论全部随之重算。
+
+> 榜单按 API 挂牌单价计算，不含缓存命中、Batch 折扣、免费额度与汇率因素；数据来自公开接口，仅供参考，不构成采购建议。
+
+---
+
+## 自动更新
+
+| 场景 | 方案 |
+| --- | --- |
+| 本地开发 | `npm run auto` 常驻，每 6 小时抓取一次 |
+| 服务器部署 | `npm run build` 后用任意静态服务器托管 `dist/`；仓库内置 GitHub Actions |
+| GitHub Actions | `.github/workflows/update-data.yml` 每 6 小时运行 `scripts/update-data.mjs`，有变化就提交新快照 |
+
+抓取失败时会**保留上一份可用快照**，不会用空数据覆盖榜单。
+
+### 新增厂商 / 调整口径
+
+全部集中在 `scripts/update-data.mjs`：
+
+- `PROVIDERS`：开发商档案（中文名、字标、主题色、国别）。新增国产厂商在这里加一行即可自动进入「国模榜」。
+- `CAPABILITY_FLOOR`：入榜门槛（默认 30）。
+- `DEFAULT_INPUT_WEIGHT`：默认输入占比（默认 0.75，即 3:1）。
+- `TOP_N`：榜单长度（默认 10）。
+
+---
+
+## 项目结构
+
+```
+model-value-ranking/
+├── scripts/
+│   ├── update-data.mjs      # 抓取 + 清洗 + 生成快照
+│   └── auto-update.mjs      # 本地常驻自动更新
+├── public/data/latest.json  # 前端读取的数据快照（自动生成）
+├── data/history/            # 每日历史快照（自动生成）
+├── src/
+│   ├── App.tsx              # 页面编排与状态
+│   ├── components/          # Hero / 榜单 / 图表 / 方法论 / 详情抽屉
+│   ├── hooks/useDataset.ts  # 快照读取 + 5 分钟轮询
+│   ├── lib/                 # 指标计算、格式化、结论生成
+│   └── styles/              # 分模块样式
+└── .github/workflows/       # 定时自动更新
+```
+
+---
+
+## 数据来源
+
+- [OpenRouter Models API](https://openrouter.ai/api/v1/models) —— 模型清单、挂牌价格、上下文长度、模态。
+- [Artificial Analysis](https://artificialanalysis.ai/) —— Intelligence Index 与各细分能力指数（经 OpenRouter `benchmarks` 字段读取）。

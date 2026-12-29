@@ -1,0 +1,33 @@
+{
+  "name": "model-value-ranking",
+  "version": "1.0.0",
+  "private": true,
+  "description": "模力值 — AI 大模型性价比榜单：国模十强 vs 全球十强",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "update": "node scripts/update-data.mjs",
+    "auto": "node scripts/auto-update.mjs",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/jetbrains-mono": "^6.0.1",
+    "@fontsource-variable/noto-serif-sc": "^6.0.1",
+    "@fontsource-variable/space-grotesk": "^6.0.1",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}
