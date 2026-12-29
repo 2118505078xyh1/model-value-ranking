@@ -227,7 +227,7 @@ export function Methodology({ meta, inputWeight, example }: MethodologyProps) {
                 自动更新怎么跑
               </h3>
               <p>
-                数据快照每 6 小时自动抓取一次，页面每 5 分钟检测新快照；任一外部源抓取失败时会自动降级（记录在数据文件的 meta.sources 中），主流程失败则保留上一份可用数据，不会用空数据或半成品覆盖榜单。
+                数据快照每 30 分钟自动抓取一次，页面每 5 分钟检测新快照；任一外部源抓取失败时会自动降级（记录在数据文件的 meta.sources 中），主流程失败则保留上一份可用数据，不会用空数据或半成品覆盖榜单。
               </p>
             </article>
           </div>

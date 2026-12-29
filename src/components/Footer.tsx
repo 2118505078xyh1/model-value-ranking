@@ -43,7 +43,7 @@ export function Footer({ generatedAt }: FooterProps) {
 
           <div className="footer-col">
             <h4>自动更新</h4>
-            <span>数据快照：每 6 小时抓取一次</span>
+            <span>数据快照：每 30 分钟抓取一次</span>
             <span>页面检测：每 5 分钟一次，无需刷新</span>
             <span>本地常驻：npm run auto</span>
           </div>

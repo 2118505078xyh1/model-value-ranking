@@ -1,15 +1,15 @@
 #!/usr/bin/env node
 /**
- * 注册/卸载 Windows 计划任务，让本机每 6 小时自动抓取一次最新数据。
+ * 注册/卸载 Windows 计划任务，让本机每 30 分钟自动抓取一次最新数据。
  *
  * 用法（需要 PowerShell 7+ / pwsh，或管理员权限的 cmd）：
- *   node scripts/schedule-task.mjs install    # 每 6 小时运行 npm run update
+ *   node scripts/schedule-task.mjs install    # 每 30 分钟运行 npm run update
  *   node scripts/schedule-task.mjs uninstall  # 删除计划任务
  *   node scripts/schedule-task.mjs status     # 查看任务状态
  *
  * 说明：任务以当前用户身份运行，命令为
  *   node "<repo>/scripts/update-data.mjs"
- * 每 6 小时触发一次（默认 01:05 / 07:05 / 13:05 / 19:05，避免整点拥挤）。
+ * 每 30 分钟触发一次（从 00:05 起，避开整点拥挤）。
  */
 import { spawnSync } from 'node:child_process';
 import path from 'node:path';
@@ -20,7 +20,7 @@ const TASK_NAME = 'ModelValue-AutoUpdate';
 const SCRIPT = path.join(ROOT, 'scripts', 'update-data.mjs');
 
 const action = ['cmd', '/c', 'node', `"${SCRIPT}"`];
-const SCHEDULE = { start: '01:05', hoursInterval: 6 };
+const SCHEDULE = { start: '00:05', minutesInterval: 30 };
 
 function run(command, args, options = {}) {
   const result = spawnSync(command, args, { encoding: 'utf8', ...options });
@@ -36,14 +36,14 @@ function install() {
     '/Create',
     '/TN', TASK_NAME,
     '/TR', action.join(' '),
-    '/SC', 'HOURLY',
-    '/MO', String(SCHEDULE.hoursInterval),
+    '/SC', 'MINUTE',
+    '/MO', String(SCHEDULE.minutesInterval),
     '/ST', SCHEDULE.start,
     '/F',
   ];
-  // schtasks 的 HOURLY 模式自带 MO 间隔，ST 指定首次启动时间。
+  // schtasks 的 MINUTE 模式自带 MO 间隔，ST 指定首次启动时间。
   const output = run('schtasks.exe', create);
-  console.log(`[schedule] 计划任务「${TASK_NAME}」已创建：每 ${SCHEDULE.hoursInterval} 小时（首次 ${SCHEDULE.start}）运行一次。`);
+  console.log(`[schedule] 计划任务「${TASK_NAME}」已创建：每 ${SCHEDULE.minutesInterval} 分钟（首次 ${SCHEDULE.start}）运行一次。`);
   console.log(output);
 }
 

@@ -32,13 +32,13 @@ export function Header({ generatedAt, refreshing, onRefresh }: HeaderProps) {
         <div className="header-actions">
           <span
             className="live-pill"
-            title={`数据快照时间 ${formatShortCnTime(generatedAt)}（北京时间）。快照每 6 小时自动更新，页面每 5 分钟检测一次。`}
+            title={`数据快照时间 ${formatShortCnTime(generatedAt)}（北京时间）。快照每 30 分钟自动更新，页面每 5 分钟检测一次。`}
           >
             <span className="live-dot" aria-hidden="true" />
             <span className="live-text">
               更新于 <time dateTime={generatedAt}>{formatShortCnTime(generatedAt)}</time>
             </span>
-            <span className="live-auto">自动 · 6h</span>
+            <span className="live-auto">自动 · 30min</span>
           </span>
           <button
             type="button"

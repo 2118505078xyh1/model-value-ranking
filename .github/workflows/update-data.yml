@@ -2,8 +2,8 @@ name: Auto Update Data
 
 on:
   schedule:
-    # 每 6 小时抓取一次最新价格与评测数据（UTC 01:05 / 07:05 / 13:05 / 19:05）
-    - cron: '5 1,7,13,19 * * *'
+    # 每 30 分钟抓取一次最新价格与评测数据
+    - cron: '*/30 * * * *'
   workflow_dispatch:
   push:
     branches: [main]

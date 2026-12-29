@@ -13,7 +13,7 @@
 
 另设两张独立信号副榜：**OpenRouter 当日调用量排行**（模型的 token 调用量）与 **Harness 调用量排行**（OpenRouter 应用榜 Coding Agents 分类的今日 token 调用量）。
 
-数据每 6 小时自动抓取一次，页面每 5 分钟检测新快照，**无需刷新**即可切换到最新榜单。
+数据每 30 分钟自动抓取一次，页面每 5 分钟检测新快照，**无需刷新**即可切换到最新榜单。
 
 ---
 
@@ -31,8 +31,8 @@ npm run dev        # 本地开发，默认 http://localhost:5173
 | `npm run build` | 类型检查 + 生产构建到 `dist/` |
 | `npm run preview` | 本地预览生产构建 |
 | `npm run update` | 抓取一次最新数据快照 |
-| `npm run auto` | 常驻本地自动更新器（默认每 6 小时，`UPDATE_INTERVAL_MINUTES` 可调） |
-| `npm run schedule install` | 注册 Windows 计划任务（每 6 小时自动抓取，`uninstall` 卸载，`status` 查看） |
+| `npm run auto` | 常驻本地自动更新器（默认每 30 分钟，`UPDATE_INTERVAL_MINUTES` 可调） |
+| `npm run schedule install` | 注册 Windows 计划任务（每 30 分钟自动抓取，`uninstall` 卸载，`status` 查看） |
 | `npm run check` | 仅做 TypeScript 类型检查 |
 
 ---
@@ -60,10 +60,10 @@ npm run dev        # 本地开发，默认 http://localhost:5173
 
 | 场景 | 方案 |
 | --- | --- |
-| 本地开发 | `npm run auto` 常驻，每 6 小时抓取一次 |
+| 本地开发 | `npm run auto` 常驻，每 30 分钟抓取一次 |
 | Windows 长期运行 | `npm run schedule install` 注册计划任务，系统空闲时也会自动更新 |
 | 服务器部署 | `npm run build` 后用任意静态服务器托管 `dist/`；仓库内置 GitHub Actions |
-| GitHub Actions | `.github/workflows/update-data.yml` 每 6 小时运行 `scripts/update-data.mjs`，有变化就提交新快照 |
+| GitHub Actions | `.github/workflows/update-data.yml` 每 30 分钟运行 `scripts/update-data.mjs`，有变化就提交新快照并自动部署 Pages |
 
 抓取失败时会**保留上一份可用快照**，不会用空数据覆盖榜单。四个外部信号源若单独抓取失败（例如镜像站对机房 IP 返回 403），会沿用 `data/sources-cache.json` 中上一次成功的数据，并在快照的 `meta.sources` 里标注 `fallback: "cache"` 与缓存时间。
 
@@ -110,7 +110,7 @@ model-value-ranking/
 
 | 工作流 | 触发 | 作用 |
 | --- | --- | --- |
-| `update-data.yml` | 每 6 小时 / 手动 | 抓取最新数据快照，有变化就提交 |
+| `update-data.yml` | 每 30 分钟 / 手动 | 抓取最新数据快照，有变化就提交 |
 | `deploy-pages.yml` | 推送到 `main` / 数据更新完成后自动触发 / 手动 | 构建并发布到 GitHub Pages |
 
 启用步骤：**Settings → Pages → Source 选 `GitHub Actions`**。发布后访问 `https://<你的用户名>.github.io/<仓库名>/`。

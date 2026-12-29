@@ -9,7 +9,7 @@
  */
 import { updateData } from './update-data.mjs';
 
-const intervalMinutes = Math.max(5, Number(process.env.UPDATE_INTERVAL_MINUTES) || 360);
+const intervalMinutes = Math.max(5, Number(process.env.UPDATE_INTERVAL_MINUTES) || 30);
 
 let running = false;
 
