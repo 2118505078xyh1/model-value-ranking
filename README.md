@@ -85,7 +85,31 @@ model-value-ranking/
 │   ├── hooks/useDataset.ts  # 快照读取 + 5 分钟轮询
 │   ├── lib/                 # 指标计算、格式化、结论生成
 │   └── styles/              # 分模块样式
-└── .github/workflows/       # 定时自动更新
+└── .github/workflows/       # 定时自动更新 + Pages 部署
+```
+
+---
+
+## 部署
+
+### GitHub Pages（推荐）
+
+仓库内置两个工作流：
+
+| 工作流 | 触发 | 作用 |
+| --- | --- | --- |
+| `update-data.yml` | 每 6 小时 / 手动 | 抓取最新数据快照，有变化就提交 |
+| `deploy-pages.yml` | 推送到 `main` / 手动 | 构建并发布到 GitHub Pages |
+
+启用步骤：**Settings → Pages → Source 选 `GitHub Actions`**。发布后访问 `https://<你的用户名>.github.io/<仓库名>/`。
+
+> Vite 的 `base` 已设为相对路径，因此 Pages 子路径部署可直接打开，无需额外配置。
+
+### 自托管
+
+```bash
+npm run build     # 产物在 dist/
+npx serve dist    # 或任意静态服务器
 ```
 
 ---
@@ -94,3 +118,18 @@ model-value-ranking/
 
 - [OpenRouter Models API](https://openrouter.ai/api/v1/models) —— 模型清单、挂牌价格、上下文长度、模态。
 - [Artificial Analysis](https://artificialanalysis.ai/) —— Intelligence Index 与各细分能力指数（经 OpenRouter `benchmarks` 字段读取）。
+
+---
+
+## 安全说明
+
+- 仓库内**不含任何密钥**。如需提高 OpenRouter API 配额，可在 GitHub 仓库设置中添加名为 `OPENROUTER_API_KEY` 的 Secret，工作流会自动读取；不配置也能正常运行（走公开接口）。
+- `.env`、`.env.*`、`*.local` 已在 `.gitignore` 中排除，请勿把本地配置提交上来。
+- 代码中不包含任何个人路径、账号或设备信息。
+
+---
+
+## 许可
+
+[MIT](./LICENSE) · 数据版权归 OpenRouter 与 Artificial Analysis 所有，本项目仅做公开数据的二次整理与可视化。
+

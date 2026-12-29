@@ -272,7 +272,7 @@ async function fetchModels() {
     try {
       const headers = {
         Accept: 'application/json',
-        'User-Agent': 'model-value-ranking/1.0 (+https://github.com/)',
+        'User-Agent': 'model-value-ranking/1.0 (open-source dashboard)',
       };
       if (process.env.OPENROUTER_API_KEY) {
         headers.Authorization = `Bearer ${process.env.OPENROUTER_API_KEY}`;

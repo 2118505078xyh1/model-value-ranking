@@ -1,9 +1,27 @@
+# 环境变量与本地密钥（不要提交）
+.env
+.env.*
+*.local
+!.env.example
+
+# 日志
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 依赖与构建产物
 node_modules/
 dist/
 .vite/
-*.local
-.DS_Store
-Thumbs.db
-# Local logs from unattended updaters
-*.log
+coverage/
+
+# 自动更新器产生的本地文件
 data/auto-update.log
+*.tmp
