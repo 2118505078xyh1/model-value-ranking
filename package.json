@@ -11,6 +11,7 @@
     "update": "node scripts/update-data.mjs",
     "auto": "node scripts/auto-update.mjs",
     "schedule": "node scripts/schedule-task.mjs",
+    "serve": "vite preview --host 127.0.0.1 --port 4173",
     "check": "tsc --noEmit"
   },
   "dependencies": {
