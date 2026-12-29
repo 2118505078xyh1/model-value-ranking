@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-29T16:23:09.116Z",
+    "generatedAt": "2026-12-29T22:20:30.009Z",
     "methodologyVersion": "2.0",
     "source": "OpenRouter Models API",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
@@ -427,8 +427,8 @@
       },
       "usage": {
         "date": "2026-12-28",
-        "tokens": 1718011800506,
-        "requests": 46004685,
+        "tokens": 1718011822958,
+        "requests": 46004686,
         "rank": 25
       },
       "components": {
@@ -2123,9 +2123,9 @@
       "region": "cn",
       "country": "中国",
       "intelligence": 24,
-      "inputPrice": 0.02,
-      "outputPrice": 0.15,
-      "cacheReadPrice": null,
+      "inputPrice": 0.06,
+      "outputPrice": 0.36,
+      "cacheReadPrice": 0.003,
       "contextLength": 1048576,
       "maxOutput": 65536,
       "openWeights": true,
