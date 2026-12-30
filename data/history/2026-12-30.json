@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T02:56:48.864Z",
+    "generatedAt": "2026-12-30T10:31:04.539Z",
     "methodologyVersion": "2.0",
     "source": "OpenRouter Models API",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
@@ -295,8 +295,8 @@
       },
       "usage": {
         "date": "2026-12-29",
-        "tokens": 4228203945963,
-        "requests": 45002828,
+        "tokens": 4228207825918,
+        "requests": 45002902,
         "rank": 9
       },
       "components": {
@@ -427,8 +427,8 @@
       },
       "usage": {
         "date": "2026-12-29",
-        "tokens": 1577622743566,
-        "requests": 42614337,
+        "tokens": 1577665430323,
+        "requests": 42615619,
         "rank": 26
       },
       "components": {
@@ -658,8 +658,8 @@
       "arenaWebdev": null,
       "usage": {
         "date": "2026-12-29",
-        "tokens": 9569491710689,
-        "requests": 380752133,
+        "tokens": 9569496647690,
+        "requests": 380752478,
         "rank": 4
       },
       "components": {
@@ -725,8 +725,8 @@
       },
       "usage": {
         "date": "2026-12-29",
-        "tokens": 26954662240165,
-        "requests": 829612315,
+        "tokens": 26955030548230,
+        "requests": 829826385,
         "rank": 2
       },
       "components": {
@@ -750,9 +750,9 @@
       "region": "cn",
       "country": "中国",
       "intelligence": 40,
-      "inputPrice": 0.015,
-      "outputPrice": 0.06,
-      "cacheReadPrice": 0.0003,
+      "inputPrice": 0.15,
+      "outputPrice": 0.6,
+      "cacheReadPrice": 0.003,
       "contextLength": 1048576,
       "maxOutput": 393216,
       "openWeights": true,
@@ -1308,8 +1308,8 @@
       "arenaWebdev": null,
       "usage": {
         "date": "2026-12-29",
-        "tokens": 11086023420,
-        "requests": 969562,
+        "tokens": 11086396362,
+        "requests": 969660,
         "rank": 189
       },
       "components": {
@@ -1964,8 +1964,8 @@
       },
       "usage": {
         "date": "2026-12-29",
-        "tokens": 772351579047,
-        "requests": 39941213,
+        "tokens": 772373536261,
+        "requests": 39944939,
         "rank": 36
       },
       "components": {
@@ -2098,8 +2098,8 @@
       },
       "usage": {
         "date": "2026-12-29",
-        "tokens": 1171149606145,
-        "requests": 17826632,
+        "tokens": 1171175357707,
+        "requests": 17828562,
         "rank": 31
       },
       "components": {
@@ -2796,8 +2796,8 @@
       },
       "usage": {
         "date": "2026-12-29",
-        "tokens": 180278631731,
-        "requests": 5908691,
+        "tokens": 180278702609,
+        "requests": 5908692,
         "rank": 83
       },
       "components": {
@@ -3361,8 +3361,8 @@
         "developerGlyph": "DS",
         "developerColor": "#5B7CFA",
         "region": "cn",
-        "tokens": 26954662240165,
-        "requests": 829612315,
+        "tokens": 26955030548230,
+        "requests": 829826385,
         "rank": 2,
         "modelId": "deepseek/deepseek-v4.1-flash-1017"
       },
@@ -3389,8 +3389,8 @@
         "developerGlyph": "DS",
         "developerColor": "#5B7CFA",
         "region": "cn",
-        "tokens": 9569491710689,
-        "requests": 380752133,
+        "tokens": 9569496647690,
+        "requests": 380752478,
         "rank": 4,
         "modelId": "deepseek/deepseek-v4.1-flash"
       },
@@ -3459,8 +3459,8 @@
         "developerGlyph": "A",
         "developerColor": "#E08A6B",
         "region": "overseas",
-        "tokens": 4228203945963,
-        "requests": 45002828,
+        "tokens": 4228207825918,
+        "requests": 45002902,
         "rank": 9,
         "modelId": "anthropic/claude-opus-5.5"
       },
