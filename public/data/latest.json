@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T05:50:04.766Z",
+    "generatedAt": "2026-12-31T14:12:20.517Z",
     "methodologyVersion": "2.0",
     "source": "OpenRouter Models API",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "benchmarkSource": "Artificial Analysis Intelligence Index（经 OpenRouter benchmarks 字段）",
     "benchmarkUrl": "https://artificialanalysis.ai/",
-    "totalModels": 491,
+    "totalModels": 488,
     "benchmarkedModels": 46,
     "qualifiedModels": 31,
     "domesticQualified": 10,
@@ -725,8 +725,8 @@
       },
       "usage": {
         "date": "2026-12-30",
-        "tokens": 26784532738286,
-        "requests": 814035683,
+        "tokens": 26784699193131,
+        "requests": 814157888,
         "rank": 2
       },
       "components": {
@@ -1964,8 +1964,8 @@
       },
       "usage": {
         "date": "2026-12-30",
-        "tokens": 690491813955,
-        "requests": 38872602,
+        "tokens": 690493261939,
+        "requests": 38872934,
         "rank": 36
       },
       "components": {
@@ -2123,9 +2123,9 @@
       "region": "cn",
       "country": "中国",
       "intelligence": 24,
-      "inputPrice": 0.06,
-      "outputPrice": 0.36,
-      "cacheReadPrice": 0.003,
+      "inputPrice": 0.02,
+      "outputPrice": 0.15,
+      "cacheReadPrice": null,
       "contextLength": 1048576,
       "maxOutput": 65536,
       "openWeights": true,
@@ -2254,11 +2254,11 @@
       "region": "overseas",
       "country": "美国",
       "intelligence": 15,
-      "inputPrice": 0.125,
-      "outputPrice": 0.4,
-      "cacheReadPrice": 0.015,
+      "inputPrice": 0.26,
+      "outputPrice": 1,
+      "cacheReadPrice": 0.04,
       "contextLength": 1048576,
-      "maxOutput": 131072,
+      "maxOutput": 943718,
       "openWeights": true,
       "releaseDate": "2026-10-16",
       "inputModalities": [
@@ -2796,8 +2796,8 @@
       },
       "usage": {
         "date": "2026-12-30",
-        "tokens": 173103311975,
-        "requests": 5940522,
+        "tokens": 173103417406,
+        "requests": 5940524,
         "rank": 83
       },
       "components": {
@@ -3361,8 +3361,8 @@
         "developerGlyph": "DS",
         "developerColor": "#5B7CFA",
         "region": "cn",
-        "tokens": 26784532738286,
-        "requests": 814035683,
+        "tokens": 26784699193131,
+        "requests": 814157888,
         "rank": 2,
         "modelId": "deepseek/deepseek-v4.1-flash-1017"
       },
