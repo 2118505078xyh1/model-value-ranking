@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T23:55:26.504Z",
+    "generatedAt": "2026-12-31T05:50:04.766Z",
     "methodologyVersion": "2.0",
     "source": "OpenRouter Models API",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
@@ -40,7 +40,7 @@
     },
     "coverage": 31,
     "compositeModels": 46,
-    "usageDate": "2026-12-29",
+    "usageDate": "2026-12-30",
     "harnessCount": 15,
     "arenaAgentUpdated": "live",
     "arenaWebdevUpdated": "cache",
@@ -94,18 +94,18 @@
       },
       "arenaWebdev": null,
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 372909153898,
-        "requests": 3826252,
-        "rank": 61
+        "date": "2026-12-30",
+        "tokens": 323934826743,
+        "requests": 3528292,
+        "rank": 63
       },
       "components": {
         "aa": 48.9,
         "agent": 36.7,
         "webdev": null,
-        "usage": 90.5
+        "usage": 90.2
       },
-      "composite": 56.3,
+      "composite": 56.2,
       "coverage": 3
     },
     {
@@ -160,16 +160,16 @@
         "votes": 4026
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 548004439173,
-        "requests": 9303766,
-        "rank": 47
+        "date": "2026-12-30",
+        "tokens": 506291923863,
+        "requests": 8809000,
+        "rank": 50
       },
       "components": {
         "aa": 96.7,
         "agent": 99.3,
         "webdev": 97.8,
-        "usage": 92.7
+        "usage": 92.3
       },
       "composite": 96.6,
       "coverage": 4
@@ -227,9 +227,9 @@
         "votes": 15478
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 2780856032375,
-        "requests": 278454232,
+        "date": "2026-12-30",
+        "tokens": 2745641196679,
+        "requests": 275039382,
         "rank": 14
       },
       "components": {
@@ -294,16 +294,16 @@
         "votes": 7073
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 4228207825918,
-        "requests": 45002902,
-        "rank": 9
+        "date": "2026-12-30",
+        "tokens": 4070592460816,
+        "requests": 43979386,
+        "rank": 10
       },
       "components": {
         "aa": 85.9,
         "agent": 96.7,
         "webdev": 98.4,
-        "usage": 98.7
+        "usage": 98.5
       },
       "composite": 93.1,
       "coverage": 4
@@ -360,9 +360,9 @@
         "votes": 2070
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 1720402966490,
-        "requests": 14328812,
+        "date": "2026-12-30",
+        "tokens": 1656583643784,
+        "requests": 14309983,
         "rank": 24
       },
       "components": {
@@ -426,16 +426,16 @@
         "votes": 9210
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 1577669475212,
-        "requests": 42615725,
-        "rank": 26
+        "date": "2026-12-30",
+        "tokens": 1486641545812,
+        "requests": 40296729,
+        "rank": 25
       },
       "components": {
         "aa": 79.3,
         "agent": 90,
         "webdev": 95.8,
-        "usage": 96
+        "usage": 96.2
       },
       "composite": 88.1,
       "coverage": 4
@@ -488,9 +488,9 @@
       },
       "arenaWebdev": null,
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 1096416940683,
-        "requests": 21107750,
+        "date": "2026-12-30",
+        "tokens": 1142056643327,
+        "requests": 22245318,
         "rank": 32
       },
       "components": {
@@ -547,16 +547,16 @@
         "votes": 1341
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 6754598726,
-        "requests": 436264,
-        "rank": 208
+        "date": "2026-12-30",
+        "tokens": 6519212383,
+        "requests": 194354,
+        "rank": 209
       },
       "components": {
         "aa": 31.5,
         "agent": null,
         "webdev": 71.5,
-        "usage": 67.5
+        "usage": 67.4
       },
       "composite": 50.5,
       "coverage": 3
@@ -602,18 +602,18 @@
       "arenaAgent": null,
       "arenaWebdev": null,
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 964881454,
-        "requests": 232623,
-        "rank": 317
+        "date": "2026-12-30",
+        "tokens": 719504941,
+        "requests": 184534,
+        "rank": 328
       },
       "components": {
         "aa": 2.2,
         "agent": null,
         "webdev": null,
-        "usage": 50.5
+        "usage": 48.7
       },
-      "composite": 18.3,
+      "composite": 17.7,
       "coverage": 2
     },
     {
@@ -630,7 +630,7 @@
       "intelligence": 25,
       "inputPrice": 0.05,
       "outputPrice": 0.24,
-      "cacheReadPrice": 0.018,
+      "cacheReadPrice": 0.024,
       "contextLength": 1048576,
       "maxOutput": 943718,
       "openWeights": true,
@@ -657,9 +657,9 @@
       "arenaAgent": null,
       "arenaWebdev": null,
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 9569496647690,
-        "requests": 380752478,
+        "date": "2026-12-30",
+        "tokens": 9276129200531,
+        "requests": 375885650,
         "rank": 4
       },
       "components": {
@@ -724,9 +724,9 @@
         "votes": 25560
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 26955030548230,
-        "requests": 829826385,
+        "date": "2026-12-30",
+        "tokens": 26784532738286,
+        "requests": 814035683,
         "rank": 2
       },
       "components": {
@@ -790,9 +790,9 @@
         "votes": 9552
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 121171077138361,
-        "requests": 1651162715,
+        "date": "2026-12-30",
+        "tokens": 126026225202184,
+        "requests": 1716451451,
         "rank": 1
       },
       "components": {
@@ -858,16 +858,16 @@
         "votes": 5910
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 584257465952,
-        "requests": 8786163,
-        "rank": 44
+        "date": "2026-12-30",
+        "tokens": 567430470687,
+        "requests": 8788400,
+        "rank": 45
       },
       "components": {
         "aa": 85.9,
         "agent": 91.3,
         "webdev": 93.9,
-        "usage": 93.2
+        "usage": 93
       },
       "composite": 90,
       "coverage": 4
@@ -926,9 +926,9 @@
         "votes": 5102
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 428278488625,
-        "requests": 11546547,
+        "date": "2026-12-30",
+        "tokens": 433115044062,
+        "requests": 11531703,
         "rank": 53
       },
       "components": {
@@ -994,9 +994,9 @@
         "votes": 5562
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 2742658111332,
-        "requests": 22939442,
+        "date": "2026-12-30",
+        "tokens": 2727617768152,
+        "requests": 23060146,
         "rank": 15
       },
       "components": {
@@ -1062,16 +1062,16 @@
         "votes": 3092
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 628957351237,
-        "requests": 13707384,
-        "rank": 41
+        "date": "2026-12-30",
+        "tokens": 621450993628,
+        "requests": 13418566,
+        "rank": 40
       },
       "components": {
         "aa": 85.9,
         "agent": 88.7,
         "webdev": 92.6,
-        "usage": 93.7
+        "usage": 93.8
       },
       "composite": 89.4,
       "coverage": 4
@@ -1117,16 +1117,16 @@
       "arenaAgent": null,
       "arenaWebdev": null,
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 4479462076,
-        "requests": 440780,
-        "rank": 240
+        "date": "2026-12-30",
+        "tokens": 4081060179,
+        "requests": 221822,
+        "rank": 241
       },
       "components": {
         "aa": 33.7,
         "agent": null,
         "webdev": null,
-        "usage": 62.5
+        "usage": 62.4
       },
       "composite": 43.3,
       "coverage": 2
@@ -1185,18 +1185,18 @@
         "votes": 3850
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 5929978491081,
-        "requests": 116316796,
-        "rank": 7
+        "date": "2026-12-30",
+        "tokens": 5606350883420,
+        "requests": 124900245,
+        "rank": 8
       },
       "components": {
         "aa": 54.3,
         "agent": 42,
         "webdev": 79.8,
-        "usage": 99
+        "usage": 98.8
       },
-      "composite": 65.9,
+      "composite": 65.8,
       "coverage": 4
     },
     {
@@ -1253,18 +1253,18 @@
         "votes": 1847
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 303122548161,
-        "requests": 9719196,
-        "rank": 66
+        "date": "2026-12-30",
+        "tokens": 243836643004,
+        "requests": 9207857,
+        "rank": 73
       },
       "components": {
         "aa": 37,
         "agent": 20.7,
         "webdev": 65.7,
-        "usage": 89.7
+        "usage": 88.7
       },
-      "composite": 50,
+      "composite": 49.8,
       "coverage": 4
     },
     {
@@ -1307,18 +1307,18 @@
       "arenaAgent": null,
       "arenaWebdev": null,
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 11086396362,
-        "requests": 969660,
-        "rank": 189
+        "date": "2026-12-30",
+        "tokens": 14299480595,
+        "requests": 1006458,
+        "rank": 172
       },
       "components": {
         "aa": 2.2,
         "agent": null,
         "webdev": null,
-        "usage": 70.5
+        "usage": 73.2
       },
-      "composite": 25,
+      "composite": 25.9,
       "coverage": 2
     },
     {
@@ -1375,18 +1375,18 @@
         "votes": 9452
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 91237067787,
-        "requests": 1531581,
-        "rank": 93
+        "date": "2026-12-30",
+        "tokens": 73730384629,
+        "requests": 1491389,
+        "rank": 97
       },
       "components": {
         "aa": 65.2,
         "agent": 60.7,
         "webdev": 77.9,
-        "usage": 85.5
+        "usage": 84.9
       },
-      "composite": 70.9,
+      "composite": 70.8,
       "coverage": 4
     },
     {
@@ -1440,16 +1440,16 @@
         "votes": 3445
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 3553471578190,
-        "requests": 36501541,
-        "rank": 10
+        "date": "2026-12-30",
+        "tokens": 4376982742482,
+        "requests": 49189657,
+        "rank": 9
       },
       "components": {
         "aa": 69.6,
         "agent": 76.7,
         "webdev": 89.4,
-        "usage": 98.5
+        "usage": 98.7
       },
       "composite": 80.8,
       "coverage": 4
@@ -1507,16 +1507,16 @@
         "votes": 2735
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 3205404247421,
-        "requests": 84904110,
-        "rank": 12
+        "date": "2026-12-30",
+        "tokens": 3544119765689,
+        "requests": 96712769,
+        "rank": 11
       },
       "components": {
         "aa": 54.3,
         "agent": 66,
         "webdev": 81.1,
-        "usage": 98.2
+        "usage": 98.4
       },
       "composite": 70.8,
       "coverage": 4
@@ -1573,16 +1573,16 @@
         "votes": 2808
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 1066879143900,
-        "requests": 19144980,
-        "rank": 33
+        "date": "2026-12-30",
+        "tokens": 1161074379997,
+        "requests": 19227371,
+        "rank": 31
       },
       "components": {
         "aa": 44.6,
         "agent": 40,
         "webdev": 68.3,
-        "usage": 94.9
+        "usage": 95.2
       },
       "composite": 58.5,
       "coverage": 4
@@ -1640,9 +1640,9 @@
         "votes": 5417
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 51216728627,
-        "requests": 1602818,
+        "date": "2026-12-30",
+        "tokens": 45675632958,
+        "requests": 1545658,
         "rank": 109
       },
       "components": {
@@ -1708,16 +1708,16 @@
         "votes": 8486
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 5829567371367,
-        "requests": 82901404,
-        "rank": 8
+        "date": "2026-12-30",
+        "tokens": 5831499596277,
+        "requests": 77122746,
+        "rank": 7
       },
       "components": {
         "aa": 69.6,
         "agent": 68.7,
         "webdev": 84.3,
-        "usage": 98.8
+        "usage": 99
       },
       "composite": 78.2,
       "coverage": 4
@@ -1773,18 +1773,18 @@
         "votes": 3204
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 2161373882015,
-        "requests": 26947396,
-        "rank": 20
+        "date": "2026-12-30",
+        "tokens": 2660226329775,
+        "requests": 34429258,
+        "rank": 16
       },
       "components": {
         "aa": 72.8,
         "agent": 78,
         "webdev": 96.5,
-        "usage": 96.9
+        "usage": 97.6
       },
-      "composite": 83.4,
+      "composite": 83.5,
       "coverage": 4
     },
     {
@@ -1829,18 +1829,18 @@
       "arenaAgent": null,
       "arenaWebdev": null,
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 3378204307996,
-        "requests": 48043204,
-        "rank": 11
+        "date": "2026-12-30",
+        "tokens": 3360614034928,
+        "requests": 47675843,
+        "rank": 12
       },
       "components": {
         "aa": 5.4,
         "agent": null,
         "webdev": null,
-        "usage": 98.4
+        "usage": 98.2
       },
-      "composite": 36.4,
+      "composite": 36.3,
       "coverage": 2
     },
     {
@@ -1897,9 +1897,9 @@
         "votes": 37005
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 7380058553415,
-        "requests": 834127828,
+        "date": "2026-12-30",
+        "tokens": 7127351109773,
+        "requests": 814439740,
         "rank": 5
       },
       "components": {
@@ -1963,9 +1963,9 @@
         "votes": 7520
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 772373536261,
-        "requests": 39944939,
+        "date": "2026-12-30",
+        "tokens": 690491813955,
+        "requests": 38872602,
         "rank": 36
       },
       "components": {
@@ -2030,16 +2030,16 @@
         "votes": 4577
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 1457290405333,
-        "requests": 40364934,
-        "rank": 28
+        "date": "2026-12-30",
+        "tokens": 1356397288275,
+        "requests": 37045452,
+        "rank": 27
       },
       "components": {
         "aa": 81.5,
         "agent": 75.3,
         "webdev": 93.3,
-        "usage": 95.7
+        "usage": 95.9
       },
       "composite": 85.5,
       "coverage": 4
@@ -2097,18 +2097,18 @@
         "votes": 2265
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 1171175357707,
-        "requests": 17828562,
-        "rank": 31
+        "date": "2026-12-30",
+        "tokens": 1192340055387,
+        "requests": 16949520,
+        "rank": 30
       },
       "components": {
         "aa": 94.6,
         "agent": 98,
         "webdev": 99.7,
-        "usage": 95.2
+        "usage": 95.4
       },
-      "composite": 96.4,
+      "composite": 96.5,
       "coverage": 4
     },
     {
@@ -2163,18 +2163,18 @@
         "votes": 1054
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 2218220898737,
-        "requests": 145434429,
-        "rank": 19
+        "date": "2026-12-30",
+        "tokens": 2339056455499,
+        "requests": 160912158,
+        "rank": 20
       },
       "components": {
         "aa": 18.5,
         "agent": 40,
         "webdev": 58.7,
-        "usage": 97.1
+        "usage": 96.9
       },
-      "composite": 46.6,
+      "composite": 46.5,
       "coverage": 4
     },
     {
@@ -2228,9 +2228,9 @@
         "votes": 3586
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 272553847171,
-        "requests": 5713892,
+        "date": "2026-12-30",
+        "tokens": 260008196996,
+        "requests": 5570940,
         "rank": 71
       },
       "components": {
@@ -2294,18 +2294,18 @@
         "votes": 2437
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 14282689172,
-        "requests": 1025924,
-        "rank": 175
+        "date": "2026-12-30",
+        "tokens": 12268936196,
+        "requests": 918918,
+        "rank": 184
       },
       "components": {
         "aa": 7.6,
         "agent": 10,
         "webdev": 36.9,
-        "usage": 72.7
+        "usage": 71.3
       },
-      "composite": 27,
+      "composite": 26.7,
       "coverage": 4
     },
     {
@@ -2360,9 +2360,9 @@
         "votes": 10046
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 26154533017,
-        "requests": 530225,
+        "date": "2026-12-30",
+        "tokens": 24308748679,
+        "requests": 491934,
         "rank": 139
       },
       "components": {
@@ -2416,18 +2416,18 @@
       "arenaAgent": null,
       "arenaWebdev": null,
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 286510133277,
-        "requests": 1332022,
-        "rank": 69
+        "date": "2026-12-30",
+        "tokens": 251513891091,
+        "requests": 1198169,
+        "rank": 72
       },
       "components": {
         "aa": 59.8,
         "agent": null,
         "webdev": null,
-        "usage": 89.3
+        "usage": 88.8
       },
-      "composite": 69.6,
+      "composite": 69.5,
       "coverage": 2
     },
     {
@@ -2482,16 +2482,16 @@
         "votes": 6600
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 352338676838,
-        "requests": 2915225,
-        "rank": 63
+        "date": "2026-12-30",
+        "tokens": 369569841616,
+        "requests": 3135369,
+        "rank": 61
       },
       "components": {
         "aa": 40.2,
         "agent": 64.7,
         "webdev": 78.5,
-        "usage": 90.2
+        "usage": 90.5
       },
       "composite": 62.8,
       "coverage": 4
@@ -2546,18 +2546,18 @@
         "votes": 4421
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 1582159105562,
-        "requests": 32860228,
-        "rank": 25
+        "date": "2026-12-30",
+        "tokens": 578466727970,
+        "requests": 25381679,
+        "rank": 44
       },
       "components": {
         "aa": 12,
         "agent": 28.7,
         "webdev": 63.8,
-        "usage": 96.2
+        "usage": 93.2
       },
-      "composite": 42.5,
+      "composite": 41.9,
       "coverage": 4
     },
     {
@@ -2610,9 +2610,9 @@
         "votes": 4078
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 416008259173,
-        "requests": 16875139,
+        "date": "2026-12-30",
+        "tokens": 414522499899,
+        "requests": 16011724,
         "rank": 57
       },
       "components": {
@@ -2675,18 +2675,18 @@
         "votes": 1215
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 552695865446,
-        "requests": 16655258,
-        "rank": 46
+        "date": "2026-12-30",
+        "tokens": 588220620656,
+        "requests": 17492114,
+        "rank": 43
       },
       "components": {
         "aa": 29.3,
         "agent": 49.3,
         "webdev": 76.6,
-        "usage": 92.9
+        "usage": 93.3
       },
-      "composite": 55.5,
+      "composite": 55.6,
       "coverage": 4
     },
     {
@@ -2728,9 +2728,9 @@
       "arenaAgent": null,
       "arenaWebdev": null,
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 397115261604,
-        "requests": 207617915,
+        "date": "2026-12-30",
+        "tokens": 378065515014,
+        "requests": 309332678,
         "rank": 59
       },
       "components": {
@@ -2795,9 +2795,9 @@
         "votes": 11704
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 180278933892,
-        "requests": 5908693,
+        "date": "2026-12-30",
+        "tokens": 173103311975,
+        "requests": 5940522,
         "rank": 83
       },
       "components": {
@@ -2863,18 +2863,18 @@
         "votes": 13668
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 669525691907,
-        "requests": 13141460,
-        "rank": 39
+        "date": "2026-12-30",
+        "tokens": 674825282532,
+        "requests": 12996337,
+        "rank": 38
       },
       "components": {
         "aa": 27.2,
         "agent": 53.3,
         "webdev": 74,
-        "usage": 94
+        "usage": 94.1
       },
-      "composite": 55.1,
+      "composite": 55.2,
       "coverage": 4
     },
     {
@@ -2931,9 +2931,9 @@
         "votes": 28325
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 6539403401785,
-        "requests": 282212350,
+        "date": "2026-12-30",
+        "tokens": 6493142417559,
+        "requests": 289114216,
         "rank": 6
       },
       "components": {
@@ -2997,16 +2997,16 @@
         "votes": 4326
       },
       "usage": {
-        "date": "2026-12-29",
-        "tokens": 963878298550,
-        "requests": 16604800,
-        "rank": 34
+        "date": "2026-12-30",
+        "tokens": 958034746888,
+        "requests": 17736609,
+        "rank": 33
       },
       "components": {
         "aa": 54.3,
         "agent": 62,
         "webdev": 86.9,
-        "usage": 94.8
+        "usage": 94.9
       },
       "composite": 70.5,
       "coverage": 4
@@ -3347,8 +3347,8 @@
         "developerGlyph": "DS",
         "developerColor": "#5B7CFA",
         "region": "cn",
-        "tokens": 121171077138361,
-        "requests": 1651162715,
+        "tokens": 126026225202184,
+        "requests": 1716451451,
         "rank": 1,
         "modelId": "deepseek/deepseek-v4.1-flash-1214"
       },
@@ -3361,8 +3361,8 @@
         "developerGlyph": "DS",
         "developerColor": "#5B7CFA",
         "region": "cn",
-        "tokens": 26955030548230,
-        "requests": 829826385,
+        "tokens": 26784532738286,
+        "requests": 814035683,
         "rank": 2,
         "modelId": "deepseek/deepseek-v4.1-flash-1017"
       },
@@ -3375,8 +3375,8 @@
         "developerGlyph": "T",
         "developerColor": "#2F9BFF",
         "region": "cn",
-        "tokens": 21575647669750,
-        "requests": 191425245,
+        "tokens": 24889519490650,
+        "requests": 220801183,
         "rank": 3,
         "modelId": null
       },
@@ -3389,8 +3389,8 @@
         "developerGlyph": "DS",
         "developerColor": "#5B7CFA",
         "region": "cn",
-        "tokens": 9569496647690,
-        "requests": 380752478,
+        "tokens": 9276129200531,
+        "requests": 375885650,
         "rank": 4,
         "modelId": "deepseek/deepseek-v4.1-flash"
       },
@@ -3403,8 +3403,8 @@
         "developerGlyph": "O",
         "developerColor": "#10A37F",
         "region": "overseas",
-        "tokens": 7380058553415,
-        "requests": 834127828,
+        "tokens": 7127351109773,
+        "requests": 814439740,
         "rank": 5,
         "modelId": "openai/gpt-6-luna"
       },
@@ -3417,24 +3417,10 @@
         "developerGlyph": "Z",
         "developerColor": "#39A9FF",
         "region": "cn",
-        "tokens": 6539403401785,
-        "requests": 282212350,
+        "tokens": 6493142417559,
+        "requests": 289114216,
         "rank": 6,
         "modelId": "z-ai/glm-5.3-flash"
-      },
-      {
-        "slug": "meta/muse-ember-1.1-20261208",
-        "provider": "meta",
-        "name": "Muse Ember 1.1",
-        "developer": "Meta",
-        "developerZh": "Meta",
-        "developerGlyph": "M",
-        "developerColor": "#4D8DFF",
-        "region": "overseas",
-        "tokens": 5929978491081,
-        "requests": 116316796,
-        "rank": 7,
-        "modelId": "meta/muse-ember-1.1"
       },
       {
         "slug": "moonshotai/kimi-k3.1-pro-20261023",
@@ -3445,24 +3431,24 @@
         "developerGlyph": "K",
         "developerColor": "#E7E9EE",
         "region": "cn",
-        "tokens": 5829567371367,
-        "requests": 82901404,
-        "rank": 8,
+        "tokens": 5831499596277,
+        "requests": 77122746,
+        "rank": 7,
         "modelId": "moonshotai/kimi-k3.1-pro"
       },
       {
-        "slug": "anthropic/claude-opus-5.5-20260921",
-        "provider": "anthropic",
-        "name": "Claude Opus 5.5",
-        "developer": "Anthropic",
-        "developerZh": "Anthropic",
-        "developerGlyph": "A",
-        "developerColor": "#E08A6B",
+        "slug": "meta/muse-ember-1.1-20261208",
+        "provider": "meta",
+        "name": "Muse Ember 1.1",
+        "developer": "Meta",
+        "developerZh": "Meta",
+        "developerGlyph": "M",
+        "developerColor": "#4D8DFF",
         "region": "overseas",
-        "tokens": 4228207825918,
-        "requests": 45002902,
-        "rank": 9,
-        "modelId": "anthropic/claude-opus-5.5"
+        "tokens": 5606350883420,
+        "requests": 124900245,
+        "rank": 8,
+        "modelId": "meta/muse-ember-1.1"
       },
       {
         "slug": "minimax/minimax-m4-20261203",
@@ -3473,24 +3459,24 @@
         "developerGlyph": "MM",
         "developerColor": "#FF5E86",
         "region": "cn",
-        "tokens": 3553471578190,
-        "requests": 36501541,
-        "rank": 10,
+        "tokens": 4376982742482,
+        "requests": 49189657,
+        "rank": 9,
         "modelId": "minimax/minimax-m4"
       },
       {
-        "slug": "nvidia/nemotron-3.5-super-vl-20261015",
-        "provider": "nvidia",
-        "name": "Nemotron 3.5 Super VL",
-        "developer": "NVIDIA",
-        "developerZh": "NVIDIA",
-        "developerGlyph": "N",
-        "developerColor": "#76B900",
+        "slug": "anthropic/claude-opus-5.5-20260921",
+        "provider": "anthropic",
+        "name": "Claude Opus 5.5",
+        "developer": "Anthropic",
+        "developerZh": "Anthropic",
+        "developerGlyph": "A",
+        "developerColor": "#E08A6B",
         "region": "overseas",
-        "tokens": 3378204307996,
-        "requests": 48043204,
-        "rank": 11,
-        "modelId": "nvidia/nemotron-3.5-super-vl"
+        "tokens": 4070592460816,
+        "requests": 43979386,
+        "rank": 10,
+        "modelId": "anthropic/claude-opus-5.5"
       },
       {
         "slug": "mistralai/mistral-5-flash-20261217",
@@ -3501,10 +3487,24 @@
         "developerGlyph": "Mi",
         "developerColor": "#FF7A1A",
         "region": "overseas",
-        "tokens": 3205404247421,
-        "requests": 84904110,
-        "rank": 12,
+        "tokens": 3544119765689,
+        "requests": 96712769,
+        "rank": 11,
         "modelId": "mistralai/mistral-5-flash"
+      },
+      {
+        "slug": "nvidia/nemotron-3.5-super-vl-20261015",
+        "provider": "nvidia",
+        "name": "Nemotron 3.5 Super VL",
+        "developer": "NVIDIA",
+        "developerZh": "NVIDIA",
+        "developerGlyph": "N",
+        "developerColor": "#76B900",
+        "region": "overseas",
+        "tokens": 3360614034928,
+        "requests": 47675843,
+        "rank": 12,
+        "modelId": "nvidia/nemotron-3.5-super-vl"
       },
       {
         "slug": "perplexity/pplx-decider-v1.3-20261112",
@@ -3515,8 +3515,8 @@
         "developerGlyph": "P",
         "developerColor": "#20B8CD",
         "region": "overseas",
-        "tokens": 3043972524473,
-        "requests": 500084191,
+        "tokens": 3092772892599,
+        "requests": 481010143,
         "rank": 13,
         "modelId": null
       },
@@ -3529,8 +3529,8 @@
         "developerGlyph": "A",
         "developerColor": "#E08A6B",
         "region": "overseas",
-        "tokens": 2780856032375,
-        "requests": 278454232,
+        "tokens": 2745641196679,
+        "requests": 275039382,
         "rank": 14,
         "modelId": "anthropic/claude-haiku-5.5"
       },
@@ -3543,24 +3543,24 @@
         "developerGlyph": "G",
         "developerColor": "#5B9BFF",
         "region": "overseas",
-        "tokens": 2742658111332,
-        "requests": 22939442,
+        "tokens": 2727617768152,
+        "requests": 23060146,
         "rank": 15,
         "modelId": "google/gemini-4-neon"
       },
       {
-        "slug": "z-ai/glm-5.3-20260816",
-        "provider": "z-ai",
-        "name": "GLM 5.3",
-        "developer": "Z.ai",
-        "developerZh": "智谱 GLM",
-        "developerGlyph": "Z",
-        "developerColor": "#39A9FF",
+        "slug": "moonshotai/kimi-k3.2-flash-20261221",
+        "provider": "moonshotai",
+        "name": "Kimi K3.2 Flash",
+        "developer": "Moonshot AI",
+        "developerZh": "月之暗面 Kimi",
+        "developerGlyph": "K",
+        "developerColor": "#E7E9EE",
         "region": "cn",
-        "tokens": 2545178888430,
-        "requests": 65190514,
+        "tokens": 2660226329775,
+        "requests": 34429258,
         "rank": 16,
-        "modelId": null
+        "modelId": "moonshotai/kimi-k3.2-flash"
       },
       {
         "slug": "minimax/minimax-m3.1-flash-20261019",
@@ -3571,23 +3571,37 @@
         "developerGlyph": "MM",
         "developerColor": "#FF5E86",
         "region": "cn",
-        "tokens": 2500107144550,
-        "requests": 39930919,
+        "tokens": 2603669079279,
+        "requests": 40776463,
         "rank": 17,
         "modelId": null
       },
       {
-        "slug": "typesafe/jev-1.13-20260917",
+        "slug": "z-ai/glm-5.3-20260816",
+        "provider": "z-ai",
+        "name": "GLM 5.3",
+        "developer": "Z.ai",
+        "developerZh": "智谱 GLM",
+        "developerGlyph": "Z",
+        "developerColor": "#39A9FF",
+        "region": "cn",
+        "tokens": 2455434285010,
+        "requests": 64630059,
+        "rank": 18,
+        "modelId": null
+      },
+      {
+        "slug": "typesafe/jev-1.16-20261216",
         "provider": "typesafe",
-        "name": "Jev 1.13",
+        "name": "Jev 1.16",
         "developer": "Typesafe",
         "developerZh": "Typesafe",
         "developerGlyph": "Ty",
         "developerColor": "#9AA3B2",
         "region": "overseas",
-        "tokens": 2367387897704,
-        "requests": 746825343,
-        "rank": 18,
+        "tokens": 2401114115934,
+        "requests": 594459522,
+        "rank": 19,
         "modelId": null
       },
       {
@@ -3599,32 +3613,18 @@
         "developerGlyph": "Q",
         "developerColor": "#9B7BFF",
         "region": "cn",
-        "tokens": 2218220898737,
-        "requests": 145434429,
-        "rank": 19,
-        "modelId": "qwen/qwen4-35b-a3b"
-      },
-      {
-        "slug": "moonshotai/kimi-k3.2-flash-20261221",
-        "provider": "moonshotai",
-        "name": "Kimi K3.2 Flash",
-        "developer": "Moonshot AI",
-        "developerZh": "月之暗面 Kimi",
-        "developerGlyph": "K",
-        "developerColor": "#E7E9EE",
-        "region": "cn",
-        "tokens": 2161373882015,
-        "requests": 26947396,
+        "tokens": 2339056455499,
+        "requests": 160912158,
         "rank": 20,
-        "modelId": "moonshotai/kimi-k3.2-flash"
+        "modelId": "qwen/qwen4-35b-a3b"
       }
     ],
     "harness": [
       {
         "rank": 1,
         "name": "Hermes Agent",
-        "tokens": 2379938112531,
-        "requests": 20655818,
+        "tokens": 2345831635879,
+        "requests": 21032597,
         "categories": [
           "personal-agent",
           "cli-agent"
@@ -3634,8 +3634,8 @@
       {
         "rank": 2,
         "name": "Claude Code",
-        "tokens": 1788966863041,
-        "requests": 11747562,
+        "tokens": 1861935772826,
+        "requests": 13183423,
         "categories": [
           "cli-agent"
         ],
@@ -3644,8 +3644,8 @@
       {
         "rank": 3,
         "name": "pi",
-        "tokens": 1733823529267,
-        "requests": 16212337,
+        "tokens": 1743347107932,
+        "requests": 17189578,
         "categories": [
           "cli-agent"
         ],
@@ -3654,8 +3654,8 @@
       {
         "rank": 4,
         "name": "Kilo Code",
-        "tokens": 830655774590,
-        "requests": 8834637,
+        "tokens": 767216888102,
+        "requests": 8682841,
         "categories": [
           "cli-agent",
           "ide-extension"
@@ -3664,19 +3664,9 @@
       },
       {
         "rank": 5,
-        "name": "Codex",
-        "tokens": 614696575760,
-        "requests": 8721546,
-        "categories": [
-          "cli-agent"
-        ],
-        "url": "https://openrouter.ai/apps/codex"
-      },
-      {
-        "rank": 6,
         "name": "Strix",
-        "tokens": 554392543352,
-        "requests": 4610774,
+        "tokens": 636966677753,
+        "requests": 5101968,
         "categories": [
           "cli-agent",
           "security",
@@ -3685,10 +3675,20 @@
         "url": "https://strix.ai/"
       },
       {
+        "rank": 6,
+        "name": "Codex",
+        "tokens": 607050529912,
+        "requests": 7962782,
+        "categories": [
+          "cli-agent"
+        ],
+        "url": "https://openrouter.ai/apps/codex"
+      },
+      {
         "rank": 7,
         "name": "DeepSeek Harness",
-        "tokens": 437425998978,
-        "requests": 2051420,
+        "tokens": 473855812492,
+        "requests": 2133152,
         "categories": [
           "cli-agent"
         ],
@@ -3696,19 +3696,29 @@
       },
       {
         "rank": 8,
+        "name": "Portkey AI",
+        "tokens": 467465301403,
+        "requests": 14735615,
+        "categories": [
+          "programming-app"
+        ],
+        "url": "https://openrouter.ai/apps/portkey-ai"
+      },
+      {
+        "rank": 9,
         "name": "omp",
-        "tokens": 386909736575,
-        "requests": 4245078,
+        "tokens": 452634921260,
+        "requests": 3890215,
         "categories": [
           "cli-agent"
         ],
         "url": "https://omp.sh/"
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "OpenClaw",
-        "tokens": 334614634902,
-        "requests": 3392903,
+        "tokens": 271991095721,
+        "requests": 3210777,
         "categories": [
           "personal-agent",
           "cli-agent"
@@ -3716,50 +3726,40 @@
         "url": "https://openrouter.ai/apps/openclaw"
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "OpenHands",
-        "tokens": 131288997905,
-        "requests": 1057635,
+        "tokens": 132843176121,
+        "requests": 1189153,
         "categories": [
           "cli-agent"
         ],
         "url": "https://openrouter.ai/apps/openhands"
       },
       {
-        "rank": 11,
-        "name": "Portkey AI",
-        "tokens": 68600962563,
-        "requests": 11949677,
-        "categories": [
-          "programming-app"
-        ],
-        "url": "https://openrouter.ai/apps/portkey-ai"
-      },
-      {
         "rank": 12,
-        "name": "Freebuff",
-        "tokens": 65925899223,
-        "requests": 926686,
-        "categories": [
-          "cli-agent"
-        ],
-        "url": "https://freebuff.com/"
-      },
-      {
-        "rank": 13,
         "name": "ZCode",
-        "tokens": 61578235053,
-        "requests": 408646,
+        "tokens": 115192559369,
+        "requests": 459242,
         "categories": [
           "programming-app"
         ],
         "url": "https://zcode.z.ai/"
       },
       {
+        "rank": 13,
+        "name": "Freebuff",
+        "tokens": 63161864361,
+        "requests": 916548,
+        "categories": [
+          "cli-agent"
+        ],
+        "url": "https://freebuff.com/"
+      },
+      {
         "rank": 14,
         "name": "Cursor",
-        "tokens": 55425541346,
-        "requests": 360968,
+        "tokens": 47912165920,
+        "requests": 320918,
         "categories": [
           "programming-app",
           "cli-agent"
@@ -3769,8 +3769,8 @@
       {
         "rank": 15,
         "name": "CodeGPT",
-        "tokens": 48035363539,
-        "requests": 208223,
+        "tokens": 47543902311,
+        "requests": 206779,
         "categories": [
           "ide-extension",
           "cli-agent",
