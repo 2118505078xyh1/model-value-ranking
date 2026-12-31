@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T14:12:20.517Z",
+    "generatedAt": "2026-12-31T21:00:21.471Z",
     "methodologyVersion": "2.0",
     "source": "OpenRouter Models API",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "benchmarkSource": "Artificial Analysis Intelligence Index（经 OpenRouter benchmarks 字段）",
     "benchmarkUrl": "https://artificialanalysis.ai/",
-    "totalModels": 488,
+    "totalModels": 489,
     "benchmarkedModels": 46,
     "qualifiedModels": 31,
     "domesticQualified": 10,
@@ -725,8 +725,8 @@
       },
       "usage": {
         "date": "2026-12-30",
-        "tokens": 26784699193131,
-        "requests": 814157888,
+        "tokens": 26784717058372,
+        "requests": 814170640,
         "rank": 2
       },
       "components": {
@@ -3361,8 +3361,8 @@
         "developerGlyph": "DS",
         "developerColor": "#5B7CFA",
         "region": "cn",
-        "tokens": 26784699193131,
-        "requests": 814157888,
+        "tokens": 26784717058372,
+        "requests": 814170640,
         "rank": 2,
         "modelId": "deepseek/deepseek-v4.1-flash-1017"
       },
