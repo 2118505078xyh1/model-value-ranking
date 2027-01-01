@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2027-01-01T01:52:10.729Z",
+    "generatedAt": "2027-01-01T09:32:43.034Z",
     "methodologyVersion": "2.0",
     "source": "OpenRouter Models API",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
@@ -628,9 +628,9 @@
       "region": "cn",
       "country": "中国",
       "intelligence": 25,
-      "inputPrice": 0.05,
-      "outputPrice": 0.24,
-      "cacheReadPrice": 0.024,
+      "inputPrice": 0.13,
+      "outputPrice": 0.59,
+      "cacheReadPrice": 0.002,
       "contextLength": 1048576,
       "maxOutput": 943718,
       "openWeights": true,
@@ -1898,8 +1898,8 @@
       },
       "usage": {
         "date": "2026-12-31",
-        "tokens": 7036261298217,
-        "requests": 808289794,
+        "tokens": 7036263420140,
+        "requests": 808290284,
         "rank": 5
       },
       "components": {
@@ -1964,8 +1964,8 @@
       },
       "usage": {
         "date": "2026-12-31",
-        "tokens": 707767171596,
-        "requests": 39940574,
+        "tokens": 707800010208,
+        "requests": 39959063,
         "rank": 36
       },
       "components": {
@@ -2098,8 +2098,8 @@
       },
       "usage": {
         "date": "2026-12-31",
-        "tokens": 1261881867716,
-        "requests": 17954787,
+        "tokens": 1261881895851,
+        "requests": 17954788,
         "rank": 29
       },
       "components": {
@@ -3403,8 +3403,8 @@
         "developerGlyph": "O",
         "developerColor": "#10A37F",
         "region": "overseas",
-        "tokens": 7036261298217,
-        "requests": 808289794,
+        "tokens": 7036263420140,
+        "requests": 808290284,
         "rank": 5,
         "modelId": "openai/gpt-6-luna"
       },
